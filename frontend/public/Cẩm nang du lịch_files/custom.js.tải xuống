@@ -1,0 +1,153 @@
+(function ($, Drupal, drupalSettings) {
+  "use strict";
+  function changeUrlLogout() {
+    if ($('ul.toolbar-menu li.logout').length) {
+      $('ul.toolbar-menu li.logout a').attr('href', function(i, oldHref) {
+        return oldHref.replace('/user/logout', '/auth0/logout');
+      });
+    } 
+  }
+
+  function checkUserLogin() {
+    if (jQuery.isEmptyObject(drupalSettings)) {
+      document.cookie = "user_login=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+    }
+    else {
+      if (drupalSettings.user.uid != 0) {
+        document.cookie = "user_login=4WivZcGMKejk2roPnrytyA4; expires=Thu, 01 Jan 2099 00:00:00 UTC; path=/";
+      }
+      else {
+        document.cookie = "user_login=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+      }
+    }
+  }
+
+  function golfPhotoGallery() {
+    if($('[data-fancybox]').length > 0 && $('.vinpearl-golf--photo-gallery').length) {
+      $('[data-fancybox]').fancybox({
+        // Options will go here
+        buttons : [
+          'close'
+        ],
+        wheel : false,
+        transitionEffect: "slide",
+        loop            : true,
+        toolbar         : false,
+        clickContent    : false
+      });
+    }
+  }
+
+  function countViewNew() {
+    if (jQuery('.page-node-type-news').length) {
+      var nid = jQuery('.detail.news-full').data('nid');
+      jQuery.ajax({
+        url: '/api/statistics_new/'+ nid,
+        type: 'POST',
+        success: function(response) {
+          // console.log("Update thành công:", response);
+        },
+        error: function(xhr) {
+          console.error("Lỗi:", xhr.responseJSON);
+        }
+      });
+    }
+  }
+
+  function customMenu() {
+    var $selectedItems = jQuery('.custom-menu.hotel-view-custom > .des-item').slice(2, 5);
+    var $wrapper = jQuery('<div class="des-items"></div>');
+    $selectedItems.appendTo($wrapper);
+    jQuery('.custom-menu.hotel-view-custom > .des-item').eq(1).after($wrapper);
+
+    setTimeout(function() { 
+      var $selectedItems = jQuery('.booking-search-block .hotel_n_des_content > .hotel-view-custom > .des-item').slice(2, 5);
+      var $wrapper = jQuery('<div class="des-items"></div>');
+      $selectedItems.appendTo($wrapper);
+      jQuery('.booking-search-block .hotel_n_des_content > .hotel-view-custom > .des-item').eq(1).after($wrapper);
+    }, 2000);
+  }
+
+  function changeExprerienesurl() {
+    var path = window.location.pathname;
+
+  if (path.indexOf('/ru') === 0 && !$('body').hasClass('ru')) {
+    $('body').addClass('ru');
+  }
+
+    $('body.ru .header-left-panel ul.menu > li:nth-child(2) > ul > li a').each(function () {
+        var href = $(this).attr('href');
+        if (href && href.indexOf('/vi/') !== -1) {
+            $(this).attr('href', href.replace('/vi/', '/ru/'));
+        }
+    });
+
+    if (window.location.pathname.includes('/vinpearl-golf')) {
+      jQuery('a[_target="show_lang_ru"]').css("display", "none");
+    }
+  }
+
+  function viewWebApp() {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('header') === '0') {
+        $('body').addClass('view-web_app');
+    }
+  }
+
+  function checkMenuHotelsearch() {
+    if (jQuery('div#detail-rooms').length) {
+      const seen = {};
+      jQuery('.hotel-view-custom .des-item').each(function () {
+          const tid = jQuery(this).attr('data-tid');
+
+          if (seen[tid]) {
+              jQuery(this).remove(); // đã tồn tại → xoá
+          } else {
+              seen[tid] = true; // đánh dấu đã gặp
+          }
+      });
+
+      jQuery('.hotel-view-custom .des-item').each(function () {
+          let seen = new Set();
+          jQuery(this).find('.des-item-hotel').each(function () {
+              let id = jQuery(this).data('tag-group-id');
+
+              if (seen.has(id)) {
+                  jQuery(this).remove(); // trùng → xoá
+              } else {
+                  seen.add(id);
+              }
+          });
+      });
+      }
+  }
+
+  function convertImageStatic() {
+    jQuery('body img').each(function () {
+      const $img = jQuery(this);
+      let src = $img.attr('src');
+      if (!src) return;
+      src = src.replace(
+          'https://vinpearl.com/sites/default/files/',
+          'https://statics.vinwonders.com/'
+      );
+      src = src.replace(/\/(\d{4})-(\d{2})\//, '/$1_$2/');
+      $img.attr('src', src);
+    });
+  }
+  
+
+  Drupal.behaviors.custom_hn = {
+    attach:function () {
+      golfPhotoGallery();
+      changeUrlLogout();
+      checkUserLogin();
+      customMenu();
+      countViewNew();
+      changeExprerienesurl();
+      viewWebApp();
+      checkMenuHotelsearch();
+      convertImageStatic();
+    },
+  };
+}(jQuery, Drupal, drupalSettings));

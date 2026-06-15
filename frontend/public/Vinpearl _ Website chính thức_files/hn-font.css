@@ -1,0 +1,98 @@
+@font-face {
+  font-family:"helga";
+  src:url("/themes/porto/font/SVN-Helga.otf");
+  font-display:swap;
+  ;
+}
+
+@font-face {
+  font-family:'EB Garamond';
+  src:url('/themes/porto/font/EB_Garamond/static/EBGaramond-Medium.ttf') format("truetype");
+  font-weight:500;
+  font-display:swap;
+  ;
+}
+
+@font-face {
+  font-family:'EB Garamond';
+  src:url('/themes/porto/font/EB_Garamond/static/EBGaramond-SemiBold.ttf') format("truetype");
+  font-weight:600;
+  font-display:swap;
+  ;
+}
+
+@font-face {
+  font-family:'Google Sans';
+  src:url('/themes/porto/font/GoogleSans/GoogleSans-Regular.ttf') format("truetype");
+  font-weight:400;
+  font-style:normal;
+  font-display:swap;
+  ;
+}
+
+@font-face {
+  font-family:'Google Sans';
+  src:url('/themes/porto/font/GoogleSans/GoogleSans-Medium.ttf') format("truetype");
+  font-weight:500;
+  font-style:normal;
+  font-display:swap;
+}
+
+@font-face {
+  font-family:'Google Sans';
+  src:url('/themes/porto/font/GoogleSans/GoogleSans-Bold.ttf') format("truetype");
+  font-weight:600;
+  font-style:normal;
+  font-display:swap;
+}
+
+@font-face {
+  font-family:'Google Sans';
+  src:url('/themes/porto/font/GoogleSans/GoogleSans-Black.ttf') format("truetype");
+  font-weight:700;
+  font-style:normal;
+  font-display:swap;
+}
+
+* {
+  font-family:'Google Sans';
+}
+
+.eb-garamond {
+  font-family:'EB Garamond';
+}
+
+.eb-garamond.medium {
+  font-weight:500;
+}
+
+.eb-garamond.semi-bold {
+  font-weight:600;
+}
+
+.view-web_app .header-left-block-mb, 
+.view-web_app .header-right-block-mb {
+    opacity: 0;
+    z-index: -1;
+    pointer-events: none;
+}
+.documents-body a:last-child,
+body.page-node-type-diem-den-mice-vinpearl.en .mice-experience__wapper,
+body.page-node-type-diem-den-mice-vinpearl.ko .mice-experience__wapper,
+body.zh-hans .footer-menu.news-menu ul li:last-child, body.ko .footer-menu.news-menu ul li:last-child,
+body.path-hotels.zh-hans .mice-experience__wapper, body.path-hotels.en .mice-experience__wapper,
+body.path-hotels.ko .mice-experience__wapper,
+body.page-node-type-diem-den-mice-vinpearl.zh-hans .mice-experience__wapper,
+body.ko .footer-menu.policy-menu ul.menu li:nth-child(7), body.en .footer-menu.policy-menu ul.menu li:nth-child(7),
+body.zh-hans .footer-menu.policy-menu ul.menu li:nth-child(7),body.ru .footer-menu.policy-menu ul.menu li:nth-child(7),
+body.ko .header-left-panel ul.menu > li:nth-child(2) > ul > li:nth-child(2) > ul > li:nth-child(4),
+body.ru .header-left-panel ul.menu > li:nth-child(2) > ul > li:nth-child(2) > ul > li:nth-child(4),
+body.ru .header-left-panel ul.menu > li:nth-child(2) > ul > li:nth-child(2) > ul > li:nth-child(5) {
+display: none;
+}
+body.ru .header-left-panel ul.menu > li:nth-child(2) > ul > li:nth-child(2) > ul > li:nth-child(3),
+body.zh-hans .header-left-panel ul.menu > li:nth-child(2) > ul > li:nth-child(2) > ul > li:nth-child(3),
+body.ko .header-left-panel ul.menu > li:nth-child(2) > ul > li:nth-child(2) > ul > li:nth-child(3), 
+body.ru .header-left-panel .panel-body > ul.menu > li:nth-child(1) > ul > li:nth-child(2) > ul > li:nth-child(4) {
+display: block;
+}

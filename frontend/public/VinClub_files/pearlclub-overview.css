@@ -1,0 +1,931 @@
+.vp-booking-form-top {
+    bottom: 51px;
+}
+
+.pc-overview-page .background::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90.09deg, rgba(0, 0, 0, 0.4347) 0.28%, rgba(1, 1, 1, 0.3243) 36.62%, rgba(3, 3, 3, 0) 66.61%), linear-gradient(0deg, rgba(218, 190, 129, 0.14), rgba(218, 190, 129, 0.14));
+}
+
+.pc-overview-page .banner-info {
+    position: absolute;
+    top: 74px;
+    width: 504px;
+    text-align: center;
+}
+
+.pc-overview-page .banner-info .slogan {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 45px;
+    /* letter-spacing: 9px; */
+    text-transform: uppercase;
+    color: #FFFFFF;
+    display: block;
+    white-space: nowrap;
+    margin-top: 32px;
+}
+
+.pc-overview-page .cta-wrapper a {
+    padding: 14px 30px;
+    display: inline-block;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 17px;
+    border: 1px solid #FFFFFF;
+    border-radius: 6px;
+    margin: 24px 7px 0 7px;
+}
+
+.pc-overview-page .cta-wrapper a.cta-1 {
+    color: #343A40;
+    background-color: #ffffff;
+}
+
+.pc-overview-page .cta-wrapper a.cta-2 {
+    color: #ffffff;
+}
+
+.benefit-discovery {
+    background: #F4F4F4;
+    padding-bottom: 19px;
+    z-index: 1;
+    position: relative;
+}
+
+.benefit-discovery .container {
+    padding: 6px 130px 22px 130px;
+    background-color: #ffffff;
+    box-shadow: 4px 16px 10px rgb(0 0 0 / 3%);
+    border-radius: 8px;
+    position: relative;
+    text-align: center;
+}
+
+.benefit-discovery .container::before {
+    content: "";
+    position: absolute;
+    top: -33px;
+    left: 0;
+    width: 100%;
+    height: 40px;
+    background-color: #ffffff;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.overview-tit {
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 34px;
+    color: #000000;
+    margin-bottom: 15px;
+}
+
+.benefit-discovery .container .des {
+    font-size: 14px;
+    line-height: 20px;
+    color: #616971;
+    margin-bottom: 32px;
+}
+
+.fraction-bar .loaded,
+.fraction-bar .item.active .load {
+    display: none;
+    transform: scale(0);
+}
+
+.fraction-bar .item.active .loaded {
+    display: block;
+    transform: scale(1);
+}
+
+.fraction-bar .item.revert .loaded {
+    display: none !important;
+    transform: scale(0);
+}
+
+.fraction-bar .item.revert .load {
+    display: block !important;
+    transform: scale(1);
+}
+
+.fraction-bar {
+    width: 490px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+    margin-top: 60px;
+}
+
+.fraction-bar .fraction-line {
+    width: calc((100% - 60px) / 2);
+    height: 4px;
+    background: rgba(218, 190, 129, 0.16);
+    position: relative;
+}
+
+.fraction-bar .fraction-line::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    height: 100%;
+    width: 0;
+    transition: 0s;
+    background: linear-gradient(270deg, #EECF8B 18.54%, #DABE81 93.75%);
+}
+
+.fraction-bar .fraction-line.run::before {
+    transition: 7s;
+    width: 100%;
+}
+
+.fraction-bar .fraction-line.run.done::before {
+    transition: 0s;
+    min-width: 100%;
+}
+
+.fraction-bar .fraction-line.revert::before {
+    max-width: 0 !important;
+    min-width: 0 !important;
+}
+
+.fraction-bar .item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 32px;
+}
+
+.fraction-bar .item img {
+    width: 20px;
+    height: 20px;
+}
+
+.fraction-bar .item .name {
+    position: absolute;
+    white-space: nowrap;
+    top: -28px;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 21px;
+    color: #231F20;
+    cursor: pointer;
+}
+
+.fraction-bar .item .name.current {
+    color: #E2BE6C;
+}
+
+.benefit-swiper {
+    margin-top: 30px;
+}
+
+.benefit-swiper .benefit-item .benefit-title {
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 27px;
+    text-align: center;
+    color: #000000;
+    margin-bottom: 4px;
+}
+
+.benefit-swiper .benefit-item .benefit-des {
+    font-size: 12px;
+    line-height: 20px;
+    text-align: center;
+    color: #616971;
+}
+
+.benefit-swiper .benefit-item .icons {
+    margin-top: 27px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.benefit-swiper .benefit-item a.benefit-link {
+    padding: 15px 25px;
+    margin-top: 28px;
+    display: inline-block;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 17px;
+    color: #DABE81;
+    border: 1px solid #DABE81;
+    border-radius: 6px;
+}
+
+.benefit-swiper .benefit-item .icons .icon-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: calc(75% / 3);
+}
+
+.benefit-swiper .benefit-item .icon-des {
+    margin-top: 24px;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 22px;
+    text-align: center;
+    color: #000000;
+}
+
+.promo_page.pc-custom {
+    padding-top: 0;
+}
+
+.promo_page.pc-custom .pearlclub-promotion-block {
+    margin-top: 0;
+}
+
+.promo_page.pc-custom .new-promo-teaser-wrapper .new-promo-teaser>.img-wrapper img {
+    display: none !important;
+}
+
+.promo_page.pc-custom .new-promo-teaser-wrapper .new-promo-teaser>.img-wrapper img.new-pearlclub {
+    display: block !important;
+}
+
+.promo_page.pc-custom .new-promo-teaser-wrapper .new-promo-teaser .info-wrapper {
+    position: absolute;
+    bottom: 15px;
+    width: calc(100% - 24px);
+    left: 12px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 12px;
+    padding: 22px 16px 32px 16px;
+    height: 160px;
+}
+
+.promo_page.pc-custom .new-promo-teaser-wrapper .new-promo-teaser .info-wrapper .location {
+    margin-bottom: 5px;
+}
+
+.promo_page.pc-custom .new-promo-teaser-wrapper .new-promo-teaser .info-wrapper .title {
+    margin: 8px 0 12px 0 !important;
+}
+
+.pc-overview-page .brand-exp {
+    padding: 55px 0 59px 0;
+}
+
+.pc-overview-page .brand-exp .overview-tit {
+    margin-bottom: 24px;
+}
+
+.pc-overview-page .brand-exp .items-wrapper {
+    display: flex;
+    height: 556px;
+    position: relative;
+}
+
+.pc-overview-page .brand-exp .item {
+    position: relative;
+}
+
+.pc-overview-page .brand-exp .item-info {
+    position: absolute;
+    left: 24px;
+    bottom: 25px;
+    width: calc(100% - 48px);
+    z-index: 3;
+}
+
+.pc-overview-page .brand-exp .item-info .item-amount {
+    font-weight: 600;
+    font-size: 70px;
+    line-height: 55px;
+    color: #FFFFFF;
+    margin-bottom: 15px;
+}
+
+.pc-overview-page .brand-exp .item-info .item-des {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 42px;
+    color: #FFFFFF;
+}
+
+.pc-overview-page .brand-exp .group-2 .item-info .item-amount,
+.pc-overview-page .brand-exp .group-3 .item-info .item-amount {
+    font-size: 31px;
+    line-height: 34px;
+    margin-bottom: 6px;
+}
+
+.pc-overview-page .brand-exp .group-2 .item-info .item-des,
+.pc-overview-page .brand-exp .group-3 .item-info .item-des {
+    line-height: 24px;
+}
+
+.pc-overview-page .brand-exp .group-2 .item-info,
+.pc-overview-page .brand-exp .group-3 .item-info {
+    bottom: 16px;
+}
+
+.pc-overview-page .brand-exp .group-1 {
+    width: calc(100% * 486 / 1140);
+}
+
+.pc-overview-page .brand-exp .group-3 {
+    width: calc(100% * 219 / 1140);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.pc-overview-page .brand-exp .group-2 {
+    padding: 0 16px 0 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: calc(100% * 434 / 1140);
+}
+
+.pc-overview-page .brand-exp .group-2 .item {
+    height: calc((100% - 40px) / 3);
+}
+
+.pc-overview-page .brand-exp .group-3 .item {
+    height: calc((100% - 16px) / 2);
+}
+
+.pc-overview-page .brand-exp .img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.pc-overview-page .brand-exp .items-wrapper>div,
+.pc-overview-page .brand-exp .group-1 .item {
+    height: 100%;
+    z-index: 1;
+}
+
+.pc-overview-page .brand-exp .items-wrapper>div .img-wrapper {
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+}
+
+.pc-overview-page .brand-exp .items-wrapper>div .img-wrapper:hover img {
+    transform: scale(1.1);
+}
+
+.pc-overview-page .brand-exp .group .img-wrapper a::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4));
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.pc-overview-page .brand-exp .items-wrapper::before {
+    content: "";
+    position: absolute;
+    width: 56px;
+    height: 56px;
+    background: #E2BE6D;
+    right: -20px;
+    top: -16px;
+}
+
+.pc-overview-page .brand-exp .items-wrapper::after {
+    content: "";
+    position: absolute;
+    width: 198px;
+    height: 188px;
+    background: #E2BE6D;
+    left: -17px;
+    bottom: -16px;
+}
+
+.pc-overview-page .pc-exp {
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+.pc-overview-page .pc-exp-info {
+    position: absolute;
+    text-align: center;
+}
+
+.pc-overview-page .pc-exp-tit span {
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 38px;
+    color: #ffffff;
+}
+
+.pc-overview-page .pc-exp-tit span.text-2 {
+    color: rgba(218, 190, 129, 1);
+}
+
+.pc-overview-page .pc-exp-des {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #FAFAFA;
+    margin-top: 8px;
+    margin-bottom: 29px;
+}
+
+.pc-overview-page .pc-exp .cta-wrapper {
+    background: #E2BE6E;
+    border-radius: 6px;
+    padding: 13px 25px;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 20px;
+    color: #242828;
+    width: fit-content;
+    width: max-content;
+    margin: 0 auto;
+    transition: 0.5s;
+}
+
+.pc-overview-page .pc-exp .cta-wrapper:hover {
+    background-color: #e1a322;
+}
+
+.pc-overview-page .pc-exp .img-wrapper::before {
+    top: 0;
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), linear-gradient(90.04deg, rgba(0, 0, 0, 0.4623) 19.01%, rgba(0, 0, 0, 0.1943) 53.13%);
+}
+
+.pc-overview-page .pc-handbook {
+    padding: 66px 0 21px 0;
+}
+
+.pc-overview-page .pc-handbook .overview-tit {
+    margin-bottom: 28px;
+}
+
+.pc-overview-page .pc-handbook .pc-handbook-items {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: -10px;
+    margin-right: -10px;
+}
+
+.pc-overview-page .pc-handbook .pc-handbook-items .item {
+    padding: 0 10px;
+    width: 50%;
+    margin-bottom: 21px;
+}
+
+.pc-overview-page .pc-handbook .pc-handbook-items .item:hover .item-tit {
+    color: #E2BE6E;
+}
+
+.pc-overview-page .pc-handbook .pc-handbook-items .item .inside-wrapper {
+    display: flex;
+    align-items: center;
+    padding: 21px 21px 21px 32px;
+    border: 1px solid #F0F0F0;
+    border-radius: 8px;
+    background: url(../images/pearlclub/right_arrow_gray.svg) no-repeat calc(100% - 21px) center;
+}
+
+.pc-overview-page .pc-handbook .item-info {
+    width: calc(100% - 138px);
+    margin-left: 38px;
+}
+
+.pc-overview-page .pc-handbook .item-tit {
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 21px;
+    color: #231F20;
+    margin-bottom: 5px;
+    transition: 0.5s;
+}
+
+.pc-overview-page .pc-handbook .item-des {
+    font-size: 14px;
+    line-height: 21px;
+    color: #898994;
+}
+
+.mvp-block>.container {
+    height: 393px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.mvp-block .mvp-title,
+.mvp-block .mvp-title span {
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 40px;
+    margin-bottom: 9px;
+}
+
+.mvp-block .mvp-title span {
+    color: #E8952F;
+}
+
+.mvp-block .benefit-items-wrapper .item {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 35px;
+    padding-left: 26px;
+    background: url(../images/homepage/icon_vp_benefit.svg) no-repeat 100%;
+    background-position: left;
+}
+
+.mvp-block .benefit-wrapper {
+    max-width: 460px;
+}
+
+.mvp-block .download-wrapper {
+    position: absolute;
+    left: 55px;
+    height: calc(100% - 70px);
+    bottom: 0;
+    width: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 35px;
+    background-color: #ffffff;
+    border-radius: 30px 30px 0px 0px;
+    overflow: hidden;
+}
+
+.mvp-block .qr-text {
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 18px;
+    text-align: center;
+    color: #343A40;
+}
+
+.mvp-block .download-wrapper .qr-wrapper {
+    text-align: center;
+}
+
+.mvp-block .app-wrapper {
+    margin-top: 12px;
+    width: 100%;
+    height: 36px;
+    padding: 0 14px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.mvp-block .app-wrapper>div {
+    width: calc((100% - 8px) / 2);
+    height: 100%;
+    background-size: cover;
+}
+
+.mvp-block .app-wrapper>div a {
+    display: inline-block;
+    height: 100%;
+    width: 100%;
+}
+
+.mvp-block .app-wrapper>div.apple {
+    background: url(../images/homepage/icon_apple.svg) no-repeat 100%;
+}
+
+.mvp-block .app-wrapper>div.gg {
+    background: url(../images/homepage/icon_gg.svg) no-repeat 100%;
+}
+
+#pearl-club-page .vp-group-brands {
+    display: none;
+}
+
+#pearl-club-page .vp-footer.vin3s-footer {
+    margin-top: 50px;
+}
+
+.pc-overview-page .pc-exp {
+    display: none;
+  }
+
+@media (min-width: 992px) and (max-width: 1600px) {
+    .pc-overview-page .banner-wrapper .background {
+        height: 667px;
+    }
+    .pc-overview-page .banner-wrapper .background img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+@media (max-width: 991px) {
+    .pc-overview-page .banner-info .logo img {
+        height: 73px;
+    }
+    .pc-overview-page .banner-info .slogan {
+        margin-top: 5px;
+        font-size: 14px;
+        margin-bottom: 5px;
+        letter-spacing: 2px;
+    }
+    .pc-overview-page .cta-wrapper a {
+        margin: 0 5px;
+        padding: 11px 19px;
+        font-size: 12px;
+        line-height: 15px;
+    }
+    .pc-overview-page .banner-info {
+        top: 50px;
+        width: calc(100% - 30px);
+    }
+    .pc-overview-page .banner-info .slogan {
+        white-space: unset;
+    }
+    .trigger-bs {
+        padding: 0 12px;
+        position: absolute;
+        bottom: 54px;
+        width: 100%;
+    }
+    .trigger-bs span.text {
+        font-weight: 600;
+        font-size: 18px;
+        line-height: 26px;
+        text-align: center;
+        color: #FFFFFF;
+        display: inline-block;
+        margin-bottom: 37px;
+    }
+    .trigger-bs input {
+        box-shadow: 0px 6px 10px rgb(0 0 0 / 8%);
+        border-radius: 10px;
+        border: 0;
+        height: 56px;
+        width: 100%;
+        outline: 0;
+        padding: 0 46px;
+        background: url(../images/homepage/icon_search.svg) no-repeat;
+        background-position: 13px;
+        background-color: #FFFFFF;
+    }
+    .benefit-discovery {
+        padding-top: 36px;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+    .benefit-discovery .container {
+        padding: 21px 13px 23px 13px;
+    }
+    .trigger-bs {
+        bottom: -28px;
+        z-index: 2;
+        padding: 0;
+        left: 0;
+    }
+    .benefit-discovery .container::before {
+        display: none;
+    }
+    .benefit-discovery .overview-tit {
+        -webkit-line-clamp: 2;
+        margin-bottom: 17px;
+    }
+    .benefit-discovery .container .des {
+        font-size: 12px;
+    }
+    .fraction-bar {
+        width: calc(100% - 62px);
+        margin-top: 72px;
+    }
+    .fraction-bar .item .name {
+        width: 92px;
+        white-space: unset;
+        top: -55px;
+        font-size: 14px;
+        display: flex;
+        justify-content: center;
+    }
+    .benefit-swiper {
+        margin-top: 24px;
+    }
+    .benefit-swiper .benefit-item .benefit-title {
+        font-size: 18px;
+        line-height: 22px;
+        margin-bottom: 6px;
+    }
+    .benefit-swiper .benefit-item .icons {
+        margin-top: 32px;
+    }
+    .benefit-swiper .benefit-item .icons {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .benefit-swiper .benefit-item .icons .icon-wrapper {
+        width: calc(92% / 2);
+        margin: 2%;
+    }
+    .benefit-swiper .benefit-item .icons .icon-wrapper:nth-child(3) {
+        margin-top: 20px;
+    }
+    .promo_page .pearlclub-promotion-block .views-row {
+        width: 310px;
+    }
+    #pearl-club-page .promo_page .pearlclub-promotion-block .new-promo-teaser-wrapper .new-promo-teaser .img-wrapper img.pc-img.ht_mobile_show {
+        display: none !important;
+    }
+    .new-promo-teaser-wrapper .new-promo-teaser .info-wrapper .location a {
+        line-height: 20px;
+    }
+    .new-promo-teaser-wrapper .new-promo-teaser .info-wrapper .title {
+        font-size: 14px;
+    }
+    .promo_page.pc-custom .new-promo-teaser-wrapper .new-promo-teaser .info-wrapper {
+        padding: 22px 16px 2px 16px;
+        height: 130px;
+    }
+    .overview-tit {
+        font-size: 20px;
+        line-height: 24px;
+    }
+    .pc-overview-page .brand-exp .overview-tit {
+        margin-bottom: 19px;
+        text-align: center;
+    }
+    .pc-overview-page .brand-exp {
+        padding-top: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    #pearl-club-page {
+        padding-top: 0;
+    }
+    .promo_page .pearlclub-promotion-block .container {
+        padding-left: 12px;
+    }
+    .pc-overview-page .brand-exp .container {
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+    .pc-overview-page .brand-exp .items-wrapper {
+        flex-wrap: wrap;
+        height: auto;
+    }
+    .pc-overview-page .brand-exp .items-wrapper>div {
+        width: 100% !important;
+        padding: 0;
+    }
+    .pc-overview-page .brand-exp .item-info .item-amount {
+        font-size: 40px !important;
+        line-height: 31px;
+    }
+    .pc-overview-page .brand-exp .item-info .item-des {
+        font-size: 14px;
+        line-height: 25px;
+    }
+    .pc-overview-page .brand-exp .group-1 .item .img-wrapper {
+        height: 196px;
+        margin-bottom: 12px;
+    }
+    .pc-overview-page .brand-exp .items-wrapper>div.group-2 {
+        margin-bottom: 12px;
+    }
+    .pc-overview-page .brand-exp .items-wrapper>div.group-2 .img-wrapper {
+        height: 172px;
+    }
+    .pc-overview-page .brand-exp .items-wrapper>div.group-2>.item-3 {
+        margin: 12px 0;
+    }
+    .pc-overview-page .brand-exp .group-3 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .pc-overview-page .brand-exp .group-3>div {
+        width: calc(50% - 6px);
+    }
+    .pc-overview-page .brand-exp .items-wrapper::before {
+        width: 157px;
+        height: 148px;
+        top: 60px;
+        left: -12px;
+    }
+    .pc-overview-page .brand-exp .items-wrapper::after {
+        display: none;
+    }
+    .pc-overview-page .brand-exp {
+        padding-bottom: 14px;
+    }
+    .pc-overview-page .pc-exp-tit span {
+        font-size: 20px;
+        line-height: 38px;
+    }
+    .pc-overview-page .pc-exp-des {
+        font-size: 12px;
+        line-height: 19px;
+        -webkit-line-clamp: 2;
+        margin-bottom: 15px;
+    }
+    .pc-overview-page .pc-exp .cta-wrapper {
+        font-size: 14px;
+        line-height: 17px;
+    }
+    .pc-overview-page .pc-handbook {
+        padding-top: 28px;
+        padding-bottom: 0;
+        margin-bottom: 15px;
+    }
+    .pc-overview-page .pc-handbook .overview-tit {
+        margin-bottom: 18px;
+    }
+    .pc-overview-page .pc-handbook .pc-handbook-items {
+        flex-direction: column;
+        margin: 0;
+    }
+    .pc-overview-page .pc-handbook .pc-handbook-items .item {
+        margin-bottom: 12px;
+        width: 100%;
+        padding: 0;
+    }
+    .pc-overview-page .pc-handbook .pc-handbook-items .item .inside-wrapper {
+        background-position: calc(100% - 19px) center;
+        padding: 21px 19px 21px 21px;
+    }
+    .pc-overview-page .pc-handbook .item-info {
+        margin-left: 19px;
+        width: calc(100% - 108px);
+    }
+    .pc-overview-page .pc-handbook .item-des {
+        -webkit-line-clamp: 2;
+    }
+    .mvp-block>.container {
+        background: #ffffff !important;
+        color: #353C46;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        height: auto;
+    }
+    .mvp-block .benefit-wrapper {
+        margin-top: 30px;
+    }
+    .pc-overview-page .banner-wrapper .background img {
+        width: 100%;
+    }
+    .mvp-block .download-wrapper {
+        position: unset;
+        padding-top: 11px;
+        border-radius: 0;
+        width: auto;
+    }
+    .mvp-block .app-wrapper {
+        padding: 0;
+        margin: 0;
+        justify-content: flex-start;
+        height: auto;
+    }
+    .mvp-block .app-wrapper>div.apple,
+    .mvp-block .app-wrapper>div.gg {
+        width: 144px;
+        height: 45px;
+        background-size: cover;
+        background-position: center;
+        margin-right: 13px;
+    }
+    .mvp-block .download-wrapper .qr-wrapper {
+        display: none;
+    }
+    .mvp-block .benefit-items-wrapper .item {
+        background-image: url(../images/homepage/icon_vp_benefit_mb.svg);
+        font-size: 14px;
+        line-height: 29px;
+    }
+    .mvp-block .mvp-title,
+    .mvp-block .mvp-title span {
+        font-size: 20px;
+        line-height: 24px;
+    }
+    .promo_page.pc-custom .new-promo-teaser-wrapper .new-promo-teaser .info-wrapper .title {
+        -webkit-line-clamp: 2;
+        height: auto;
+    }
+}

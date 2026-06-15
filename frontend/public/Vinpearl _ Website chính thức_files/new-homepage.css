@@ -1,0 +1,616 @@
+a {
+  text-decoration: unset !important;
+}
+
+body.ru .header-left-panel .panel-body > ul.menu > li:nth-child(1) > ul > li:nth-child(2) > ul > li:nth-child(4) {
+    display: block;
+}
+
+.banner-block .video-wrapper,
+.banner-block .img-wrapper {
+  height: calc(100vh - 76px);
+  background: #000000;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-block .video-wrapper .container,
+.banner-block .img-wrapper .container {
+  position: absolute;
+  z-index: 2;
+}
+
+.banner-block .img-wrapper .swiper-container {
+  height: 100%;
+}
+
+.banner-block .video-wrapper::before,
+.banner-block .img-wrapper::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 39.06%, rgba(0, 0, 0, 0.58) 100%), linear-gradient(0deg, rgba(48, 47, 67, 0.17), rgba(48, 47, 67, 0.17));
+  z-index: 2;
+}
+
+body.adminimal-admin-toolbar .banner-block .video-wrapper,
+body.adminimal-admin-toolbar .banner-block .img-wrapper {
+  height: calc(100vh - 76px - 79px);
+}
+
+.banner-block .video-wrapper video,
+.banner-block .img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.banner-info {
+  bottom: calc(321 * (100vh - 76px) / 1004);
+  z-index: 3;
+}
+
+.banner-info .banner-tit {
+  font-family: 'EB Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 50px;
+  line-height: 65px;
+  color: #FFFFFF;
+  margin-bottom: 30px;
+}
+
+.banner-info .banner-des {
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.5px;
+  color: #FFFFFF;
+  margin-bottom: 30px;
+}
+
+.banner-info .banner-cta a {
+  border: 1px solid #FFFFFF;
+  min-width: 130px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  color: #ffffff;
+  padding-left: 24px;
+  padding-right: 39px;
+  font-family: 'EB Garamond';
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 21px;
+  background: url(https://statics.vinpearl.com/files/images/new-homepage/arrow-right-cta.svg) no-repeat calc(100% - 21px);
+  transition: 0.5s;
+}
+
+.banner-info .banner-cta a:hover {
+  background: url(https://statics.vinpearl.com/files/images/new-homepage/arrow-right-cta.svg) no-repeat calc(100% - 15px);
+}
+
+.homepage-tit {
+  margin-bottom: 30px;
+  font-family: 'EB Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-size: 34px;
+  line-height: 44px;
+  color: #343A40;
+}
+
+.exp-block {
+  padding-top: 30px;
+  overflow: hidden;
+}
+
+.exp-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 7px;
+}
+
+.exp-item._741x500 {
+  width: calc(741 * 100% / 1170);
+}
+
+.exp-item._409x500 {
+  width: calc(409 * 100% / 1170);
+}
+
+.exp-block .exp-item-tit {
+  font-weight: 500;
+  font-size: 26px;
+  line-height: 34px;
+  color: #353C46;
+  margin-top: 20px;
+  margin-bottom: 4px;
+  transition: 0.5s;
+}
+
+.exp-block .exp-item-tit:hover {
+  color: #E8952F;
+}
+
+.exp-block .exp-item-des {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #616971;
+  margin-bottom: 21px;
+}
+
+.exp-block .exp-item .info-wrapper {
+  padding-bottom: 18px;
+  margin-bottom: 40px;
+}
+
+.exp-block .exp-item .exp-item-cta a {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 21px;
+  color: #E8952F;
+  display: inline-flex;
+  padding-right: 24px;
+  background: url(https://statics.vinpearl.com/files/images/new-homepage/arrow-right-cta-orange.svg) no-repeat right;
+  transition: 0.5s;
+}
+
+.exp-block .exp-item .exp-item-cta a:hover {
+  padding-right: 34px;
+}
+
+.exp-block>.container {
+  position: relative;
+}
+
+.exp-block>.container::after {
+  content: "";
+  position: absolute;
+  top: -30px;
+  left: -64px;
+  height: 494px;
+  width: 100vw;
+  background: #FBF8F2;
+  z-index: -1;
+}
+
+.exp-block>.container::before {
+  content: "";
+  width: 380px;
+  height: 306px;
+  position: absolute;
+  top: 464px;
+  left: -444px;
+  background: #FBF8F2;
+  transform: matrix(1, 0, 0, -1, 0, 0);
+}
+
+.destination-block {
+  background: #FBF8F2;
+  padding-top: 65px;
+  padding-bottom: 64px;
+}
+
+.destination-block>.container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.destination-block>.container>div {
+  width: calc((100% - 36px) / 3);
+}
+
+.destination-block>.container>div.column-1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.destination-block .tit_n_des .homepage-tit {
+  margin-bottom: 16px;
+}
+
+.destination-block .tit_n_des .des-description {
+  margin-bottom: 37px;
+  font-size: 14px;
+  line-height: 22px;
+  color: #616971;
+  padding-right: 17px;
+}
+
+.destination-block .item-wrapper {
+  position: relative;
+}
+
+.destination-block .item-wrapper::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 63.87%, rgba(0, 0, 0, 0.79) 100%), linear-gradient(0deg, rgba(218, 191, 129, 0.24), rgba(218, 191, 129, 0.24));
+}
+
+.destination-block .item-wrapper .item-info {
+  position: absolute;
+  bottom: 20px;
+  left: 24px;
+  width: calc(100% - 24px);
+  z-index: 1;
+  background: url(https://statics.vinpearl.com/files/images/new-homepage/arrow-right-cta.svg) no-repeat calc(100% - 24px);
+  transition: 0.5s;
+}
+
+.destination-block .item-wrapper .item-info:hover {
+  background-position: calc(100% - 20px);
+}
+
+.destination-block .item-wrapper .item-tit {
+  font-weight: 500;
+  font-size: 26px;
+  line-height: 34px;
+  color: #FFFFFF;
+}
+
+.destination-block .item-wrapper .item-des {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  color: #FFFFFF;
+}
+
+.destination-block>.container>div.column-3 {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.destination-block>.container>div .img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.destination-block>.container>div.column-1 .img-wrapper {
+  height: 382px;
+}
+
+.destination-block>.container>div.column-2 .img-wrapper {
+  height: 568px;
+}
+
+.destination-block>.container>div.column-3 .img-wrapper._3 {
+  height: 298px;
+}
+
+.destination-block>.container>div.column-3 .img-wrapper._4 {
+  height: 250px;
+}
+
+.pearlclub-block {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.pearlclub-block .pearlclub-info {
+  position: absolute;
+  z-index: 1;
+  text-align: center;
+}
+
+.pearlclub-info .pc-tit-1 {
+  color: #E8952F;
+  font-weight: 500;
+  font-size: 25px;
+  line-height: 34px;
+}
+
+.pearlclub-info .pc-tit-2 {
+  font-weight: 500;
+  font-size: 34px;
+  line-height: 44px;
+  color: #ffffff;
+}
+
+.pearlclub-info .pc-des {
+  font-size: 14px;
+  line-height: 24px;
+  text-align: center;
+  color: #FFFFFF;
+  margin-top: 15px;
+  width: 675px;
+  max-width: calc(100vw - 32px);
+  margin-bottom: 43px;
+}
+
+.pearlclub-info .pc-cta a {
+  display: inline-flex;
+  height: 44px;
+  min-width: 130px;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 21px;
+  color: #FFFFFF;
+  padding-left: 28px;
+  padding-right: 47px;
+  background: url(https://statics.vinpearl.com/files/images/new-homepage/arrow-right-cta.svg) no-repeat calc(100% - 22px);
+  background-color: #E8952F;
+  transition: 0.5s;
+}
+
+.pearlclub-info .pc-cta a:hover {
+  background-color: #EFB56D;
+  background-position: calc(100% - 12px);
+}
+
+.pearlclub-block .bg-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.pearlclub-block .bg-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pearlclub-block .bg-wrapper::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.54), rgba(0, 0, 0, 0.54)), linear-gradient(0deg, rgba(218, 190, 129, 0.18), rgba(218, 190, 129, 0.18));
+}
+
+.promo-block .promo-items {
+  display: flex;
+  justify-content: space-between;
+}
+
+.promo-block .promo-items .swiper-container {
+  width: 100%;
+}
+
+.promo-block .promo-items .item-wrapper {
+  width: calc(100% / 3);
+}
+
+.promo-block .homepage-tit {
+  margin-bottom: 0;
+}
+
+.promo-block .promo-tit-wrapper {
+  margin-bottom: 19px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+.promo-block .promo-tit-wrapper a {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 21px;
+  color: #E8952F;
+  display: inline-flex;
+  padding-right: 24px;
+  background: url(https://statics.vinpearl.com/files/images/new-homepage/arrow-right-cta-orange.svg) no-repeat right;
+  transition: 0.5s;
+}
+
+.promo-block .promo-tit-wrapper a:hover {
+  background-position: calc(100% - 5px);
+}
+
+.promo-block .promo-items .item-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.promo-block .promo-items .item-wrapper {
+  padding: 0 18px;
+}
+
+.promo-block .promo-items {
+  margin-left: -18px;
+  margin-right: -18px;
+}
+
+.promo-block .promo-items .item-wrapper .item-title {
+  margin-top: 18px;
+  margin-bottom: 0;
+  height: 47px;
+}
+
+.promo-block .promo-items .item-wrapper .item-title a {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 23px;
+  color: #343A40;
+  transition: 0.5s;
+}
+
+.promo-block .promo-items .item-wrapper .item-date {
+  font-size: 14px;
+  line-height: 18px;
+  color: #616971;
+}
+
+.promo-block .promo-items .img-wrapper {
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.promo-block .promo-items .img-wrapper:hover img {
+  transform: scale(1.1);
+}
+
+.promo-block .promo-items .item-wrapper .item-title a:hover {
+  color: #E8952F;
+}
+
+#block-homepage-pearlclub-block {
+  margin-bottom: 44px;
+}
+
+body.path-frontpage.header-scroll:not(.fixed-bs) .header-wrapper.new-header-wrapper {
+  opacity: 0;
+  z-index: -1;
+}
+
+body.path-frontpage .download-app-banner {
+  display: none !important;
+}
+
+#block-homepage-banner-block {
+  padding-top: 0;
+}
+
+@media (max-width: 480px) {
+  .banner-block .video-wrapper,
+  .banner-block .img-wrapper {
+    height: calc(100vh - 48px);
+  }
+  body.adminimal-admin-toolbar .banner-block .video-wrapper,
+  body.adminimal-admin-toolbar .banner-block .img-wrapper {
+    height: calc(100vh - 48px - 39px);
+  }
+  .banner-info {
+    width: 100%;
+  }
+  .banner-info .banner-tit {
+    font-size: 24px;
+    line-height: 31px;
+    text-align: center;
+    margin-bottom: 14px;
+  }
+  .banner-info .banner-des {
+    display: none;
+  }
+  .banner-cta {
+    display: flex;
+    justify-content: center;
+  }
+  .dialog-off-canvas-main-canvas {
+    overflow: hidden;
+  }
+  .exp-block {
+    padding-top: 23px;
+  }
+  .exp-block>.container::before {
+    display: none;
+  }
+  .homepage-tit {
+    font-size: 24px;
+    line-height: 31px;
+  }
+  .exp-block>.container::after {
+    left: 0;
+    top: -49px;
+    height: 299px;
+  }
+  .exp-content>.exp-item {
+    width: 100%;
+  }
+  .exp-content>.exp-item img {
+    width: 100%;
+  }
+  .exp-block .exp-item .info-wrapper {
+    padding-bottom: 0;
+    margin-bottom: 32px;
+  }
+  .exp-block .exp-item-tit {
+    font-size: 20px;
+    line-height: 26px;
+    margin-top: 16px;
+    margin-bottom: 5px;
+  }
+  .exp-block .exp-item-des {
+    font-size: 13px;
+    line-height: 20px;
+    margin-bottom: 16px;
+    -webkit-line-clamp: 2;
+  }
+  .exp-content {
+    margin-bottom: 0;
+  }
+  .destination-block {
+    padding-top: 27px;
+    padding-bottom: 13px;
+  }
+  .destination-block>.container {
+    flex-direction: column;
+  }
+  .destination-block>.container>div {
+    width: 100%;
+  }
+  .destination-block .tit_n_des .homepage-tit {
+    margin-bottom: 8px;
+  }
+  .destination-block .tit_n_des .des-description,
+  .destination-block .item-wrapper {
+    margin-bottom: 16px;
+  }
+  .destination-block .item-wrapper .item-info {
+    bottom: 14px;
+    width: calc(100% - 28px);
+    left: 14px;
+  }
+  .destination-block .item-wrapper .item-tit {
+    font-size: 20px;
+    line-height: 26px;
+    margin-bottom: 4px;
+  }
+  .pearlclub-info .pc-tit-1 {
+    font-size: 20px;
+    line-height: 26px;
+    margin-bottom: 6px;
+  }
+  .pearlclub-info .pc-tit-2 {
+    font-size: 24px;
+    line-height: 31px;
+    -webkit-line-clamp: 2;
+  }
+  .pearlclub-info .pc-des {
+    margin-bottom: 31px;
+    margin-top: 16px;
+    font-size: 13px;
+    line-height: 20px;
+    -webkit-line-clamp: 5;
+  }
+  .promo-block .promo-tit-wrapper {
+    margin-bottom: 21px;
+  }
+  .promo-block .promo-items .item-wrapper {
+    padding: 0;
+    width: 280px;
+    max-width: calc(100% - 48px);
+  }
+  .promo-block .promo-items {
+    margin-left: 0;
+    margin-right: -16px;
+  }
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .promo-block .promo-items .item-wrapper .item-title {
+    margin-top: 12px;
+    /* margin-bottom: 8px; */
+  }
+  .promo-block .promo-items .item-wrapper .item-title a {
+    font-size: 16px;
+    line-height: 21px;
+  }
+}

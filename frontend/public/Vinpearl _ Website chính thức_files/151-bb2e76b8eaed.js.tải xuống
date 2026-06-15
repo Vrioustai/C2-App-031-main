@@ -1,0 +1,68 @@
+
+
+/*Vinpearl Hotel Group*/
+var DNdbmID = '8139750';
+var DNsegment = 'visitor';
+var DNcounter = 'counter';
+var DNidp = 0;
+
+DNidp = 0; 
+var DNproduct = []; 
+DNproduct[DNidp++] = {id: 'vinholidays-fiesta-phu-quoc', idbe: 'hotelId=5ef5c725-d49d-4413-a9ce-3f5966906972', segment: 'fiesta_phu_quoc'}; 
+DNproduct[DNidp++] = {id: 'wonderworld-phu-quoc', idbe: 'hotelId=f89849e9-0a10-17c0-16e7-7abaa8f06808', segment: 'wonderworld_phu_quoc'}; 
+DNproduct[DNidp++] = {id: 'vinpearl-resort-spa-phu-quoc', idbe: 'hotelId=bb871f8a-9159-a65b-a2cd-f39a19030afa', segment: 'resort_spa_phu_quoc'}; 
+DNproduct[DNidp++] = {id: 'hon-tam-resort', idbe: 'hotelId=668bb33b-09b0-4d7a-a5ba-38ae1f9abf17', segment: 'hon_tam_resort'}; 
+DNproduct[DNidp++] = {id: 'vinpearl-resort-spa-nha-trang-bay', idbe: 'hotelId=8ad87144-51ba-24bc-5d79-6aa98dd275ab', segment: 'resort_spa_nha_trang_bay'}; 
+DNproduct[DNidp++] = {id: 'vinpearl-resort-nha-trang', idbe: 'hotelId=1dc9c659-8c61-0370-20b3-1234f6664721', segment: 'resort_nha_trang'}; 
+DNproduct[DNidp++] = {id: 'vinpearl-luxury-nha-trang', idbe: 'hotelId=e894baa6-4bc4-0911-4a08-2d89d2d093cb', segment: 'luxury_nha_trang'}; 
+DNproduct[DNidp++] = {id: 'vinpearl-beachfront-nha-trang', idbe: 'hotelId=24386cea-907e-93d5-0755-b4b1d8f5858a', segment: 'beachfront_nha_trang'}; 
+DNproduct[DNidp++] = {id: 'resort-golf-nam-hoi-an', idbe: 'hotelId=2c2389a5-947f-4dc9-79fc-6d7d6b7521bb', segment: 'resort_golf_nam_hoi_an'}; 
+DNproduct[DNidp++] = {id: 'resort-spa-ha-long', idbe: 'hotelId=9f474bc1-62f4-666b-1c63-7e7330412cfd', segment: 'resort_spa_ha_long'}; 
+
+
+
+if (typeof DNdbmID != 'undefined' && DNdbmID != null) {
+    for (var i = 0; i < DNproduct.length; i++) {
+        if (window.location.href.toLowerCase().indexOf('booking') != -1) {
+            if (window.location.href.indexOf(DNproduct[i].idbe) != -1) {
+                DNsegment = 'intention_' + DNproduct[i].segment;
+                break;
+            } else {
+                DNsegment = 'intention';
+            }
+        }
+        if (window.location.href.indexOf(DNproduct[i].id) != -1) {
+            DNsegment = 'hotel_' + DNproduct[i].segment;
+            break;
+        }
+    }
+}
+if (typeof DNdebug != 'undefined' && DNdebug != null) {
+    console.log(DNsegment);
+} else {
+    !(function() {
+        if (typeof DNdbmID != 'undefined' && DNdbmID != null) {
+            var DNActivityType = 'visit0';
+            var DNUnique = '';
+            if (DNsegment.indexOf('intention') != -1) {
+                DNActivityType = 'micro0';
+                DNUnique = ';num=';
+            }
+            var axel = Math.random() + "";
+            var a = axel * 10000000000000;
+            var newIFrame = document.createElement('iframe');
+            newIFrame.src =
+                'https://' + DNdbmID + '.fls.doubleclick.net/activityi;ltd=0;npa=0;src=' +
+                DNdbmID + ';type=' + DNActivityType + ';cat=' + DNActivityType +
+                ';u1=' + DNsegment +
+                ';u27=' + DNcounter +
+                ';dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;ord=1' + DNUnique + a + '?';
+            newIFrame.width = "0";
+            newIFrame.frameBorder = "0";
+            newIFrame.height = "0";
+            newIFrame.style = "visibility: hidden; display: none; border: medium none;";
+            var scriptNode = document.getElementsByTagName("body")[0];
+            if (scriptNode) scriptNode.appendChild(newIFrame, scriptNode);
+        }
+    })();
+}

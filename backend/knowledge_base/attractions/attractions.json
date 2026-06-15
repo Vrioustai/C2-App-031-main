@@ -1,0 +1,720 @@
+{
+  "Đà Nẵng": {
+    "description": "Thành phố biển năng động với bãi biển đẹp, ẩm thực phong phú và nhiều điểm tham quan đặc sắc.",
+    "attractions": [
+      {
+        "name": "Bãi biển Mỹ Khê",
+        "category": "beach",
+        "duration": "2–3 giờ",
+        "best_time": "sáng sớm hoặc chiều tà",
+        "note": "Một trong những bãi biển đẹp nhất châu Á. Cát trắng mịn, nước trong xanh, sóng vừa phải."
+      },
+      {
+        "name": "Bà Nà Hills & Cầu Vàng",
+        "category": "adventure",
+        "duration": "cả ngày",
+        "best_time": "sáng sớm để tránh đông",
+        "note": "Cáp treo dài nhất thế giới. Cầu Vàng nổi tiếng toàn cầu. Nên đặt vé online trước để tiết kiệm thời gian."
+      },
+      {
+        "name": "Ngũ Hành Sơn",
+        "category": "culture",
+        "duration": "2–3 giờ",
+        "best_time": "buổi sáng",
+        "note": "5 ngọn núi đá vôi với hang động linh thiêng và chùa chiền cổ kính. Mua vé thang máy để tiết kiệm sức."
+      },
+      {
+        "name": "Phố cổ Hội An",
+        "category": "culture",
+        "duration": "cả ngày",
+        "best_time": "chiều và tối",
+        "note": "Di sản UNESCO cách Đà Nẵng 30km. Đi xe máy hoặc thuê taxi. Tối thả đèn hoa đăng trên sông Hoài rất đẹp."
+      },
+      {
+        "name": "Cầu Rồng & Bờ sông Hàn",
+        "category": "landmark",
+        "duration": "1–2 giờ",
+        "best_time": "tối (thứ 7 & chủ nhật: cầu phun lửa lúc 21h)",
+        "note": "Cuối tuần xem cầu phun lửa và nước lúc 21h. Đi bộ dọc bờ sông ngắm thành phố lung linh về đêm."
+      },
+      {
+        "name": "Bán đảo Sơn Trà",
+        "category": "nature",
+        "duration": "nửa ngày",
+        "best_time": "sáng sớm",
+        "note": "Rừng nguyên sinh còn hoang sơ với voọc chà vá chân nâu quý hiếm. View biển tuyệt đỉnh từ đỉnh Sơn Trà."
+      },
+      {
+        "name": "Bảo tàng Điêu khắc Chăm",
+        "category": "culture",
+        "duration": "1–2 giờ",
+        "best_time": "buổi sáng",
+        "note": "Bảo tàng điêu khắc Chăm lớn nhất thế giới. Tìm hiểu nền văn hóa Chăm Pa hàng nghìn năm tuổi."
+      },
+      {
+        "name": "Chợ Hàn & Ẩm thực đường phố",
+        "category": "food",
+        "duration": "1–2 giờ",
+        "best_time": "sáng sớm",
+        "note": "Chợ truyền thống bên sông Hàn. Thử mì Quảng, bún chả cá, bánh tráng cuốn thịt heo, bánh căn."
+      },
+      {
+        "name": "Đèo Hải Vân",
+        "category": "adventure",
+        "duration": "nửa ngày",
+        "best_time": "sáng sớm tránh nắng",
+        "note": "Một trong những đèo đẹp nhất Việt Nam. Tầm nhìn 180° ra biển tuyệt vời. Thuê xe máy hoặc đặt tour xe jeep."
+      },
+      {
+        "name": "Khu ẩm thực Mỹ An về đêm",
+        "category": "food",
+        "duration": "buổi tối",
+        "best_time": "sau 18h",
+        "note": "Khu phố ẩm thực sầm uất gần biển: nhà hàng hải sản tươi sống, quán bánh mì nổi tiếng, craft beer."
+      }
+    ],
+    "food_must_try": [
+      "Mì Quảng Bà Mua (đường Ông Ích Khiêm)",
+      "Bánh mì Bà Lan (đường Lê Duẩn)",
+      "Bún chả cá tươi (chợ Cồn)",
+      "Hải sản tươi sống (phố Mậu Thân)",
+      "Bánh xèo Bà Dưỡng (đường Hoàng Diệu)",
+      "Kem Bà Trẻ (góc Trần Bình Trọng)"
+    ]
+  },
+  "Nha Trang": {
+    "description": "Thành phố biển nổi tiếng với vịnh biển xanh ngắt, đảo san hô và chuỗi resort cao cấp trên đảo Hòn Tre.",
+    "attractions": [
+      {
+        "name": "VinWonders Nha Trang (Hòn Tre)",
+        "category": "entertainment",
+        "duration": "cả ngày",
+        "best_time": "sáng để có nhiều thời gian",
+        "note": "Công viên chủ đề lớn nhất miền Trung trên đảo Hòn Tre. Cable car 3,3km vượt biển ĐÃ TÍNH trong giá vé. Giá vé: 950.000đ/người lớn, 710.000đ/trẻ em (950.000đ cuối tuần & lễ). Khu nước, roller coaster, Tata Show 20:30. Đặt vé online trước tiết kiệm 10–15%. Mở 8:00–22:00.",
+        "price_from": 950000
+      },
+      {
+        "name": "Vinpearl Safari Nha Trang",
+        "category": "nature",
+        "duration": "3–4 giờ",
+        "best_time": "sáng sớm 8h–11h (động vật hoạt động nhất)",
+        "note": "Vườn thú bán hoang dã lớn nhất Đông Nam Á ngay trên đảo Hòn Tre. Giá vé: 750.000đ/người lớn, 550.000đ/trẻ em. Xe tự lái qua khu thú hoang. Combo VinWonders+Safari tiết kiệm 20–30%. Mở 9:00–17:00, hiệu quả nhất khi đến sáng sớm 9h–12h.",
+        "price_from": 750000
+      },
+      {
+        "name": "Vịnh Nha Trang & Tour đảo",
+        "category": "beach",
+        "duration": "cả ngày",
+        "best_time": "buổi sáng",
+        "note": "Tour 4 đảo: Hòn Mun (lặn san hô), Hòn Tằm (bãi biển đẹp), Hòn Miễu, Hòn Lao. Đặt tour tại cảng Cầu Đá từ 7:30."
+      },
+      {
+        "name": "Tháp Bà Ponagar",
+        "category": "culture",
+        "duration": "1–1.5 giờ",
+        "best_time": "sáng",
+        "note": "Tháp Chăm hàng nghìn năm tuổi, linh thiêng và đẹp. Tránh ngày lễ đông đúc. View nhìn ra sông Cái rất đẹp."
+      },
+      {
+        "name": "Bãi Dài Cam Ranh",
+        "category": "beach",
+        "duration": "nửa ngày đến cả ngày",
+        "best_time": "sáng sớm hoặc chiều",
+        "note": "Bãi biển hoang sơ dài 10km cách Nha Trang 30 phút. Nước trong vắt, ít người, hoàn hảo cho chụp ảnh. Đi taxi hoặc thuê xe máy."
+      },
+      {
+        "name": "Phố đi bộ Trần Phú",
+        "category": "landmark",
+        "duration": "2–3 giờ",
+        "best_time": "tối",
+        "note": "Phố đêm sầm uất nhất Nha Trang. Bars, nhà hàng, phố ẩm thực. Xem biểu diễn đường phố."
+      },
+      {
+        "name": "Bảo tàng Hải dương học",
+        "category": "culture",
+        "duration": "1.5–2 giờ",
+        "best_time": "buổi sáng",
+        "note": "Bảo tàng hải dương học lớn nhất Việt Nam. Bể cá khổng lồ, bộ xương cá voi, trưng bày san hô. Trẻ em rất thích."
+      },
+      {
+        "name": "Lặn biển Hòn Mun",
+        "category": "adventure",
+        "duration": "nửa ngày",
+        "best_time": "sáng",
+        "note": "Khu bảo tồn biển với rạn san hô đẹp nhất vịnh Nha Trang. Lặn bình (scuba) hoặc lặn ngắm (snorkeling). Đặt tour qua resort."
+      },
+      {
+        "name": "Vinpearl Golf Nha Trang",
+        "category": "sport",
+        "price_from": 1600000,
+        "duration": "4–5 giờ (18 hố)",
+        "best_time": "sáng sớm 6:00–11:00",
+        "note": "Sân golf 18 hố trên đảo Hòn Tre đẳng cấp quốc tế, view nhìn ra vịnh Nha Trang tuyệt đẹp. Phí tàu thuyền đến đảo ĐÃ TÍNH trong giá. Green fee: 1.600.000đ (ngày thường) — 2.050.000đ (cuối tuần). Đặt tee-time qua vinpearl.com. Caddy, xe điện, cho thuê gậy đầy đủ."
+      },
+      {
+        "name": "Vinpearl Harbour – Bản Đồ Ẩm Thực",
+        "category": "food",
+        "price_from": 0,
+        "duration": "1.5–3 giờ",
+        "best_time": "buổi tối 17:00–22:00",
+        "note": "Khu ẩm thực ngoài trời ngay bờ vịnh Nha Trang với 50+ nhà hàng và gian hàng đại diện ẩm thực Việt Nam. Vào cổng MIỄN PHÍ — chỉ trả tiền món ăn. Cách trung tâm 2km, taxi/grab dễ dàng. Không cần đi đảo vẫn trải nghiệm được không khí Vinpearl. Đẹp nhất lúc 19h–21h."
+      },
+      {
+        "name": "Aquafield Nha Trang (Vinpearl Spa)",
+        "category": "wellness",
+        "price_from": 300000,
+        "duration": "2–3 giờ",
+        "best_time": "bất kỳ (không phụ thuộc thời tiết)",
+        "note": "Khu tắm khoáng Hàn Quốc phong cách Jjimjilbang trong tổ hợp Vinpearl. KHÔNG phải công viên nước. Phòng tắm hơi nóng-lạnh, bể ngâm khoáng, phòng nghỉ ngơi. Giá vé: từ 300.000đ/người. Thích hợp sau một ngày ra đảo mệt mỏi. Mặc quần áo spa được cung cấp."
+      }
+    ],
+    "food_must_try": [
+      "Bún cá dầm (đặc sản Nha Trang)",
+      "Nem nướng Ninh Hòa (đường 2/4)",
+      "Bánh căn & bánh ướt chả cá",
+      "Bún sứa tươi (đặc sản địa phương)",
+      "Hải sản tươi sống bến tàu Cầu Đá",
+      "Chả cá Nha Trang"
+    ]
+  },
+  "Phú Quốc": {
+    "description": "Đảo ngọc lớn nhất Việt Nam với bãi biển hoang sơ, rừng quốc gia, và tổ hợp giải trí Vinpearl đẳng cấp quốc tế.",
+    "attractions": [
+      {
+        "name": "Grand World Phú Quốc",
+        "category": "entertainment",
+        "duration": "buổi tối (5–6 giờ)",
+        "best_time": "từ 17:00 trở đi",
+        "note": "Khu phức hợp giải trí về đêm rộng 85ha. Phố Venice nổi, nhạc nước, show ánh sáng Harmony lúc 20h & 21h, hàng trăm nhà hàng quốc tế. Vào cổng MIỄN PHÍ — trả tiền theo dịch vụ bên trong. Đỉnh cao lúc 20h–22h, đặt bàn nhà hàng trước vào cuối tuần."
+      },
+      {
+        "name": "VinWonders Phú Quốc",
+        "category": "entertainment",
+        "duration": "cả ngày",
+        "best_time": "sáng sớm (8:00)",
+        "note": "Công viên chủ đề 5 khu: Discovery, Typhoon Water Park (nước), Underwater World (thủy cung), Wonder Valley, Kids' Land. Giá vé: 950.000đ/người lớn, 710.000đ/trẻ em. Đặt vé combo online tiết kiệm 15–20%. Mở cửa 8:00–21:00.",
+        "price_from": 950000
+      },
+      {
+        "name": "Vinpearl Safari Phú Quốc",
+        "category": "nature",
+        "duration": "3–4 giờ",
+        "best_time": "sáng 9h–12h",
+        "note": "Vườn thú hoang dã lớn nhất Đông Nam Á. Hổ, voi, hươu cao cổ, sư tử. Giá vé: 750.000đ/người lớn, 550.000đ/trẻ em (dưới 1m vào miễn phí). Xe bus tự lái, trẻ em rất thích. Kết hợp vé combo VinWonders+Safari tiết kiệm 30%.",
+        "price_from": 750000
+      },
+      {
+        "name": "Bãi Khem (Khem Beach)",
+        "category": "beach",
+        "duration": "nửa ngày đến cả ngày",
+        "best_time": "sáng sớm hoặc chiều",
+        "note": "Một trong những bãi biển đẹp nhất Việt Nam, CNN bình chọn. Cát trắng mịn, nước trong xanh ngọc. Nằm trong khuôn viên JW Marriott."
+      },
+      {
+        "name": "Rừng quốc gia Phú Quốc",
+        "category": "nature",
+        "duration": "nửa ngày",
+        "best_time": "sáng sớm tránh nắng",
+        "note": "70% diện tích đảo là rừng nguyên sinh. Trekking, xem đom đóm ban đêm. Thuê xe máy hay đặt tour sinh thái."
+      },
+      {
+        "name": "Dinh Cậu & Hoàng Hôn",
+        "category": "landmark",
+        "duration": "1–1.5 giờ",
+        "best_time": "17:00–18:30 (hoàng hôn)",
+        "note": "Điểm ngắm hoàng hôn đẹp nhất Phú Quốc. Chợ đêm Dinh Cậu bên cạnh, hải sản tươi, đồ lưu niệm."
+      },
+      {
+        "name": "Làng chài Hàm Ninh",
+        "category": "culture",
+        "duration": "1.5–2 giờ",
+        "best_time": "sáng sớm hoặc buổi sáng",
+        "note": "Làng chài cổ nhất Phú Quốc. Ghẹ Hàm Ninh nổi tiếng. Chợ hải sản buổi sáng sớm cực tươi, giá tốt hơn nhà hàng."
+      },
+      {
+        "name": "Tour câu cá & lặn san hô (Bắc Đảo)",
+        "category": "adventure",
+        "duration": "cả ngày",
+        "best_time": "tháng 11–4 (mùa khô)",
+        "note": "Cụm đảo Bắc: An Thới, Hòn Thơm. Lặn biển tuyệt đẹp, câu cá, BBQ trên tàu. Đặt tour qua resort hoặc cảng An Thới."
+      },
+      {
+        "name": "Vinpearl Golf Phú Quốc",
+        "category": "sport",
+        "price_from": 2500000,
+        "duration": "4–5 giờ (18 hố)",
+        "best_time": "sáng sớm 6:00–11:00",
+        "note": "Sân golf 18 hố Par 72 đạt chuẩn quốc tế, view nhìn ra biển xanh ngọc và rừng nguyên sinh. Giá green fee: 2.500.000đ (sáng) — 3.600.000đ (cao điểm/cuối tuần). Có night golf 18:00–21:00. Đặt tee-time trước qua vinpearl.com hoặc app. Cho thuê gậy, caddy, xe điện. Trung tâm golf hiện đại, thích hợp cả nghiệp dư lẫn pro."
+      }
+    ],
+    "food_must_try": [
+      "Ghẹ Hàm Ninh hấp gừng",
+      "Nhum nướng & nhum sống",
+      "Bún quậy Phú Quốc",
+      "Nước mắm Phú Quốc truyền thống",
+      "Gỏi cá trích (đặc sản địa phương)",
+      "Bánh canh ghẹ"
+    ]
+  },
+  "Hội An": {
+    "description": "Phố cổ UNESCO với kiến trúc cổ truyền độc đáo, nghề truyền thống thủ công và ẩm thực tinh tế bên sông Hoài.",
+    "attractions": [
+      {
+        "name": "Phố Cổ Hội An (UNESCO)",
+        "category": "culture",
+        "duration": "cả ngày hoặc buổi tối",
+        "best_time": "chiều và tối",
+        "note": "Di sản văn hóa thế giới UNESCO. Hàng trăm công trình cổ 200–400 năm. Đêm rằm thả đèn hoa đăng rực rỡ. Mua vé tham quan (120k/người)."
+      },
+      {
+        "name": "Làng gốm Thanh Hà",
+        "category": "culture",
+        "duration": "1.5–2 giờ",
+        "best_time": "buổi sáng",
+        "note": "Làng gốm 500 năm cách Phố Cổ 3km. Tự nặn gốm, xem nghệ nhân làm việc. Đi xe đạp từ phố cổ rất thú vị."
+      },
+      {
+        "name": "Làng rau Trà Quế",
+        "category": "culture",
+        "duration": "2 giờ",
+        "best_time": "sáng sớm",
+        "note": "Làng rau hữu cơ nổi tiếng. Trải nghiệm trồng rau, nấu ăn cùng người dân địa phương. Đặt tour cooking class."
+      },
+      {
+        "name": "Bãi biển An Bàng",
+        "category": "beach",
+        "duration": "nửa ngày",
+        "best_time": "sáng hoặc chiều",
+        "note": "Bãi biển đẹp, ít đông hơn Cửa Đại. Cách phố cổ 3km, thuê xe đạp. Nhiều quán cà phê, nhà hàng seafood ngay bờ biển."
+      },
+      {
+        "name": "Bãi biển Cửa Đại",
+        "category": "beach",
+        "duration": "nửa ngày",
+        "best_time": "sáng sớm",
+        "note": "Bãi biển gần phố cổ nhất (4km). Nhiều resort 5 sao (Four Seasons Nam Hai). Chú ý: bãi biển bị xói lở một số khu vực."
+      },
+      {
+        "name": "Tham quan Cù Lao Chàm",
+        "category": "adventure",
+        "duration": "cả ngày",
+        "best_time": "tháng 3–8 (biển êm)",
+        "note": "Đảo UNESCO Biosphere Reserve. Lặn biển san hô tuyệt đẹp, câu mực đêm. Tàu cao tốc từ cảng Cửa Đại (25 phút)."
+      },
+      {
+        "name": "Hoiana Resort & Grand World Show",
+        "category": "entertainment",
+        "duration": "buổi tối",
+        "best_time": "từ 19:00",
+        "note": "Khu resort & casino 5 sao với show biểu diễn nghệ thuật. Cách phố cổ 30 phút lái xe. Kiểm tra lịch show trước khi đến."
+      },
+      {
+        "name": "Chùa Cầu Nhật Bản",
+        "category": "culture",
+        "duration": "30 phút",
+        "best_time": "sáng sớm trước 9h",
+        "note": "Biểu tượng của Hội An, xây thế kỷ 18 bởi thương nhân Nhật Bản. Chụp ảnh đẹp nhất lúc sáng sớm ít người."
+      }
+    ],
+    "food_must_try": [
+      "Cao lầu Hội An (chỉ có ở Hội An)",
+      "Cơm gà Phố Hội (Bà Buội - đường Phan Chu Trinh)",
+      "Bánh mì Phượng (đường Phan Châu Trinh)",
+      "Mì Quảng Ông Hải",
+      "Bánh bao bánh vạc (White Rose dumplings)",
+      "Chè hạt sen Hội An"
+    ]
+  },
+  "Hạ Long": {
+    "description": "Vịnh Di sản Thiên nhiên Thế giới UNESCO với hàng nghìn đảo đá vôi kỳ vĩ, hang động huyền bí và văn hóa ngư dân làng chài.",
+    "attractions": [
+      {
+        "name": "Du thuyền vịnh Hạ Long (overnight cruise)",
+        "category": "adventure",
+        "duration": "1–3 ngày",
+        "best_time": "tháng 3–5 và 9–11 (thời tiết đẹp nhất)",
+        "note": "Trải nghiệm không thể bỏ qua. Kayak qua hang động, ngắm bình minh/hoàng hôn, câu mực đêm. Chọn thuyền hạng trung trở lên (Heritage/Bhaya Line)."
+      },
+      {
+        "name": "Hang Thiên Cung & Hang Đầu Gỗ",
+        "category": "nature",
+        "duration": "1.5–2 giờ mỗi hang",
+        "best_time": "sáng (8–11h)",
+        "note": "Hai hang động lớn nhất và đẹp nhất vịnh Hạ Long. Bên trong rộng lớn với thạch nhũ triệu năm. Vé riêng cho khách không đi tour."
+      },
+      {
+        "name": "Làng chài Cửa Vạn",
+        "category": "culture",
+        "duration": "2–3 giờ",
+        "best_time": "sáng sớm",
+        "note": "Làng chài nổi lớn nhất Hạ Long với hàng trăm hộ dân sống trên mặt biển. Kayak vào làng, trò chuyện ngư dân. Liệt kê vào UNESCO."
+      },
+      {
+        "name": "Đảo Ti Tốp",
+        "category": "beach",
+        "duration": "2–3 giờ",
+        "best_time": "buổi sáng",
+        "note": "Leo 427 bậc lên đỉnh đảo ngắm toàn cảnh vịnh — một trong những view đẹp nhất Hạ Long. Có bãi tắm đẹp ở chân đảo."
+      },
+      {
+        "name": "Bãi tắm Bãi Cháy & Cáp treo Sun World",
+        "category": "entertainment",
+        "duration": "nửa ngày",
+        "best_time": "chiều tối",
+        "note": "Cáp treo dài 1.2km vượt vịnh Hạ Long nối Bãi Cháy – Núi Bài Thơ. Sun World với trò chơi cảm giác mạnh, view vịnh từ trên cao."
+      },
+      {
+        "name": "Vinpearl Golf Club Hạ Long",
+        "category": "sport",
+        "duration": "4–5 giờ (18 hố)",
+        "best_time": "sáng sớm",
+        "note": "Sân golf 18 hố view vịnh Hạ Long đẳng cấp quốc tế. Đặt tee-time trước qua Vinpearl."
+      },
+      {
+        "name": "Vịnh Lan Hạ (Cát Bà)",
+        "category": "nature",
+        "duration": "cả ngày",
+        "best_time": "tháng 4–10",
+        "note": "Vịnh nhỏ hơn Hạ Long nhưng ít khách hơn, san hô đẹp hơn. Kết hợp tour kayak + lặn biển + khám phá Vườn Quốc gia Cát Bà."
+      }
+    ],
+    "food_must_try": [
+      "Chả mực Hạ Long",
+      "Hàu sữa nướng phô mai",
+      "Tôm hùm nướng (trên thuyền)",
+      "Bề bề rang muối",
+      "Sò huyết & nghêu hấp sả",
+      "Bánh cuốn chả mực"
+    ]
+  },
+  "Đà Lạt": {
+    "description": "Thành phố sương mù xứ ngàn thông, khí hậu mát mẻ quanh năm với vườn hoa rực rỡ, đồi chè và kiến trúc Pháp thuộc địa thơ mộng.",
+    "attractions": [
+      {
+        "name": "Vườn hoa Đà Lạt",
+        "category": "nature",
+        "duration": "1.5–2 giờ",
+        "best_time": "sáng (8–11h) — ánh sáng đẹp nhất",
+        "note": "Vườn hoa quốc gia với hàng trăm loài hoa. Hoa hướng dương, hồng, lan, cẩm tú cầu. Tháng 12 là Lễ hội hoa Đà Lạt — đẹp nhất năm."
+      },
+      {
+        "name": "Hồ Xuân Hương",
+        "category": "landmark",
+        "duration": "1–1.5 giờ",
+        "best_time": "sáng sớm có sương hoặc chiều tà",
+        "note": "Hồ trung tâm thành phố, đi bộ quanh hồ 5km. Sáng sớm có sương mù huyền ảo. Thuê xe đạp đôi, chụp ảnh rất đẹp."
+      },
+      {
+        "name": "Đồi chè Cầu Đất",
+        "category": "nature",
+        "duration": "nửa ngày",
+        "best_time": "sáng sớm (5:30–8h) khi có mây & sương",
+        "note": "Đồi chè xanh mướt bậc thang, sương mù lãng mạn buổi sáng sớm. Thuê xe máy từ trung tâm 30 phút. Hái chè trải nghiệm 30k/người."
+      },
+      {
+        "name": "Bà Nà Hills từ Đà Lạt (half-day trip)",
+        "category": "adventure",
+        "duration": "cả ngày",
+        "best_time": "sáng",
+        "note": "Cách Đà Lạt 3 tiếng xe, thường kết hợp khi ghé Đà Nẵng. Nếu ở Đà Lạt, ưu tiên thác Datanla và Langbiang hơn."
+      },
+      {
+        "name": "Thác Datanla",
+        "category": "adventure",
+        "duration": "1.5–2 giờ",
+        "best_time": "buổi sáng",
+        "note": "Thác nước đẹp với máng trượt alpine coaster 1km rất thú vị. Trẻ em từ 5 tuổi trở lên có thể chơi. Giá vé 50k."
+      },
+      {
+        "name": "Đỉnh LangBiang (2.169m)",
+        "category": "adventure",
+        "duration": "nửa ngày",
+        "best_time": "sáng sớm trước 8h",
+        "note": "Đỉnh núi cao nhất khu vực Đà Lạt. Leo bộ hoặc xe jeep 4WD đến đỉnh. View 360° tuyệt vời. Tránh đi ngày mưa nguy hiểm."
+      },
+      {
+        "name": "Crazy House (Biệt thự Hằng Nga)",
+        "category": "culture",
+        "duration": "1 giờ",
+        "best_time": "bất kỳ",
+        "note": "Công trình kiến trúc siêu thực kỳ lạ nhất Việt Nam. Mê cung 3D, cầu treo, hang động. Vào bên trong khám phá rất thú vị."
+      },
+      {
+        "name": "Chợ Đà Lạt về đêm",
+        "category": "food",
+        "duration": "2–3 giờ",
+        "best_time": "17:00–22:00",
+        "note": "Khu chợ đêm sầm uất bậc nhất. Sữa đậu nành, bánh tráng nướng, mì xào, rau cải, dâu tây tươi, rượu vang Đà Lạt."
+      }
+    ],
+    "food_must_try": [
+      "Bánh tráng nướng chả lụa Đà Lạt",
+      "Avocado ice cream (kem bơ)",
+      "Dâu tây chấm chocolate Đà Lạt",
+      "Nem nướng Đà Lạt (khác với Nha Trang)",
+      "Bánh mì xíu mại",
+      "Rượu vang đỏ Đà Lạt"
+    ]
+  },
+  "Phan Thiết": {
+    "description": "Thủ đô kite-surfing châu Á với cồn cát đỏ & trắng nổi tiếng, bãi biển Mũi Né thơ mộng và làng chài truyền thống.",
+    "attractions": [
+      {
+        "name": "Đồi cát đỏ Mũi Né",
+        "category": "adventure",
+        "duration": "1.5–2 giờ",
+        "best_time": "bình minh 5:30–7:00 hoặc hoàng hôn",
+        "note": "Cồn cát đỏ rực rỡ cao 50m. Trượt cát bằng ván (15–30k thuê tại chỗ). Bình minh và hoàng hôn là thời điểm ánh sáng đẹp nhất. Đặt xe ôm tour từ resort."
+      },
+      {
+        "name": "Đồi cát trắng (Bàu Trắng)",
+        "category": "adventure",
+        "duration": "2–3 giờ",
+        "best_time": "sáng sớm",
+        "note": "Cồn cát trắng tinh khiết như sa mạc giữa rừng, cách Mũi Né 60km. Hồ nước xanh ngọc giữa đồi cát. Thuê xe jeep 4WD hoặc quai cát."
+      },
+      {
+        "name": "Kite-surfing & Wind-surfing",
+        "category": "adventure",
+        "duration": "nửa ngày đến cả ngày",
+        "best_time": "tháng 11–4 (gió đông bắc mạnh)",
+        "note": "Mũi Né là top destination kite-surfing châu Á. Học cơ bản trong 3 giờ (300–500k/buổi). Nhiều trường dạy quốc tế: C2Sky, Extreme Muidne."
+      },
+      {
+        "name": "Làng chài Mũi Né",
+        "category": "culture",
+        "duration": "1.5–2 giờ",
+        "best_time": "5:30–7:30 (thuyền về bờ)",
+        "note": "Chợ cá sáng sớm khi ngư dân cập bến. Xuồng thúng đầy cá tươi. Mua mực, cá ngừ, tôm hùm giá tốt. Chụp ảnh đẹp."
+      },
+      {
+        "name": "Tháp Chăm Pô Sha Inư",
+        "category": "culture",
+        "duration": "1 giờ",
+        "best_time": "buổi sáng",
+        "note": "Ba tháp Chăm thế kỷ 9 trên đồi cát nhìn ra biển. Di tích lịch sử quan trọng, kiến trúc Chăm Pa cổ đại còn nguyên vẹn."
+      },
+      {
+        "name": "Suối Tiên (Fairy Stream)",
+        "category": "nature",
+        "duration": "1.5–2 giờ",
+        "best_time": "sáng hoặc chiều",
+        "note": "Suối nhỏ chạy qua cồn cát đỏ và rừng tre, nước chỉ ngang mắt cá chân. Đi chân trần theo dòng suối (1km). Cảnh quan kỳ ảo, độc nhất."
+      },
+      {
+        "name": "Bãi Rạng & Xem bình minh",
+        "category": "beach",
+        "duration": "1–2 giờ",
+        "best_time": "bình minh 5:30–6:30",
+        "note": "Mũi đất nhỏ phía đông thành phố với bãi đá tự nhiên. Điểm xem bình minh đẹp nhất Phan Thiết. Nước biển trong xanh, ít người."
+      }
+    ],
+    "food_must_try": [
+      "Bánh căn Phan Thiết",
+      "Bánh rế chiên mật ong",
+      "Gỏi cá mai (đặc sản địa phương)",
+      "Nước mắm Phan Thiết",
+      "Hải sản tươi tại chợ Phan Thiết",
+      "Cơm tấm bì Bình Thuận"
+    ]
+  },
+  "Nam Hội An": {
+    "description": "Khu nghỉ dưỡng cao cấp cách Hội An 30km, nằm giữa rừng dừa và biển Quảng Nam. Trung tâm của tổ hợp Hoiana Resort & Vinpearl Nam Hội An.",
+    "attractions": [
+      {
+        "name": "VinWonders Nam Hội An",
+        "category": "entertainment",
+        "price_from": 650000,
+        "duration": "cả ngày",
+        "best_time": "sáng sớm 8:00",
+        "note": "Công viên giải trí quy mô lớn tại vùng biển Quảng Nam. Giá vé: 650.000đ/người lớn (full day), 450.000đ/trẻ em. Khu nước, trò chơi cảm giác mạnh, show văn hóa Việt Nam. Đặt vé online sớm để tránh hết vé dịp lễ tết. Mở 9:00–21:00."
+      },
+      {
+        "name": "Vinpearl Golf Nam Hội An",
+        "category": "sport",
+        "price_from": 1700000,
+        "duration": "4–5 giờ (18 hố)",
+        "best_time": "sáng sớm 6:00–10:00",
+        "note": "Sân golf 18 hố thiết kế theo phong cách links, view nhìn ra biển Quảng Nam và rừng dừa. Green fee: 1.700.000đ (ngày thường) — 1.950.000đ (cuối tuần). Đặt tee-time trước qua vinpearl.com. Caddy và xe điện đầy đủ. Thích hợp kết hợp nghỉ tại Hoiana Resort."
+      }
+    ],
+    "food_must_try": [
+      "Mì Quảng Nam truyền thống",
+      "Bánh đập kẹp thịt heo quay",
+      "Cao lầu Hội An (cách 30 phút)",
+      "Cơm gà Hội An",
+      "Hải sản tươi sống bãi biển Bình Minh"
+    ]
+  },
+  "Hải Phòng": {
+    "description": "Thành phố cảng lớn nhất miền Bắc với quần đảo Đảo Vũ Yên, Cát Bà hoang sơ và tổ hợp golf đẳng cấp quốc tế lớn nhất Việt Nam.",
+    "attractions": [
+      {
+        "name": "Vinpearl Golf Hải Phòng (Đảo Vũ Yên)",
+        "category": "sport",
+        "price_from": 1800000,
+        "duration": "4–5 giờ/9 hố hoặc 7–8 giờ/18 hố",
+        "best_time": "sáng sớm 6:00–11:00",
+        "note": "Tổ hợp golf lớn nhất Việt Nam với 36 hố (hai sân 18 hố: Seaside & Island) trên Đảo Vũ Yên. Green fee: 1.800.000đ (ngày thường) — 3.000.000đ (cuối tuần/sân đặc biệt). Đạt tiêu chuẩn PGA Tour có thể tổ chức giải. Tàu đưa đón từ cảng Hải Phòng đã bao gồm. Đặt trước 3–7 ngày qua vinpearl.com, đặc biệt cuối tuần."
+      },
+      {
+        "name": "Vườn Quốc gia Cát Bà",
+        "category": "nature",
+        "duration": "cả ngày",
+        "best_time": "tháng 4–10",
+        "note": "Vườn quốc gia với Voọc Cát Bà (loài khỉ quý hiếm nhất thế giới). Trekking rừng nhiệt đới, kayak hang động. Tàu cao tốc từ Hải Phòng 45 phút."
+      },
+      {
+        "name": "Đảo Cát Bà & Vịnh Lan Hạ",
+        "category": "beach",
+        "duration": "1–2 ngày",
+        "best_time": "tháng 5–10",
+        "note": "Cửa ngõ vào vịnh Lan Hạ — vịnh nhỏ hơn Hạ Long, ít khách, san hô đẹp hơn. Kayak, lặn biển, ngủ đêm trên thuyền. Từ Hải Phòng đi phà hoặc tàu cao tốc."
+      }
+    ],
+    "food_must_try": [
+      "Bánh đa cua Hải Phòng (đặc sản số 1)",
+      "Nem cua bể chiên",
+      "Bún cá rô đồng",
+      "Hải sản tươi cảng Cát Bà",
+      "Chả cá Hải Phòng",
+      "Bánh mì que Hải Phòng"
+    ]
+  },
+  "Nghệ An": {
+    "description": "Tỉnh ven biển miền Trung lớn nhất Việt Nam, quê hương Chủ tịch Hồ Chí Minh. Bãi biển Cửa Lò nổi tiếng và tổ hợp VinWonders Cửa Hội mới khai trương 2024.",
+    "attractions": [
+      {
+        "name": "VinWonders Cửa Hội (Nghệ An)",
+        "category": "entertainment",
+        "price_from": 80000,
+        "duration": "cả ngày",
+        "best_time": "sáng sớm 8:00",
+        "note": "Công viên giải trí và nghỉ dưỡng mới nhất của Vinpearl, khai trương tháng 6/2024. Giá vé đa dạng: 80.000đ (cáp treo Hòn Ngư) đến 400.000đ (vé combo full access). Cáp treo vượt biển ra đảo Hòn Ngư — trải nghiệm độc đáo nhất. Công viên nước, khu trò chơi, bãi biển nhân tạo. Giá cạnh tranh nhất trong chuỗi VinWonders. Mở cửa 8:00–20:00 hàng ngày."
+      },
+      {
+        "name": "Bãi biển Cửa Lò",
+        "category": "beach",
+        "duration": "nửa ngày đến cả ngày",
+        "best_time": "tháng 5–8 (mùa hè miền Bắc)",
+        "note": "Bãi biển dài 10km nổi tiếng nhất Nghệ An. Sóng biển vừa phải, nước trong xanh. Hải sản tươi sống giá rẻ hơn 50% so với Nha Trang hay Phú Quốc. Đông du khách dịp hè, nên đặt phòng sớm từ tháng 4."
+      },
+      {
+        "name": "Quê hương Chủ tịch Hồ Chí Minh (Kim Liên)",
+        "category": "culture",
+        "duration": "2–3 giờ",
+        "best_time": "sáng",
+        "note": "Làng Sen — quê ngoại Bác Hồ ở xã Kim Liên, cách Vinh 14km. Nhà thờ họ Nguyễn Sinh, nhà tranh đơn sơ, bảo tàng hiện vật lịch sử. Điểm tham quan văn hóa lịch sử quan trọng nhất Nghệ An."
+      },
+      {
+        "name": "Vườn Quốc gia Pù Mát",
+        "category": "nature",
+        "duration": "cả ngày hoặc 2 ngày",
+        "best_time": "tháng 10–4 (tránh mùa mưa)",
+        "note": "Rừng nguyên sinh rộng 94.000ha trên dãy Trường Sơn. Sao la, voi, hổ. Trekking, thác Khe Kèm hùng vĩ cao 135m. Đặt tour sinh thái qua trung tâm du lịch Pù Mát."
+      }
+    ],
+    "food_must_try": [
+      "Cháo lươn Nghệ An (đặc sản số 1)",
+      "Tương bần Nam Đàn",
+      "Cam Vinh (mùa thu)",
+      "Hải sản Cửa Lò (tôm, ghẹ, sò điệp)",
+      "Bánh mướt (bánh cuốn Nghệ An)",
+      "Chè lam Phủ Quỳ"
+    ]
+  },
+  "Hà Tĩnh": {
+    "description": "Vùng biển Bắc Trung Bộ yên bình với bãi Thiên Cầm hoang sơ, di tích lịch sử Ngã ba Đồng Lộc và khu nghỉ dưỡng Vinpearl Cửa Sót. Điểm đến lý tưởng cho kỳ nghỉ gia đình tránh đông đúc.",
+    "attractions": [
+      {
+        "name": "Bãi biển Thiên Cầm",
+        "category": "beach",
+        "duration": "Nửa ngày",
+        "best_time": "Sáng sớm hoặc chiều mát",
+        "note": "Bãi biển hoang sơ đẹp nhất Hà Tĩnh, cách Vinpearl Cửa Sót ~30km"
+      },
+      {
+        "name": "Bãi biển Cửa Sót (Lộc Hà)",
+        "category": "beach",
+        "duration": "2-3 giờ",
+        "best_time": "Chiều",
+        "note": "Ngay tại Vinpearl Cửa Sót, làng chài truyền thống, hải sản tươi"
+      },
+      {
+        "name": "Ngã ba Đồng Lộc",
+        "category": "historical",
+        "duration": "2-3 giờ",
+        "best_time": "Sáng",
+        "note": "Di tích lịch sử quốc gia đặc biệt — 10 nữ thanh niên xung phong"
+      },
+      {
+        "name": "Hồ Kẻ Gỗ",
+        "category": "nature",
+        "duration": "Nửa ngày",
+        "best_time": "Sáng",
+        "note": "Hồ nước ngọt lớn giữa rừng, đi thuyền ngắm cảnh"
+      },
+      {
+        "name": "Chùa Hương Tích (Hoan Châu đệ nhất danh lam)",
+        "category": "spiritual",
+        "duration": "Nửa ngày",
+        "best_time": "Sáng sớm",
+        "note": "Trên núi Hồng Lĩnh, có cáp treo"
+      }
+    ],
+    "food_must_try": [
+      "Kẹo cu đơ",
+      "Mực nháy Vũng Áng",
+      "Ram bánh mướt",
+      "Gỏi cá đục",
+      "Bánh bèo Hà Tĩnh"
+    ]
+  },
+  "Bắc Ninh": {
+    "description": "Cái nôi của dân ca Quan họ (UNESCO), vùng đất Kinh Bắc ngàn năm văn hiến với đền chùa cổ kính và làng nghề truyền thống. Cách Hà Nội ~30km, phù hợp khách công tác kết hợp khám phá văn hóa.",
+    "attractions": [
+      {
+        "name": "Đền Đô (Đền Lý Bát Đế)",
+        "category": "historical",
+        "duration": "1-2 giờ",
+        "best_time": "Sáng",
+        "note": "Thờ 8 vị vua nhà Lý, kiến trúc cổ kính"
+      },
+      {
+        "name": "Chùa Phật Tích",
+        "category": "spiritual",
+        "duration": "1-2 giờ",
+        "best_time": "Sáng",
+        "note": "Tượng Phật A Di Đà bằng đá thời Lý ngàn năm tuổi"
+      },
+      {
+        "name": "Làng tranh Đông Hồ",
+        "category": "culture",
+        "duration": "2-3 giờ",
+        "best_time": "Sáng hoặc chiều",
+        "note": "Làng nghề tranh dân gian nổi tiếng, mua tranh làm quà"
+      },
+      {
+        "name": "Nghe hát Quan họ trên thuyền",
+        "category": "culture",
+        "duration": "1-2 giờ",
+        "best_time": "Cuối tuần / lễ hội",
+        "note": "Di sản văn hóa phi vật thể UNESCO — hội Lim tháng Giêng"
+      },
+      {
+        "name": "Chùa Dâu",
+        "category": "spiritual",
+        "duration": "1 giờ",
+        "best_time": "Sáng",
+        "note": "Ngôi chùa Phật giáo cổ nhất Việt Nam (thế kỷ 2)"
+      }
+    ],
+    "food_must_try": [
+      "Bánh phu thê Đình Bảng",
+      "Nem Bùi",
+      "Bánh tẻ làng Chờ",
+      "Cháo thái Đình Tổ",
+      "Gà Hồ"
+    ]
+  }
+}

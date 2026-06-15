@@ -1,0 +1,158 @@
+[
+  {
+    "id": "conference-fullday",
+    "name": "Hội nghị trọn ngày",
+    "type": "conference",
+    "icon": "🏛️",
+    "tagline": "Tổ chức sự kiện doanh nghiệp chuyên nghiệp từ A đến Z",
+    "min_pax": 50,
+    "max_pax": 600,
+    "price_per_pax": 850000,
+    "price_note": "Giá trên người / ngày",
+    "includes": [
+      "Thuê phòng hội nghị trọn ngày (8h–18h)",
+      "Coffee break buổi sáng & chiều",
+      "Buffet trưa tại nhà hàng",
+      "Nước uống không giới hạn",
+      "Thiết bị AV: máy chiếu, micro, màn hình",
+      "Wifi tốc độ cao riêng biệt",
+      "Stationery: notepad, bút, name tag",
+      "1 nhân viên kỹ thuật hỗ trợ suốt ngày",
+      "Bãi đậu xe miễn phí"
+    ],
+    "optional_addons": [
+      "Phiên dịch đồng bộ (+500,000/ngôn ngữ)",
+      "Ghi hình & livestream (+3,000,000)",
+      "Dinner tiệc gala buổi tối",
+      "Phòng nghỉ theo đoàn (giá ưu đãi)"
+    ],
+    "validity": "Quanh năm — đặt trước 14 ngày",
+    "tags": ["conference", "corporate", "seminar"],
+    "image": "https://picsum.photos/seed/corporate-conference-event/800/500"
+  },
+  {
+    "id": "wedding-premium",
+    "name": "Tiệc cưới Premium",
+    "type": "wedding",
+    "icon": "💍",
+    "tagline": "Ngày trọng đại hoàn hảo theo phong cách riêng của bạn",
+    "min_pax": 100,
+    "max_pax": 600,
+    "price_per_pax": 1200000,
+    "price_note": "Giá trên khách mời",
+    "includes": [
+      "Thuê Grand Ballroom hoặc Garden Lawn",
+      "Trang trí hoa tươi theo chủ đề",
+      "Tiệc buffet hoặc set menu 6 món",
+      "Bánh cưới 3 tầng",
+      "DJ & hệ thống âm nhạc chuyên nghiệp",
+      "MC song ngữ Việt–Anh",
+      "Phòng cô dâu & chú rể riêng",
+      "Chụp ảnh phóng sự cưới 8 tiếng",
+      "Xe hoa rước dâu",
+      "1 đêm Honeymoon Suite miễn phí"
+    ],
+    "optional_addons": [
+      "Pháo hoa mini (+8,000,000)",
+      "Quay phim cinematic (+15,000,000)",
+      "Áo dài đôi thiết kế riêng",
+      "Show ca nhạc sống (+20,000,000)"
+    ],
+    "validity": "Đặt chỗ trước 3–6 tháng",
+    "tags": ["wedding", "luxury", "romantic"],
+    "image": "https://picsum.photos/seed/wedding-ballroom-flowers/800/500"
+  },
+  {
+    "id": "gala-dinner",
+    "name": "Gala Dinner & Awards",
+    "type": "gala",
+    "icon": "🥂",
+    "tagline": "Đêm gala đẳng cấp để vinh danh và kết nối",
+    "min_pax": 80,
+    "max_pax": 400,
+    "price_per_pax": 1500000,
+    "price_note": "Giá trên khách mời / đêm",
+    "includes": [
+      "Thuê phòng hoặc bãi ngoài trời (buổi tối)",
+      "Cocktail reception 1 tiếng",
+      "Set menu 5 món fine dining",
+      "Rượu vang & bia nhập khẩu (2 chai/bàn)",
+      "Trang trí sân khấu & ánh sáng sân khấu",
+      "PA system & lighting show",
+      "Backdrop & vật phẩm in ấn theo theme",
+      "MC chuyên nghiệp",
+      "Photo booth với props"
+    ],
+    "optional_addons": [
+      "Award trophy/plaque thiết kế riêng",
+      "Live band (+25,000,000)",
+      "Gói quà lưu niệm cho khách",
+      "After-party DJ set"
+    ],
+    "validity": "Quanh năm — đặt trước 21 ngày",
+    "tags": ["gala", "awards", "corporate", "luxury"],
+    "image": "https://picsum.photos/seed/gala-dinner-awards/800/500"
+  },
+  {
+    "id": "team-building",
+    "name": "Team Building Resort",
+    "type": "team-building",
+    "icon": "🏆",
+    "tagline": "Gắn kết đội ngũ — nâng cao hiệu suất — trải nghiệm đáng nhớ",
+    "min_pax": 20,
+    "max_pax": 300,
+    "price_per_pax": 1100000,
+    "price_note": "Giá trên người / ngày + 1 đêm",
+    "includes": [
+      "1 đêm lưu trú (phòng đôi chia sẻ)",
+      "Ăn sáng buffet",
+      "Các hoạt động team building ngoài trời (4h)",
+      "Bãi biển riêng cho hoạt động nhóm",
+      "Facilitator chuyên nghiệp dẫn chương trình",
+      "Vật dụng team building: áo thể thao, phụ kiện",
+      "Tiệc BBQ ngoài trời buổi tối",
+      "Giải thưởng cho đội thắng cuộc"
+    ],
+    "optional_addons": [
+      "Workshop kỹ năng (leadership, communication)",
+      "Trò chơi Amazing Race trong khu resort",
+      "Thuê xe đạp / kayak / jet ski",
+      "Buổi tối lửa trại & acoustic"
+    ],
+    "validity": "Thứ 6 & cuối tuần — đặt trước 7 ngày",
+    "tags": ["team-building", "corporate", "outdoor", "fun"],
+    "image": "https://picsum.photos/seed/team-building-beach-resort/800/500"
+  },
+  {
+    "id": "product-launch",
+    "name": "Ra mắt sản phẩm & Họp báo",
+    "type": "launch",
+    "icon": "🚀",
+    "tagline": "Tạo ấn tượng mạnh trong ngày ra mắt thương hiệu",
+    "min_pax": 30,
+    "max_pax": 200,
+    "price_per_pax": 0,
+    "price_note": "Liên hệ báo giá theo yêu cầu",
+    "includes": [
+      "Thiết kế concept sự kiện cùng event planner",
+      "Thuê không gian phù hợp (phòng hoặc ngoài trời)",
+      "Stage setup chuyên nghiệp với backdrop brand",
+      "LED wall 10m × 4m",
+      "Hệ thống ánh sáng & âm thanh cao cấp",
+      "Media area cho phóng viên",
+      "Tiệc cocktail reception",
+      "Phục vụ teabreak & snack",
+      "Nhân viên lễ tân & PG/PB",
+      "Wifi sự kiện tốc độ cao"
+    ],
+    "optional_addons": [
+      "Livestream đa nền tảng",
+      "Gói truyền thông & PR",
+      "Quà tặng báo chí thiết kế riêng",
+      "Bãi triển lãm sản phẩm"
+    ],
+    "validity": "Quanh năm — tư vấn miễn phí",
+    "tags": ["launch", "corporate", "media", "pr"],
+    "image": "https://picsum.photos/seed/product-launch-event/800/500"
+  }
+]

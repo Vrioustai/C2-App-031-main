@@ -1,0 +1,246 @@
+(function ($, Drupal) {
+  function vinpearlMiceSlickSlide() {
+    if($('.n-dd-mice__topbanner__slider').length){
+      $('.n-dd-mice__topbanner__slider').slick({
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        autoplay:true,
+        autoplaySpeed: 4000,
+        speed: 2000,
+        fade: true,
+        arrows: false,
+        dots: true,
+        loop: false,
+        cssEase: 'cubic-bezier(0.7, 0, 0.3, 1)',
+        touchThreshold: 100,
+        responsive: [
+          {
+            breakpoint: 767,
+            settings: {
+              slidesToShow: 1,
+            }
+          },
+          {
+            breakpoint: 575,
+            settings: {
+              slidesToShow: 1,
+            }
+          }
+        ]
+      });
+    }
+  }
+
+  function photoGallery() {
+    if($('[data-fancybox]').length > 0 && $('.mice-gallery__wapper').length) {
+      $('[data-fancybox]').fancybox({
+        // Options will go here
+        buttons : [
+          'close'
+        ],
+        wheel : false,
+        transitionEffect: "slide",
+        loop            : true,
+        toolbar         : false,
+        clickContent    : false
+      });
+    }
+  }
+
+  function vinpearlMiceExperienceSlick() {
+    if($('.mice__experience__slider .view-content').length){
+      if($(window).width() >= 768){
+        $('.mice__experience__slider .view-content').slick({
+          slidesToShow: 2,
+          slidesToScroll: 1,
+          arrows: true,
+          dots: false,
+          loop: false,
+          prevArrow: '<button class="slick-prev slick-arrow" type="button"><img src="https://statics.vinpearl.com/files/img/common/arrow-left-cta-white-orange.svg" class="slide-arrow ok-hover prev-arrow"><img src="https://statics.vinpearl.com/files/img/common/arrow-left-cta-orange.svg" class="slide-arrow not-hover prev-arrow"></button>',
+          nextArrow: '<button class="slick-next slick-arrow" type="button"><img src="https://statics.vinpearl.com/files/img/common/arrow-right-cta-white-orange.svg" class="slide-arrow ok-hover prev-arrow"><img src="https://statics.vinpearl.com/files/img/common/arrow-right-v2-cta-orange.svg" class="slide-arrow not-hover prev-arrow"></button>',
+        });
+      }
+      else {
+        $('.mice__experience__slider .view-content').slick({
+          slidesToShow: 1,
+          slidesToScroll: 1,
+          arrows: true,
+          dots: false,
+          loop: false,
+          prevArrow: '<button class="slick-prev slick-arrow" type="button"><img src="https://statics.vinpearl.com/files/img/common/arrow-left-cta-white-orange.svg" class="slide-arrow ok-hover prev-arrow"><img src="https://statics.vinpearl.com/files/img/common/arrow-left-cta-orange.svg" class="slide-arrow not-hover prev-arrow"></button>',
+          nextArrow: '<button class="slick-next slick-arrow" type="button"><img src="https://statics.vinpearl.com/files/img/common/arrow-right-cta-white-orange.svg" class="slide-arrow ok-hover prev-arrow"><img src="https://statics.vinpearl.com/files/img/common/arrow-right-v2-cta-orange.svg" class="slide-arrow not-hover prev-arrow"></button>',
+        });
+      }
+    }
+  }
+
+  function addTypeToWebformV2() {
+    if ($('.p-wedding-hotel').length) {
+      $('input[data-drupal-selector="edit-type"]').val(Drupal.t('Wedding'));
+    }
+    else if ($('.node-hotel.p-meeting').length) {
+      $('input[data-drupal-selector="edit-type"]').val(Drupal.t('Meeting'));
+    }
+    
+    if ($('.webform-submission-vinpearl-mice-form').length) {
+      if ($('.ht_mobile_hide p.footer-header__mail-phone span').text().trim() != '') {
+        $('input[name="received_email"]').val($('.ht_mobile_hide p.footer-header__mail-phone span').text().trim());
+      }
+      else {
+        $('input[name="received_email"]').val('v.ados17-vp@vinpearl.com');
+      }
+      $('input[name="language"]').val(drupalSettings.hms_langcode);
+    }
+  }
+
+  function isEmail(email) {
+    var regex = /^([a-zA-Z0-9_.+-])+\@(([a-zA-Z0-9-])+\.)+([a-zA-Z0-9]{2,4})+$/;
+    return regex.test(email);
+  }
+
+  function checkErrorInput() {
+    $('.webform-submission-vinpearl-mice-form .form-item-ten-khach-hang').append('<div class="form-item-name--error-message"></div>');
+    $('.webform-submission-vinpearl-mice-form .form-type-email').append('<div class="form-item-mail--error-message"></div>');
+    $('.webform-submission-vinpearl-mice-form .form-item-so-dien-thoai').append('<div class="form-item-phone--error-message"></div>');
+    $.fn.inputFilter = function(callback, errMsg) {
+      return this.on("input keydown keyup", function(e) {
+        if (callback(this.value)) {
+          $(this).trigger("err", errMsg);
+          return false;
+        }
+      });
+    };
+    var input_mail = false;
+    $('.webform-submission-vinpearl-mice-form .form-item-ten-khach-hang input').inputFilter(function(value) {
+      if (value != '') {
+        $(".form-item-name--error-message").text('');
+        input_mail = isEmail($('.webform-submission-vinpearl-mice-form .form-type-email input').val());
+        var input_sdt = $('.webform-submission-vinpearl-mice-form .form-item-ten-khach-hang input').val();
+        if (input_mail && value != '' && input_sdt != '') {
+          $('.webform-submission-vinpearl-mice-form .webform-actions').removeClass('action-none');
+        }
+        else {
+          $('.webform-submission-vinpearl-mice-form .webform-actions').addClass('action-none');
+        }
+      }
+      else {
+        $('.webform-submission-vinpearl-mice-form .webform-actions').addClass('action-none');
+        $(".form-item-name--error-message").text(Drupal.t('Tên khách hàng là bắt buộc'));
+      }
+    });
+
+    $('.webform-submission-vinpearl-mice-form .form-type-email input').inputFilter(function(value) {
+      if (value != '') {
+        if (input_mail) {
+          $(".form-item-mail--error-message").text('');
+        }
+        else {
+          $('.form-item-mail--error-message').text(Drupal.t('Email không đúng'));
+        }
+        input_mail = isEmail(value);
+        var input_ten = $('.webform-submission-vinpearl-mice-form .form-item-ten-khach-hang input').val();
+        var input_sdt = $('.webform-submission-vinpearl-mice-form .form-item-so-dien-thoai input').val();
+        if (input_mail &&  input_ten != '' && input_sdt != '') {
+          $('.webform-submission-vinpearl-mice-form .webform-actions').removeClass('action-none');
+        }
+        else {
+          $('.webform-submission-vinpearl-mice-form .webform-actions').addClass('action-none');
+        }
+      }
+      else {
+        $('.webform-submission-vinpearl-mice-form .webform-actions').addClass('action-none');
+        $('.form-item-mail--error-message').text(Drupal.t('Email là bắt buộc'));
+      }
+    });
+    
+    $('.webform-submission-vinpearl-mice-form .form-item-so-dien-thoai input').inputFilter(function(value) {
+      if (value != '' && value.length >= 9 && value.length <= 10) {
+        input_mail = isEmail($('.webform-submission-vinpearl-mice-form .form-type-email input').val());
+        var input_ten = $('.webform-submission-vinpearl-mice-form .form-item-so-dien-thoai input').val();
+        if (input_mail && input_ten != '' && value != '') {
+          $('.webform-submission-vinpearl-mice-form .webform-actions').removeClass('action-none');
+        }
+        else {
+          $('.webform-submission-vinpearl-mice-form .webform-actions').addClass('action-none');
+        }
+      }
+      else {
+        $('.webform-submission-vinpearl-mice-form .webform-actions').addClass('action-none');
+      }
+
+      if (value != '') {
+        if (value.length >= 9 && value.length <= 10) {
+          $('.form-item-phone--error-message').text(Drupal.t(''));
+        }
+        else {
+          $('.form-item-phone--error-message').text(Drupal.t('Số điện thoại không đúng'));
+        }
+      }
+      else {
+        $('.form-item-phone--error-message').text(Drupal.t('Số điện thoại là bắt buộc'));
+      }
+    });
+  }
+
+  Drupal.behaviors.script_mice = {
+    attach:function () {
+      vinpearlMiceSlickSlide();
+      vinpearlMiceExperienceSlick();
+      photoGallery();
+      checkErrorInput();
+      addTypeToWebformV2();
+      // $('.webform-submission-vinpearl-mice-form .form-item-ngay-du-kien input[type="date"]').datepicker({
+      //   dateFormat: 'yy-mm-dd'
+      // });
+      $('select').selectpicker();
+      if (jQuery('.form-item-dia-diem-to-chuc').length) {
+        let text = 'Select';
+        if (drupalSettings.lang == 'vi') {
+          text = 'Chọn';
+        }
+        else if (drupalSettings.lang == 'zh') {
+          text = '选择';
+        }
+        else if (drupalSettings.lang == 'ko') {
+          text = '선택하다';
+        }
+        else if (drupalSettings.lang == 'ru') {
+          text = 'Выбирать';
+        }
+        
+        jQuery('.form-item-dia-diem-to-chuc .filter-option-inner-inner').text(text);
+      }
+      if($(window).width() < 768){
+        if($('.view-id-kieu_node_functions.view-display-id-block_2 .view-content').length){
+          $('.view-id-kieu_node_functions.view-display-id-block_2 .view-content').slick({
+            slidesToShow: 1,
+            slidesToScroll: 1,
+            arrows: false,
+            dots: false,
+            loop: false,
+            infinite: false
+          });
+        }
+      }
+
+      if(jQuery(window).width() <= 768){
+        jQuery('.mice-doi-tac__wapper .field--type-image').slick({
+          slidesToShow: 3,
+          slidesToScroll: 1,
+          arrows: true,
+          dots: false,
+          loop: false,
+          prevArrow: '<button class="slick-prev slick-arrow" type="button"><img src="https://statics.vinpearl.com/files/img/common/arrow-left-cta-white-orange.svg" class="slide-arrow ok-hover prev-arrow"><img src="https://statics.vinpearl.com/files/img/common/arrow-left-cta-orange.svg" class="slide-arrow not-hover prev-arrow"></button>',
+          responsive: [
+            {
+              breakpoint: 575,
+              settings: {
+                slidesToShow: 2,
+              }
+            }
+          ]
+        });
+      }
+    },
+  };
+})(jQuery, Drupal);

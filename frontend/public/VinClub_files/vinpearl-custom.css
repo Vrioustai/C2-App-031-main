@@ -1,0 +1,12 @@
+.profile_screen_button{
+    box-sizing: unset;
+}
+.cw_form_label{
+    font-family: inherit;
+}
+#profile_screen input:last-of-type {
+    margin-bottom: 0px !important;
+}
+#profile_screen_button_container{
+    padding-top:25px;
+}

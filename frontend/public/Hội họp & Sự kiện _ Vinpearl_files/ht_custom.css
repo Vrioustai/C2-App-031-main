@@ -1,0 +1,109 @@
+form:not([data-drupal-selector="node-restaurant-vinpearl-form"]):not([data-drupal-selector="node-restaurant-vinpearl-edit-form"]) .layout-region.layout-region-node-main>div {
+    border: 1px solid #bfbfbf;
+    padding: 0 15px;
+    border-radius: 4px;
+    margin: 20px 0;
+}
+
+[data-drupal-selector="node-restaurant-vinpearl-form"] #edit-field-gallery-table tr,
+[data-drupal-selector="node-restaurant-vinpearl-edit-form"] #edit-field-gallery-table tr {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 0;
+}
+
+.details-wrapper {
+    overflow: auto;
+}
+
+table#field-thong-tin-mat-bang-phong-values .field-group-tabs-wrapper .vertical-tabs__panes, 
+table#field-thong-tin-mat-bang-phong-2-values .field-group-tabs-wrapper .vertical-tabs__panes {
+    margin: 0;
+}
+
+.floor-phan-image-1, 
+.floor-phan-image-2 {
+    position: relative;
+}
+
+.floor-phan-image-1 img, 
+.floor-phan-image-2 img {
+    height: auto;
+    max-width: 768px;
+    object-fit: cover;
+}
+
+.node-diem-den-mice-vinpearl-form {
+    position: relative;
+}
+
+.modal-add-id-room {
+    display: inline-block;
+    position: absolute;
+    top: 500px;
+    left: 500px;
+    background: #fff;
+    padding: 20px !important;
+}
+
+.modal-add-id-room.hide, 
+#edit-field-custom-code-1-wrapper, 
+#edit-field-custom-code-2-wrapper {
+    display: none;
+}
+
+.modal-add-id-room .modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.modal-add-id-room .modal-header h2 {
+    font-size: 16px;
+    margin: 0;
+}
+
+.modal-add-id-room .modal-header span {
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.modal-add-id-room input#code-id-modal {
+    margin: 10px 0;
+    height: 30px;
+    padding: 0 10px;
+}
+
+.modal-add-id-room span.modal-toggle {
+    cursor: pointer;
+    border: 1px solid #bfbfbf;
+    padding: 3px 8px;
+    border-radius: 5px;
+    margin-right: 10px;
+    display: inline-block;
+    margin-top: 5px;
+    color: #fff;
+}
+
+.modal-add-id-room  span.modal-button-add {
+    background-color: #5cb85c;
+    border-color: #4cae4c;
+}
+
+.modal-add-id-room  span.modal-button-remove {
+    background-color: #d9534f;
+    border-color: #d43f3a;
+}
+
+.btn-ru a {
+    background: #0071b8;
+    border-color: #0071b8;
+    color: #fff;
+    padding: 7px 15px;
+    border-radius: 5px;
+    margin-top: 10px;
+    display: inline-block;
+    font-weight: 600;
+    text-decoration: none;
+}

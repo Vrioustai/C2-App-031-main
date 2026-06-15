@@ -1,0 +1,120 @@
+(function ($, Drupal) {
+  Drupal.behaviors.pearlclub_overview = {
+    attach: function (context, settings) {
+      Drupal.pearlclub_overview.run(context);
+    }
+  };
+
+  // Main
+  Drupal.pearlclub_overview = Drupal.pearlclub_overview || {};
+
+  // Run
+  Drupal.pearlclub_overview.run = function(context) {
+    $(document, context).once('pearlclub_overview').each(function() {
+      Drupal.pearlclub_overview.benefitExploreBlock();
+      Drupal.pearlclub_overview.triggerBookingSearch();
+    });
+  };
+
+  Drupal.pearlclub_overview.benefitExploreBlock = function() {
+    let init = false;
+    let click = false;
+    const benefitSwiper = new Swiper(".benefit-swiper .swiper-container", {
+      autoplay: {
+        delay: 6700,
+        disableOnInteraction: false
+      },
+      speed: 500,
+      noSwiping: true,
+      noSwipingClass: 'swiper-slide',
+      // loop: true,
+      on: {
+        init: function () {
+          $('.fraction-bar .item[data-index=1]').addClass('active');
+          $('.fraction-bar .item[data-index=1] .name').addClass('current');
+          $('.fraction-bar .fraction-line[data-index=1]').addClass('run');
+          init = true;
+        },
+        slideChangeTransitionStart: function () {
+        },
+        slideChange: function () {
+          let index = parseInt(this.realIndex) + 1;
+          $('.name.current').removeClass('current');
+          $('.fraction-bar .item[data-index=' + index + '] .name').addClass('current');
+          if(index != 1) {
+            if(click) {
+              $('.fraction-bar .item[data-index=' + (index + 1) + ']').removeClass('active');
+              $('.fraction-bar .fraction-line[data-index=' + index + ']').removeClass('run');
+              $('.fraction-bar .fraction-line[data-index=' + index + ']').removeClass('done');
+              click = false;
+              setTimeout(function() {
+                $('.fraction-bar .item[data-index=' + index + ']').addClass('active');
+                $('.fraction-bar .fraction-line[data-index=' + index + ']').addClass('run');
+              }, 50);
+            } else {
+              $('.fraction-bar .item[data-index=' + index + ']').addClass('active');
+              $('.fraction-bar .fraction-line[data-index=' + index + ']').addClass('run');
+            }
+          } else {
+            if(init) {
+              let $this = this;
+              let resetAnimation = function(callback) {
+                $this.autoplay.stop();
+                $('.fraction-bar .item').each(function() {
+                  $(this).removeClass('active');
+                });
+                $('.fraction-bar .fraction-line').each(function() {
+                  $(this).removeClass('done');
+                  $(this).removeClass('run');
+                });
+
+                if(typeof callback == 'function') {
+                  callback();
+                }
+              };
+              resetAnimation(function() {
+                setTimeout(function() {
+                  $('.fraction-bar .item[data-index=1]').addClass('active');
+                  $('.fraction-bar .fraction-line[data-index=1]').addClass('run');
+                  $this.autoplay.start();
+                }, 500)
+              });
+            }
+          }
+        }
+      }
+    });
+    $('.fraction-bar .item .name').click(function() {
+      $('.name.current').removeClass('current');
+      $(this).addClass('current');
+      let startIndex = 1;
+      let endIndex = $('.fraction-line').length;
+      let realIndex = parseInt($(this).parent().attr('data-index'));
+      let index = realIndex - 1;
+      if (realIndex > 1) {
+        for (let i = 1; i <= 4; i++) {
+          $('.item[data-index="' + i + '"]').addClass('active');
+          $('.item[data-index="' + i + '"]').removeClass('revert');
+          $('.fraction-line[data-index="' + i + '"]').addClass('run');
+          $('.fraction-line[data-index="' + i + '"]').addClass('done');
+        }
+      }
+      if (realIndex == 2) {
+        $('.fraction-line[data-index="3"]').removeClass('run');
+        $('.fraction-line[data-index="3"]').removeClass('done');
+        $('.item[data-index="4"]').removeClass('active');
+      }
+      setTimeout(function() {
+        click = true;
+        benefitSwiper.slideTo(index);
+      }, 0);
+    });
+  };
+
+  Drupal.pearlclub_overview.triggerBookingSearch = function() {
+    $(".trigger-bs").click(function() {
+      $('#vp-booking-form').addClass('is-active');
+      $('body').addClass('booking-search-opening');
+    });
+  };
+})(jQuery, Drupal);

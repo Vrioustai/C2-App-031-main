@@ -1,0 +1,283 @@
+(function ($, Drupal) {
+  const height_banner = $('.path-nha-trang .background').height();
+  var language_api = '';
+  if (drupalSettings.hms_langcode == "vi-VN") {
+    var currency_ct  = 'VNĐ';
+    language_api = 'vi';
+  }
+  else if (drupalSettings.hms_langcode == "en-US") {
+    var currency_ct = 'USD';
+    language_api = 'en';
+  }
+  else if (drupalSettings.hms_langcode == "ko-KR") {
+    var currency_ct = 'KRW';
+    language_api = 'ko';
+  }
+  else if (drupalSettings.hms_langcode == "zh-CN") {
+    var currency_ct = 'CNY';
+    language_api = 'zh';
+  }
+  else if (drupalSettings.hms_langcode == "ru-RUB") {
+    var currency_ct = '₽';
+    language_api = 'ru';
+  }
+  else {
+    var currency_ct = 'USD';
+    language_api = 'en';
+  }
+  $(window).scroll(function () {
+    if ($(window).scrollTop() > 70) {
+      $('.path-nha-trang').addClass('sticky')
+    } else {
+      $('.path-nha-trang').removeClass('sticky')
+    }
+    if ($(window).scrollTop() > height_banner || $(window).scrollTop() > height_banner2) {
+      $('.new-header-wrapper').addClass('sticky')
+      $('.path-nha-trang').removeClass('sticky')
+      $('.page-node-type-show-of-complex').removeClass('sticky')
+    } else {
+      $('.new-header-wrapper').removeClass('sticky')
+    }
+  });
+
+  const height_banner2 = $('.page-node-type-show-of-complex .background').height()
+  $(window).scroll(function () {
+    if ($(window).scrollTop() > 70) {
+      $('.page-node-type-show-of-complex').addClass('sticky')
+    } else {
+      $('.page-node-type-show-of-complex').removeClass('sticky')
+    }
+  });
+
+  // search home
+  $(document).ready(function () {
+    $('.search-btn').click(function () {
+      var keyword = $('#input-search').val();
+      var type = 'nha-trang';
+      var string = window.location.href;
+      if (string.includes('phu-quoc')) {
+        type = 'phu-quoc';
+      }
+      if (string.includes('nam-hoi-an')) {
+        type = 'nam-hoi-an';
+      }
+      window.location.href = '/' + drupalSettings.path.pathPrefix + 'search?keyword=' + keyword + '&type=' + type;
+    });
+
+    $('#input-search').keydown(function (event) {
+      if (event.keyCode === 13) {
+        var keyword = $(this).val();
+        var type = 'nha-trang';
+        var string = window.location.href;
+        if (string.includes('phu-quoc')) {
+          type = 'phu-quoc';
+        }
+        if (string.includes('nam-hoi-an')) {
+          type = 'nam-hoi-an';
+        }
+        window.location.href = '/' + drupalSettings.path.pathPrefix + 'search?keyword=' + keyword + '&type=' + type;
+      }
+    });
+  });
+
+  // hotel
+
+  $('#p-nt .booking-btn').click(function () {
+    $('html, body').css({
+      'overflow': 'hiden',
+      'height': '100%',
+    })
+  })
+  $('#p-nt .panel-close-btn').click(function () {
+    $('html, body').css({
+      'overflow': 'unset',
+      'height': 'auto',
+    })
+  })
+
+  $(".header-right-panel .bs-item-desktop.from .main-wrapper span ul li").click(function (event) {
+    // event.preventDefault();
+    event.stopPropagation();
+  });
+
+  //shơ and hiden filter for map page
+  $('.map_page_custom .form--inline').hide()
+  $('.map_page_custom .show-filter-btn').click(function () {
+    $('.map_page_custom .form--inline').slideToggle()
+  })
+
+  $(window).on('load', function() {
+    if ($('.view-id-hotel_arrangement.view-display-id-block_hotel_list').length == 1
+      || window.location.href.indexOf("nha-trang/hotels") > -1 || window.location.href.indexOf("nha-trang/yeu-thich") > -1
+      || window.location.href.indexOf("phu-quoc/hotels") > -1 || window.location.href.indexOf("phu-quoc/yeu-thich") > -1
+      || window.location.href.indexOf("nam-hoi-an/hotels") > -1 || window.location.href.indexOf("nam-hoi-an/yeu-thich") > -1
+    ) {
+
+      let arrCodeHotel = [];
+      $('.member-rate').each(function () {
+        let codeHotel = $(this).attr('code-hotel');
+        if (typeof(codeHotel) != "undefined") {
+          arrCodeHotel.push(codeHotel);
+        }
+      });
+  
+      for (let i of arrCodeHotel) {
+        const xhttp = new XMLHttpRequest();
+        xhttp.onload = function () {
+          if (this.status === 200) {
+            let result = this.responseText;
+            result = JSON.parse(result);
+            let hotelCode = result.data.hotelCode
+            if (typeof hotelCode !== "undefined") {
+              $('.price-'+hotelCode).attr('convert-value',result.data.memberRate);
+              var price = new Intl.NumberFormat('en-US').format(result.data.memberRate);
+              if (price == 0) {
+                $('div[code-hotel="'+ hotelCode +'"]').prev().addClass('hide');
+                $('span[code-hotel="'+ hotelCode +'"]').next().addClass('hide');
+                $('span[code-hotel="'+ hotelCode +'"]').text(Drupal.t('Liên hệ'));
+              }
+              else {
+                $('span[code-hotel="'+ hotelCode +'"]').text(price + ' ' + currency_ct);
+              }
+            }
+          } else {
+            reject(new Error('Request failed'));
+          }
+        };
+    
+        const url = 'https://ott.vinpearl.com/data-vp-hotel-recommend/GetBestPrice';
+        const params = {
+            hotelCode: i,
+            language: language_api
+        };
+    
+        xhttp.open('POST', url, true);
+        xhttp.setRequestHeader('Content-type', 'application/json');
+        xhttp.setRequestHeader('Accept', 'application/json');
+    
+        xhttp.send(JSON.stringify(params));
+      }
+    }
+
+    if ($('.api-rooms-hotels').length) {
+      if (window.location.href.indexOf("nha-trang/promotions") > -1 || 
+        window.location.href.indexOf("nam-hoi-an/promotions") || 
+        window.location.href.indexOf("phu-quoc/promotions")) {
+    
+        let arrIdHotel = [];
+        $('.price').each(function () {
+          let idHotel = $(this).attr('id-hotel');
+          if (typeof(idHotel) != "undefined") {
+            arrIdHotel.push(idHotel);
+          }
+        });
+    
+        let date = new Date();
+        date.setDate(date.getDate() + 7);
+    
+        const yyyy = date.getFullYear()
+        let mm = date.getMonth() + 1; // Months start at 0!
+        let dd = date.getDate();
+    
+        if (dd < 10) dd = '0' + dd;
+        if (mm < 10) mm = '0' + mm;
+    
+        const formattedToday = yyyy + '-' + mm + '-' + dd;
+        if (arrIdHotel.length !== 0) {
+          for (let i of arrIdHotel) {
+            let apiUrl = "https://booking-hotel-api.vinpearl.com/availability/rooms?hotelId=" + i + "&lengthOfStay=2&roomOccupancy=1_0_0&arrivalDate=" + formattedToday;
+            $.ajax({
+              method: 'GET',
+              url: apiUrl,
+              dataType: 'json',
+              headers: {
+                'Authorization': 'Bearer undefined'
+              },
+              success: function (data) {
+                let room = data.rooms[0].roomRates;
+                let arrRate = [];
+                for (let i in room) {
+                  let rate = room[i].rates;
+                  let filteredMemberRates = $.grep(rate, function (item) {
+                    return item.memberRate !== null;
+                  }).map(function (item) {
+                    return item.memberRate;
+                  });
+                  let smallestMemberRate = Math.min.apply(null, filteredMemberRates);
+      
+                  arrRate.push(smallestMemberRate);
+                }
+                arrRate.sort(function (a, b) {
+                  return a - b;
+                });
+      
+                const price = new Intl.NumberFormat('en-US').format(arrRate[0]);
+                $('.price-value-' + data.hotel.id).text(price);
+              },
+              error: function (err) {
+                console.log('Thông báo lỗi: ' + JSON.stringify(err));
+              },
+            });
+          }
+        }
+      }
+    }
+
+    setTimeout(function() {
+      if (jQuery('.view-id-hotel_arrangement.view-display-id-block_hotel_list').length) {
+        var length = jQuery('.view-id-hotel_arrangement.view-display-id-block_hotel_list .view-content > div').length;
+        for (let i = 1; i <= length; i++) {
+          var inside_hotel = jQuery('.view-id-hotel_arrangement.view-display-id-block_hotel_list .view-content .node-teaser-hotel:nth-child(' + i + ') .inside-wrapper');
+          var value = inside_hotel.find('.price-hotel').text();
+          if (value == '---' || value == '') {
+            inside_hotel.find('.price-hotel').text(Drupal.t('Liên hệ'));
+            inside_hotel.find('.price-text').addClass('hide');
+          }
+        }
+      }
+
+      if (jQuery('.view-id-node_functions.view-display-id-block_nt_complex_hotel').length) {
+        var length = jQuery('.view-id-node_functions.view-display-id-block_nt_complex_hotel .view-content > div > div').length;
+        for (let i = 1; i <= length; i++) {
+          var inside_hotel = jQuery('.view-id-node_functions.view-display-id-block_nt_complex_hotel .view-content .nt-complex-hotel-item:nth-child(' + i + ') .inside-wrapper');
+          var value = inside_hotel.find('.price-hotel').text();
+          if (value == '---' || value == '') {
+            inside_hotel.find('.price-hotel').text(Drupal.t('Liên hệ'));
+            inside_hotel.find('.price-text').addClass('hide');
+          }
+        }
+      }
+
+      
+      if ($('.block-hotel-wrapper .view-id-hotel_arrangement.view-display-id-block_hotel_list').length) {
+        let arrPrice = [];
+        let dataHotel = [];
+        var item = $('.view-id-hotel_arrangement.view-display-id-block_hotel_list .nt-complex-hotel-item');
+        var length = item.length * 2;
+        for (let i = 1; i <= length; i++) {
+          var price = $('.view-id-hotel_arrangement.view-display-id-block_hotel_list .view-content > div:nth-child('+ i +') span.price-hotel').text();
+          var hotel_id = $('.view-id-hotel_arrangement.view-display-id-block_hotel_list .view-content > div:nth-child('+ i +') span.price-hotel').attr('id');
+          if (price != '') {
+            price = price.replace(/VNĐ/g, "").trim();
+            arrPrice.push(price)
+          }
+          if (typeof(hotel_id) != "undefined") {
+            dataHotel.push({'id': hotel_id, 'start_date': moment().format("DD/MM/YYYY"), 'end_date': moment().format("DD/MM/YYYY"), 'google_business_vertical': 'hotel_rental' })
+          }
+        }
+        let numericArray = $.map(arrPrice, function(value) {
+          return parseInt(value.replace(/,/g, ''), 10);
+        });
+
+        let minNumber = Math.min(...numericArray);
+        dataLayer.push({
+          'event':'view_item_list', 
+          'value': minNumber,
+          'items': dataHotel
+        });
+      }
+      
+    }, 1500);
+  })
+
+})(jQuery, Drupal);

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "summer-early-bird",
+    "name": "Early Bird Hè 2026 — Giảm 20%",
+    "discount": "Giảm 20% giá phòng",
+    "applies_to": "Tất cả loại phòng",
+    "conditions": "Đặt trước ít nhất 14 ngày so với ngày check-in. Áp dụng cho kỳ nghỉ từ 01/06 đến 31/08/2026.",
+    "expires": "31/08/2026",
+    "promo_code": "SUMMER20",
+    "tags": ["summer", "early-bird", "all-rooms"]
+  },
+  {
+    "id": "family-kids-free",
+    "name": "Kids Stay Free — Trẻ em miễn phí hoàn toàn",
+    "discount": "Trẻ em dưới 12 tuổi miễn phí 100% (phòng, ăn sáng, kids club)",
+    "applies_to": "Family Room và Deluxe Family Suite",
+    "conditions": "Áp dụng tối đa 2 trẻ em dưới 12 tuổi. Cần đặt tối thiểu 2 đêm. Không áp dụng cùng ưu đãi khác.",
+    "expires": "30/09/2026",
+    "promo_code": "KIDSFREE",
+    "tags": ["family", "kids", "value"]
+  },
+  {
+    "id": "honeymoon-special",
+    "name": "Honeymoon Special — Quà tặng trị giá 2 triệu",
+    "discount": "Tặng thêm: bouquet hoa tươi + set champagne + bữa sáng tại phòng",
+    "applies_to": "Honeymoon Suite và Premium Pool Villa",
+    "conditions": "Xuất trình giấy đăng ký kết hôn không quá 6 tháng. Đặt trước 3 ngày.",
+    "expires": "31/12/2026",
+    "promo_code": "HONEYMOON",
+    "tags": ["honeymoon", "romantic", "newlywed"]
+  },
+  {
+    "id": "long-weekend-combo",
+    "name": "Long Weekend — Đặt 2 đêm tặng 1 buổi spa",
+    "discount": "Tặng 1 liệu trình massage toàn thân 60 phút (trị giá 650,000 VND)",
+    "applies_to": "Superior Ocean View trở lên",
+    "conditions": "Check-in thứ 5 hoặc thứ 6, stay tối thiểu 2 đêm. Đặt trước 48 giờ. Số lượng có hạn mỗi tuần.",
+    "expires": "30/06/2026",
+    "promo_code": "LONGWEEKEND",
+    "tags": ["weekend", "spa", "couple", "friends"]
+  }
+]

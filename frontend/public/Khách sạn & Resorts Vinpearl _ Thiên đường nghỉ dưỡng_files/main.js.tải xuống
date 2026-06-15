@@ -1,0 +1,337 @@
+!
+function (e, t) {
+  
+
+  if (e(window).width() > 767) {
+    if (e('.p-micriosites__dining .owl-carousel.owl-theme a').length > 3) {
+      e(".p-micriosites__dining .owl-carousel").owlCarousel({
+        loop: !1,
+        nav: !0,
+        agination: !1,
+        margin: 28,
+        navText: [' <img src="https://statics.vinpearl.com/files/images/microsite_hotel_v2/icn_next-slider_black.svg" height="" width=""/>', ' <img src="https://statics.vinpearl.com/files/images/microsite_hotel_v2/icn_next-slider_black.svg" height="" width=""/>'],
+        responsive: {
+          0 : {
+            items: 1,
+            margin: 16,
+            nav: !1
+          },
+          768 : {
+            items: 3,
+            margin: 16
+          },
+          1024 : {
+            items: 3
+          },
+          1200 : {
+            items: 3,
+            nav: !0
+          }
+        }
+      })
+    }
+    else {
+      e('.p-micriosites__dining .owl-carousel.owl-theme').addClass('no-carousel');
+    };
+  }
+  else {
+    if (e('.p-micriosites__dining .owl-carousel.owl-theme a').length > 1) {
+      e(".p-micriosites__dining .owl-carousel").owlCarousel({
+        loop: !1,
+        nav: !0,
+        agination: !1,
+        margin: 28,
+        navText: [' <img src="https://statics.vinpearl.com/files/images/microsite_hotel_v2/icn_next-slider_black.svg" height="" width=""/>', ' <img src="https://statics.vinpearl.com/files/images/microsite_hotel_v2/icn_next-slider_black.svg" height="" width=""/>'],
+        responsive: {
+          0 : {
+            items: 1,
+            margin: 16,
+            nav: !1
+          },
+          768 : {
+            items: 3,
+            margin: 16
+          },
+          1024 : {
+            items: 3
+          },
+          1200 : {
+            items: 3,
+            nav: !0
+          }
+        }
+      })
+    }
+    else {
+      e('.p-micriosites__dining .owl-carousel.owl-theme').addClass('no-carousel');
+    };
+  }
+  if (e('.p-home__room .style-xs-full-width').length) {
+    e(".p-home__room .style-xs-full-width").owlCarousel({
+      loop: !0,
+      nav: !0,
+      pagination: !1,
+      margin: 28,
+      slideSpeed: 800,
+      navText: [' <img src="https://statics.vinpearl.com/files/images/microsite_hotel_v2/icn_next-slider_black.svg" height="" width=""/>', ' <img src="https://statics.vinpearl.com/files/images/microsite_hotel_v2/icn_next-slider_black.svg" height="" width=""/>'],
+      responsive: {
+        0 : {
+          items: 1.1,
+          margin: 16
+        },
+        767 : {
+          items: 1.1,
+          margin: 16
+        },
+        768 : {
+          items: 2
+        }
+      }
+    })
+  };
+  if (e('.slide-info').length) {
+    e(".slide-info").owlCarousel({
+      loop: !0,
+      margin: 32,
+      nav: !0,
+      autoplay: !1,
+      navText: [' <img src="https://statics.vinpearl.com/files/images/microsite_hotel_v2_metting/icn_arraw_left.svg" height="" width=""/>', ' <img src="https://statics.vinpearl.com/files/images/microsite_hotel_v2_metting/icn_arraw_right.svg" height="" width=""/>'],
+      dots: !1,
+      autoplayHoverPause: !1,
+      responsive: {
+        0 : {
+          items: 1,
+          margin: 16
+        },
+        767 : {
+          items: 3,
+          margin: 16
+        },
+        1e3: {
+          items: 3
+        }
+      }
+    })
+  };
+  if (e('.slide-first').length) {
+    e(".slide-first").owlCarousel({
+      loop: !0,
+      nav: !0,
+      pagination: !1,
+      margin: 28,
+      navText: [' <img src="https://statics.vinpearl.com/files/images/microsite_hotel_v2/icn_next_left_black.svg" height="" width=""/>', ' <img src="https://statics.vinpearl.com/files/images/microsite_hotel_v2/icn_next_right_black.svg" height="" width=""/>'],
+      responsive: {
+        0 : {
+          items: 1
+        },
+        600 : {
+          items: 1
+        },
+        1e3: {
+          items: 2
+        }
+      }
+    })
+  };
+  if (e('.slide-second').length) {
+    e(".slide-second").owlCarousel({
+      loop: !0,
+      nav: !0,
+      pagination: !1,
+      margin: 25,
+      navText: [' <img src="https://statics.vinpearl.com/files/images/microsite_hotel_v2/icn_next_left_black.svg" height="" width=""/>', ' <img src="https://statics.vinpearl.com/files/images/microsite_hotel_v2/icn_next_right_black.svg" height="" width=""/>'],
+      responsive: {
+        0 : {
+          items: 1,
+          pagination: !1,
+          nav: !1,
+          margin: 16
+        },
+        600 : {
+          items: 2,
+          pagination: !1,
+          nav: !1,
+          margin: 16
+        },
+        1e3: {
+          items: 2.284
+        }
+      }
+    })
+  };
+	e(".block-entertainment .p-vinpearl__wrap").addClass("owl-carousel owl-theme");
+  if (e('.block-entertainment .p-vinpearl__wrap').length) {
+    e(".block-entertainment .p-vinpearl__wrap").owlCarousel({
+      items: 1,
+      loop: !0,
+      margin: 24,
+      responsiveClass: !0,
+      pagination: !1,
+      responsive: {
+        0 : {
+          items: 1,
+          nav: !1,
+          pagination: !1,
+          margin: 16
+        },
+        768 : {
+          items: 1,
+          margin: 16
+        },
+        1e3: {
+          items: 1
+        }
+      }
+    })
+  };
+	e(".customNextBtn").click((function () {
+		e(".block-entertainment .p-vinpearl__wrap").trigger("next.owl.carousel")
+	})),
+	e(document).ready((function () {
+		const t = e(".page-node-type-hotel .banner-hotel-wrapper").height();
+		e(".page-node-type-hotel .wrapper .header").height(),
+		e(window).scroll((function () {
+			e(window).scrollTop() > 70 ? e(".page-node-type-hotel").addClass("sticky") : e(".page-node-type-hotel").removeClass("sticky"),
+			e(window).scrollTop() > t ? (e(".page-node-type-hotel .new-header-wrapper").addClass("sticky"), e(".page-node-type-hotel").removeClass("sticky")) : e(".page-node-type-hotel .new-header-wrapper").removeClass("sticky")
+		})),
+		e(".c-btn-read-more").click((function (t) {
+			t.preventDefault(),
+			e(this).toggleClass("show"),
+			e(".p-detail-about__desc, .short-description, #p-dining .short-description-excerpt, .js-toggle-ellipsis").toggleClass("ellipsis")
+		})),
+		e(".gsb-icon").click((function () {
+			e("html").addClass("gsb-popup-show, h-100")
+		})),
+		e(".gbs-modal-bg").click((function () {
+			e("html").removeClass("gsb-popup-show, h-100")
+		}))
+	})),
+	e(".booking-btn, #hide-scrollbar__popup-room").click((function () {
+		e("html").addClass("gsb-popup-show")
+	})),
+	e(".booking-slideout.cus__booking__rooms, .panel-close-btn, .popup-view-room-detail, .popup-view-room-detail, .popup-close-button, .panel-upper-right, .information-header__close__btn").click((function () {
+		e("html").removeClass("gsb-popup-show")
+	}))
+	let s = e(".p-micriosites__dining__head h3").text();
+	s.length > 30 ? e(".p-micriosites__dining__head h3").text(s.slice(0, 30) + "...") : e(".p-micriosites__dining__head h3").text(s),
+	e("#p-dining").length && e(".vp-container").addClass("hide-height"),
+	e(".slider__meeting__sp .slider__meeting__sp-item").owlCarousel({
+		loop: !0,
+		margin: 24,
+		nav: !1,
+		dots: !1,
+		responsive: {
+			0 : {
+				items: 1
+			}
+		}
+	});
+  if (e('.slide-retreats-wellness').length) {
+    e(".slide-retreats-wellness").owlCarousel({
+      loop: !0,
+      nav: !0,
+      pagination: !1,
+      margin: 24,
+      navText: [' <img src="https://statics.vinpearl.com/files/images/microsite_hotel_v2/icn_next_left_black.svg" height="" width=""/>', ' <img src="https://statics.vinpearl.com/files/images/microsite_hotel_v2/icn_next_right_black.svg" height="" width=""/>'],
+      responsive: {
+        0 : {
+          items: 1,
+          pagination: !1,
+          nav: !1,
+          margin: 16
+        },
+        767 : {
+          margin: 16,
+          items: 1,
+          pagination: !1,
+          nav: !1
+        },
+        1e3: {
+          items: 2
+        }
+      }
+    })
+  };
+  if (e('.slide__treatments').length) {
+    e(".slide__treatments").owlCarousel({
+      loop: !0,
+      nav: !0,
+      pagination: !1,
+      margin: 28,
+      navText: [' <img src="https://statics.vinpearl.com/files/images/microsite_hotel_v2/icn_next_left_black.svg" height="" width=""/>', ' <img src="https://statics.vinpearl.com/files/images/microsite_hotel_v2/icn_next_right_black.svg" height="" width=""/>'],
+      responsive: {
+        0 : {
+          margin: 16,
+          items: 1,
+          pagination: !1,
+          nav: !1
+        },
+        767 : {
+          margin: 16,
+          items: 1,
+          pagination: !1,
+          nav: !1
+        },
+        1e3: {
+          items: 2
+        }
+      }
+    })
+  };
+	e(".js-show-all").click((function () {
+		e("#p-hotel-offer .wrap-image, .custom__css__room .default-show").toggleClass("default-show"),
+		e(this).hide()
+	})),
+	e(".p-page-room__box").length < 6 ? e(".js-show-al").hide() : e(".js-show-al").show(),
+	e(".c-popup-extrao").length && e("body").addClass("c-custom__date-picker"),
+	e(document).on("change", ".form-input input", (function (t) {
+		let i = !0;
+		e(".form-input input").each((function () {
+			let t = e(this).val();
+			if (!t || "" == t.trim()) return i = !0,
+			!1;
+			i = !1
+		})),
+		e(".c-popup-extrao .webform-button--submit").prop("disabled", i)
+	})),
+	e(document).on("change", ".form-input-meeting input", (function (t) {
+		let i = !0;
+		e(".form-input-meeting input").each((function () {
+			let t = e(this).val();
+			if (!t || "" == t.trim()) return i = !0,
+			!1;
+			i = !1
+		})),
+		e(".c-popup-extrao .webform-button--submit").prop("disabled", i)
+	})),
+	e("a.nav-link.user-name.pro").click((function (t) {
+		let i = window.location.href;
+		var o = location.hostname;
+		let s = e(this).attr("href").replace(/callback=[^&]+/, "callback=" + o + "/auth0/sso?redirectUrl=" + i);
+		e(this).attr("href", s)
+	})),
+	new Swiper(".swiper-hotel-home", {
+		speed: 1e3,
+		effect: "fade",
+		autoplay: {
+			delay: 1e4
+		},
+		loop: !0
+	}); 
+  e('.new-header-wrapper').addClass('transparent');
+	e(window).scroll(function (event) {
+		var position = e(window).scrollTop();
+		if (position >= 200 && position < 1200) {
+			e('.new-header-wrapper').addClass('hidden')
+		} else {
+			e('.new-header-wrapper').removeClass('hidden')
+		}
+		if (position >= 1200) {
+			e('.new-header-wrapper').removeClass('transparent');
+			e('.new-header-wrapper').addClass('navbar-white')
+		} else {
+			e('.new-header-wrapper').removeClass('navbar-white');
+			e('.new-header-wrapper').addClass('transparent')
+		}
+	});
+} (jQuery, Drupal);

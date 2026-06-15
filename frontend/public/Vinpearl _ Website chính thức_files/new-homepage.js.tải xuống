@@ -1,0 +1,94 @@
+(function ($, Drupal) {
+    Drupal.behaviors.new_homepage_js = {
+        attach: function (context, settings) {
+            Drupal.new_homepage_js.run(context);
+        }
+    };
+
+    // Main
+    Drupal.new_homepage_js = Drupal.new_homepage_js || {};
+
+    // Run
+    Drupal.new_homepage_js.run = function (context) {
+        $(document, context).once('new_homepage_js').each(function () {
+            Drupal.new_homepage_js.bannerBlock();
+            Drupal.new_homepage_js.promoBlock();
+            Drupal.new_homepage_js.lazy_load();
+        });
+    };
+
+    Drupal.new_homepage_js.bannerBlock = function() {
+        var swiper = new Swiper('.banner-block-slider.swiper-container', {
+            slidesPerView: 1,
+            autoplay: {
+                delay: 5000,
+                disableOnInteraction: false
+            },
+            loop: true,
+            effect: 'fade',
+            fadeEffect: {
+                crossFade: true
+            },
+        });
+
+        var bannerVideo = document.getElementById("banner-vid");
+        var triggerPlay = false;
+        if ($("#banner-vid").length){
+          $(document).scroll(function () {
+            if (!triggerPlay) {
+                triggerPlay = true;
+                bannerVideo.play();
+            }
+        });
+        }
+
+        function playVid() {
+            bannerVideo.play();
+        }
+    };
+
+    Drupal.new_homepage_js.promoBlock = function() {
+        if($(window).width() <= 480) {
+            var swiper = new Swiper('.promo-items .swiper-container', {
+                slidesPerView: 'auto',
+                spaceBetween: 16
+            });
+        }
+    };
+
+    Drupal.new_homepage_js.lazy_load = function() {
+        $("img.lazyload").lazyload({effect : "fadeIn"});
+        $("img.lazy").lazyload({effect : "fadeIn"});
+    };
+
+    dataLayer.push({
+      page_type: drupalSettings.page_type,
+      page_platform: "Web",
+      page_category_lv1: drupalSettings.page_category_lv1 ?? '',
+      page_category_lv2: drupalSettings.page_category_lv2 ?? '',
+      page_category_lv3: drupalSettings.page_category_lv3 ?? ''
+    });
+    var path = window.location.pathname;
+
+    if (path.indexOf('/ru') === 0 && !$('body').hasClass('ru')) {
+        $('body').addClass('ru');
+    }
+
+})(jQuery, Drupal);
+
+jQuery(window).on("load", function(){
+	setTimeout(function() {
+		if (jQuery('.block-views-blockgcp-elastic-search-hotel-gcp-elastic-search-hotel').length) {
+			var length = jQuery('.block-views-blockgcp-elastic-search-hotel-gcp-elastic-search-hotel .view-content .views-row').length;
+			for (let i = 1; i <= length; i++) {
+				var inside_hotel = jQuery('.block-views-blockgcp-elastic-search-hotel-gcp-elastic-search-hotel .view-content .views-row:nth-child(' + i + ') .inside-wrapper');
+				var value = inside_hotel.find('.price-hotel').text();
+				if (value == '---' || value == '') {
+					inside_hotel.find('.price-hotel').text(Drupal.t('Liên hệ'));
+					inside_hotel.find('.price-text').addClass('hide');
+				}
+			}
+		}
+		
+	}, 1500);
+});

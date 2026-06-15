@@ -1,0 +1,324 @@
+!function (e) {
+	window.lazyLoadImg = function (t = null) {
+		null != t ? t.each((function () {
+			e(this).find("img.lazyload").one("load", (function (t) {
+				var a = e(this);
+				if ("" != a.data("src")) {
+					var o = new Image;
+					o.onload = function () {
+						a.attr("src", this.src),
+						a.data("src", ""),
+						a.addClass("lazy-loaded")
+					},
+					a && a.data("src") && (o.src = a.data("src"))
+				}
+			})).each((function () {
+				e(this).trigger("load")
+			}))
+		})) : e("img:not(.lazy-loaded):not(.lazyload)").one("load", (function (t) {
+			var a = e(this);
+			if ("" != a.data("src")) {
+				var o = new Image;
+				o.onload = function () {
+					a.attr("src", this.src),
+					a.data("src", ""),
+					a.addClass("lazy-loaded")
+				},
+				a && a.data("src") && (o.src = a.data("src"))
+			}
+		})).each((function () {
+			e(this).trigger("load")
+		}))
+	},
+	e(".section-resort-content .card-body li.label-discovery.more").click((function () {
+		e(this).parent().find("li.d-none").removeClass("d-none"),
+		e(this).remove()
+	}))
+} (jQuery),
+function (e) {
+	jQuery(".vp-list-hotel-adv").trigger("destroy.owl.carousel"),
+	e(".vp-list-hotel-adv").owlCarousel({
+		items: 3,
+		loop: !1,
+		nav: !0,
+		dots: !0,
+		center: !1,
+		margin: 10,
+		responsive: {
+			0 : {
+				items: 1.2,
+				center: !0
+			},
+			480 : {
+				items: 2
+			},
+			768 : {
+				items: 3
+			}
+		},
+		onInitialized: function (e) {
+			window.lazyLoadImg()
+		}
+	})
+} (jQuery),
+function (e) {
+	e("#vp-top-banner").owlCarousel({
+		items: 1,
+		loop: !0,
+		nav: !1,
+		dots: !0,
+		animateOut: "fadeOut",
+		animateIn: "fadeIn",
+		autoplay: !0,
+		autoplayTimeout: 7e3,
+		autoplayHoverPause: !0,
+		onInitialized: function (e) {
+			window.lazyLoadImg()
+		}
+	}),
+	e("#vp-bottom-banner").owlCarousel({
+		items: 1,
+		loop: !0,
+		nav: !0,
+		dots: !1,
+		animateOut: "fadeOut",
+		animateIn: "fadeIn",
+		autoplay: !0,
+		autoplayTimeout: 7e3,
+		autoplayHoverPause: !0,
+		onInitialized: function (e) {
+			window.lazyLoadImg()
+		}
+	})
+} (jQuery),
+function (e) {
+	e(document).ready((function () {
+		var t = e("#owl-demo"),
+		a = e("#news-event-next"),
+		o = e("#news-event-prev");
+		t.owlCarousel({
+			autoplay: !1,
+			autoplayTimeout: 3e3,
+			autoplayHoverPause: !0,
+			responsiveClass: !0,
+			autoWidth: !1,
+			dots: !1,
+			responsive: {
+				0 : {
+					items: 1,
+					loop: !0,
+					nav: !1,
+					center: !1,
+					autoWidth: !1
+				},
+				767 : {
+					items: 1,
+					loop: !1,
+					autoWidth: !1,
+					nav: !0
+				}
+			},
+			onInitialized: function (e) {
+				window.lazyLoadImg()
+			}
+		}),
+		a.click((function () {
+			t.trigger("next.owl.carousel")
+		})),
+		o.click((function () {
+			t.trigger("prev.owl.carousel")
+		})),
+		t.on("changed.owl.carousel", (function (e) {
+			var t = e.item.index;
+			0 === t && (o.prop("disabled", !0).removeClass("active"), a.prop("disabled", !1).addClass("active")),
+			t === e.item.count - 1 && (o.prop("disabled", !1).addClass("active"), a.prop("disabled", !0).removeClass("active")),
+			t > 0 && t < e.item.count - 1 && (a.prop("disabled", !1).addClass("active"), o.prop("disabled", !1).addClass("active"))
+		}));
+		var i = e(".vpw-play-sale"),
+		n = e("#play-sale-next"),
+		l = e("#play-sale-prev");
+		if (i.owlCarousel({
+			autoplay: !1,
+			autoplayTimeout: 3e3,
+			autoplayHoverPause: !0,
+			responsiveClass: !0,
+			autoWidth: !1,
+			dots: !1,
+			responsive: {
+				0 : {
+					items: 1,
+					loop: !0,
+					nav: !1,
+					center: !1,
+					autoWidth: !1
+				},
+				767 : {
+					items: 1,
+					loop: !1,
+					autoWidth: !1,
+					nav: !0
+				}
+			},
+			onInitialized: function (e) {
+				window.lazyLoadImg()
+			}
+		}), n.click((function () {
+			i.trigger("next.owl.carousel")
+		})), l.click((function () {
+			i.trigger("prev.owl.carousel")
+		})), i.on("changed.owl.carousel", (function (e) {
+			var t = e.item.index;
+			0 === t && (l.prop("disabled", !0).removeClass("active"), n.prop("disabled", !1).addClass("active")),
+			t === e.item.count - 1 && (l.prop("disabled", !1).addClass("active"), n.prop("disabled", !0).removeClass("active")),
+			t > 0 && t < e.item.count - 1 && (n.prop("disabled", !1).addClass("active"), l.prop("disabled", !1).addClass("active"))
+		})), e(".vpw-play-promo").trigger("destroy.owl.carousel"), e(".vpw-play-promo").owlCarousel({
+			items: 1,
+			margin: 56,
+			dots: !1,
+			responsive: {
+				480 : {
+					items: 1,
+					margin: 0
+				},
+				768 : {
+					items: 2,
+					margin: 0
+				},
+				1023 : {
+					items: 3
+				},
+				1440 : {
+					items: 3
+				}
+			},
+			onInitialized: function (e) {
+				window.lazyLoadImg()
+			}
+		}), e("#image-map").length > 0) {
+			var s = L.map("image-map", {
+				minZoom: .5,
+				maxZoom: 4,
+				center: [0, 0],
+				zoom: 1,
+				crs: L.CRS.Simple
+			}),
+			d = s.unproject([0, 6e3], s.getMaxZoom() - 1),
+			r = s.unproject([6e3, 0], s.getMaxZoom() - 1),
+			c = new L.LatLngBounds(d, r);
+			L.imageOverlay("https://statics.vinpearl.com/files/img/vinpearl/map.png", c).addTo(s),
+			s.setMaxBounds(c)
+		}
+		if (e("#detail-event .body").height() < 85 && e("#detail-event a.view-more-arrow").hide(), e(".node-full.node-hotel #detail-about .box-more-event p").each((function (t, a) {
+			let o = e(this).parent().next().attr("item");
+			"" != o && null != o && null != o || (o = 1),
+			e(this).is(":nth-child(1)") || e(this).is(":nth-child(2)") || e(this).is(":nth-child(3)") || e(this).addClass("box-more-event-" + o)
+		})), e(".block-views-blockhairan-taxonomy-functions-block-3 div > .tab-content .body p").each((function (t, a) {
+			let o = e(this).parent().next().attr("item");
+			"" != o && null != o && null != o || (o = 1),
+			e(this).is(":nth-child(1)") || e(this).addClass("box-more-event-" + o)
+		})), e(".p49_des_block .box-more-event > div").height() <= 105 && e(".p49_des_block a.view-more-arrow").hide(), e(document).on("click", ".view-more-arrow", (function () {
+			let t = e(".trans_block .view_more").text(),
+			a = e(".trans_block .hide_less").text();
+			var o = e(this).attr("item");
+			e(".box-more-event-" + o).toggleClass("un-height"),
+			e(this).toggleClass("view-more-arrow-fix"),
+			e(this).text().trim() == t ? e(this).text(a) : e(this).text(t)
+		})), e(".detail_meeting").length > 0) {
+			var u = e(".box-more-event-1 > p:first-child").outerHeight() + e(".box-more-event-1 > p:nth-child(2)").outerHeight() + 20;
+			console.log(u),
+			e(".box-more-event-1").attr("style", "height:" + u + "px")
+		}
+	}))
+} (jQuery),
+function (e, t, a) {
+	"use strict";
+	t.behaviors.insiderVinpearl = {
+		attach: function (t, o) {
+			var i = a.user_info;
+			if (i) {
+				const e = {
+					username: i.full_name,
+					useremail: i.email,
+					userphone: i.phone_number,
+					userid: i.crm_id
+				};
+				localStorage.setItem("aip-chatbot-user", JSON.stringify(e)),
+				window.insider_object = {
+					user: {
+						gdpr_optin: !0,
+						name: i.full_name,
+						email: i.email,
+						email_optin: !0,
+						phone_number: i.phone_number,
+						sms_optin: !0,
+						list_id: [1],
+						udid: i.crm_id,
+						Voucher_Apply_for: i.Voucher_Apply_for,
+						Remaining_Amount: i.Remaining_Amount,
+						Remaining_Item: i.Remaining_Item,
+						Ma_chien_dich: i.Ma_chien_dich,
+						Trang_thai_the: i.Trang_thai_the,
+						Ngay_het_han_the: i.Ngay_het_han_the,
+						member_type: i.membership_code,
+						Tong_so_luong_uu_dai: i.Tong_so_luong_uu_dai,
+						Ten_uu_dai: i.Ten_uu_dai,
+						Ngay_bat_dau_uu_dai: i.Ngay_bat_dau_uu_dai,
+						Ngay_ket_thuc_uu_dai: i.Ngay_ket_thuc_uu_dai,
+						Gia_tri_tich_luy: i.Gia_tri_tich_luy
+					}
+				}
+			} else localStorage.removeItem("aip-chatbot-user");
+			e(".lang-dropdown .dropdown-item").on("click", (function () {
+				var t = e(this).attr("_id");
+				dataLayer.push({
+					event: "change_language",
+					language: t
+				})
+			})),
+			"news" == a.node_type ? dataLayer.push({
+				page_type: a.page_type,
+				page_platform: "Web",
+				page_category_lv1: a.page_category_lv1 ?? '',
+				page_category_lv2: a.page_category_lv2 ?? '',
+				page_category_lv3: "",
+				article_location: a.node.article_location,
+				article_title: a.node.title,
+				article_id: a.node.nid,
+				article_published_date: a.node.created
+			}) : dataLayer.push({
+				page_type: a.page_type,
+				page_platform: "Web",
+				page_category_lv1: a.page_category_lv1 ?? '',
+				page_category_lv2: a.page_category_lv2 ?? '',
+				page_category_lv3: a.page_category_lv3 ?? ''
+			}),
+			function (e, t, a, o, i) {
+				e[o] = e[o] || [],
+				e[o].push({
+					"gtm.start": (new Date).getTime(),
+					event: "gtm.js"
+				});
+				var n = t.getElementsByTagName(a)[0],
+				l = t.createElement(a);
+				l.async = !0,
+				l.src = "https://www.googletagmanager.com/gtm.js?id=GTM-PXF6MB2",
+				n.parentNode.insertBefore(l, n)
+			} (window, document, "script", "dataLayer"),
+			e(".menu-switch-language-item").click((function () {
+				switch (e("div").index(this)) {
+				case 0:
+					localStorage.setItem("aip-chatbot-language", "vi");
+					break;
+				case 1:
+					localStorage.setItem("aip-chatbot-language", "en");
+					break;
+				case 2:
+					localStorage.setItem("aip-chatbot-language", "zh");
+					break;
+				default:
+					localStorage.setItem("aip-chatbot-language", "kr")
+				}
+			}));
+		}
+	}
+} (jQuery, Drupal, drupalSettings);

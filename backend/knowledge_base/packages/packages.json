@@ -1,0 +1,71 @@
+[
+  {
+    "id": "family-fun-3d2n",
+    "name": "Family Fun Package — 3 ngày 2 đêm",
+    "includes": [
+      "2 đêm Deluxe Family Suite",
+      "Ăn sáng buffet cho 4 người (2 ngày)",
+      "Vé công viên nước Mikazuki x4",
+      "1 buổi BBQ tối bên bể bơi",
+      "Kids club trọn gói 2 ngày",
+      "Xe đưa đón sân bay 2 chiều",
+      "Welcome kit cho trẻ em (khăn bông, đồ chơi)"
+    ],
+    "price": 9500000,
+    "original_price": 11200000,
+    "validity": "01/06/2026 – 31/08/2026",
+    "tags": ["family", "kids-friendly", "value"],
+    "description": "Gói nghỉ dưỡng trọn vẹn cho gia đình 2 người lớn + tối đa 2 trẻ em dưới 12 tuổi. Tiết kiệm 1.7 triệu so với đặt lẻ. Phù hợp với ngân sách 10–12 triệu VND."
+  },
+  {
+    "id": "romantic-escape-2d1n",
+    "name": "Romantic Escape — 2 ngày 1 đêm",
+    "includes": [
+      "1 đêm Honeymoon Suite",
+      "Ăn sáng tại phòng (breakfast in bed)",
+      "Bữa tối lãng mạn tại nhà hàng Sunset (2 người)",
+      "Liệu trình spa đôi 90 phút",
+      "Champagne + hoa tươi tại phòng",
+      "Hồ bơi vô cực + sunset bar"
+    ],
+    "price": 6800000,
+    "original_price": 8200000,
+    "validity": "Quanh năm",
+    "tags": ["honeymoon", "couple", "romantic", "anniversary"],
+    "description": "Gói lãng mạn dành cho cặp đôi — honeymoon, kỷ niệm, valentine. Tiết kiệm 1.4 triệu. Có thể nâng cấp lên 2 đêm với giá +4,500,000 VND."
+  },
+  {
+    "id": "weekend-getaway-2d1n",
+    "name": "Weekend Getaway — 2 ngày 1 đêm",
+    "includes": [
+      "1 đêm Superior Ocean View hoặc Deluxe Pool View (tùy chọn)",
+      "Ăn sáng buffet cho 2 người",
+      "Free access hồ bơi vô cực + gym",
+      "Late checkout đến 14:00",
+      "1 cocktail/người tại sunset bar"
+    ],
+    "price": 2900000,
+    "original_price": 3500000,
+    "validity": "Thứ 6, Thứ 7, Chủ nhật",
+    "tags": ["couple", "friends", "weekend", "budget-friendly"],
+    "description": "Gói cuối tuần giá tốt — khởi hành từ chiều thứ 6, trả phòng chủ nhật 14:00. Phù hợp nhóm bạn hoặc cặp đôi muốn nghỉ ngắn ngày. Đặt trước 3 ngày để có giá này."
+  },
+  {
+    "id": "extended-stay-5n",
+    "name": "Extended Stay — 5 đêm trở lên",
+    "includes": [
+      "5+ đêm bất kỳ loại phòng",
+      "Giảm 20% giá phòng",
+      "Ăn sáng buffet hàng ngày",
+      "1 buổi city tour Đà Nẵng (2 người)",
+      "Xe đưa đón sân bay 2 chiều",
+      "Giặt là miễn phí 1 lần/ngày"
+    ],
+    "price_note": "Giá = giá phòng × số đêm × 80% + dịch vụ",
+    "price": 0,
+    "original_price": 0,
+    "validity": "Quanh năm — đặt trước 7 ngày",
+    "tags": ["long-stay", "value", "family", "couple", "business"],
+    "description": "Ưu đãi cho khách lưu trú dài ngày từ 5 đêm trở lên. Giảm 20% giá phòng áp dụng tất cả loại phòng. Liên hệ để báo giá cụ thể theo ngày ở và loại phòng."
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(py --version)",
+      "Bash(bash /d/AI_Thuc_Chien/C2-App-031/scripts/_pyrun.sh /d/AI_Thuc_Chien/C2-App-031/scripts/log_hook.py --tool=claude)",
+      "Bash(echo \"Exit code: $?\")"
+    ]
+  },
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash /d/AI_Thuc_Chien/C2-App-031/scripts/_pyrun.sh /d/AI_Thuc_Chien/C2-App-031/scripts/log_hook.py --tool=claude",
+            "shell": "bash"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash /d/AI_Thuc_Chien/C2-App-031/scripts/_pyrun.sh /d/AI_Thuc_Chien/C2-App-031/scripts/log_hook.py --tool=claude",
+            "shell": "bash"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash /d/AI_Thuc_Chien/C2-App-031/scripts/_pyrun.sh /d/AI_Thuc_Chien/C2-App-031/scripts/log_hook.py --tool=claude",
+            "shell": "bash"
+          }
+        ]
+      }
+    ]
+  }
+}

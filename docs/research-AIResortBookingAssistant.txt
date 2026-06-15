@@ -1,0 +1,179 @@
+================================================================
+RESEARCH REPORT: AI Trợ Lý Đặt Phòng & Tư Vấn Gói Nghỉ Dưỡng
+Date: 2026-06-04
+Team: 3 người | Timeline: 4 tuần MVP | Budget: <$30/tháng API
+================================================================
+
+## 1. THỊ TRƯỜNG MỤC TIÊU
+
+### Vietnam Online Travel Market
+- Quy mô 2025: USD 3.0 Billion
+- Dự báo 2026: USD 3.12 Billion → 2031: USD 4.69 Billion (CAGR 8.55%)
+- Mobile chiếm 65% thị phần nền tảng (2025) → phải mobile-first
+- Southern Vietnam dẫn đầu 44.3% thị phần
+- Gen Z + Millennials: nhóm tăng trưởng chính
+
+### Cơ hội AI trong Hospitality
+- 82% khách sạn mở rộng dùng AI vào năm 2026 (tăng từ 63% năm 2024)
+- 92% hotel dùng hoặc đang triển khai AI messaging/chatbot
+- Thị trường AI chatbot cho hospitality: dự báo $2.8 Billion năm 2026 (CAGR 28%)
+- Hotels triển khai AI chatbot: tăng trung bình 35% direct bookings
+- Giảm 50% response time
+- Airbnb Q4 2025: traffic từ AI chatbot convert CAO HƠN Google Search
+
+### Pain Point được xác nhận
+- Website resort phức tạp → khách bỏ giỏ
+- Không có tư vấn 24/7
+- Quá nhiều lựa chọn → paralysis by analysis
+- Chính sách hủy phòng, trẻ em, thú cưng khó tìm
+
+
+## 2. PHÂN TÍCH ĐỐI THỦ CẠNH TRANH
+
+### Asksuite (Global)
+- Mô hình: B2B SaaS cho hotels
+- Giá: $199-$499/tháng + 3-5% commission trên booking
+- Tính năng: 24/7 chatbot, 50+ ngôn ngữ, kết nối PMS (Opera, RoomMaster),
+  real-time availability, multi-channel (WhatsApp, Instagram, web)
+- Điểm yếu: Giá cao cho resort nhỏ VN, không tập trung thị trường VN,
+  không có Match Score, không tư vấn cá nhân hóa sâu
+
+### Myma AI (Global)
+- Mô hình: B2B SaaS
+- Giá: Setup fee + $275+/tháng + $2/phòng
+- Tính năng: Omnichannel (web, Google Maps, FB, WhatsApp, WeChat, email, SMS),
+  upselling features, đa ngôn ngữ
+- Điểm yếu: Chi phí cao, không tối ưu cho VN market, FAQ-driven
+
+### RevStay AI (Global)
+- Thông tin hạn chế — startup nhỏ hơn, tập trung revenue management + AI
+
+### Jack The Butler (Open Source)
+- Free, self-hosted, Docker
+- Tính năng: Multi-channel (WhatsApp, SMS, email, web), switch LLM dễ dàng
+- Điểm yếu: Cần tự host, không có UI đặt phòng, không có Match Score
+
+### GAP TRÊN THỊ TRƯỜNG VIỆT NAM
+- Không có giải pháp nào tập trung B2C cho khách du lịch VN
+- Không có Match Score / AI scoring phòng theo nhu cầu
+- Không tích hợp VietQR native
+- Không có tư vấn lịch trình nghỉ dưỡng
+- Không có giao diện tiếng Việt tự nhiên
+
+
+## 3. TECHNICAL STACK VALIDATION
+
+### Recommended Architecture
+```
+User (Next.js) → FastAPI → RAG Pipeline → Vector DB
+                         → Claude/OpenAI API
+                         → Booking Engine (mock → real API)
+                         → VietQR API
+```
+
+### AI Model: Claude vs OpenAI (Budget <$30/tháng)
+
+Claude Haiku 4.5:
+- Input: $0.80/1M tokens | Output: $4/1M tokens
+- Chi phí ước tính/conversation (~2000 input + 500 output): ~$0.0036
+- Capacity tại $30/tháng: ~8,300 conversations → ĐỦ cho MVP
+
+GPT-4o-mini:
+- Input: $0.15/1M | Output: $0.60/1M
+- Rẻ hơn ~5x, nhưng chất lượng tư vấn thấp hơn
+
+→ KHUYẾN NGHỊ: Claude Haiku 4.5 cho production, với prompt caching để giảm chi phí
+→ Dùng claude-haiku-4-5-20251001 (model ID mới nhất)
+→ Bật Prompt Caching cho system prompt + RAG context (tiết kiệm 90% input tokens)
+
+### RAG Stack
+- Vector DB: ChromaDB (free, embedded) hoặc Supabase pgvector (free tier)
+- Embeddings: OpenAI text-embedding-3-small ($0.02/1M tokens) hoặc free local
+- Document store: JSON/Markdown cho rooms, packages, policies
+- LangChain hoặc LlamaIndex cho orchestration
+
+### VietQR Integration
+- API chính thức: api.vietqr.vn
+- Hỗ trợ 55+ ngân hàng VN
+- Flow: Generate QR code → Poll transaction status → Confirm booking
+- Không cần xử lý thông tin thẻ (compliant với yêu cầu của bạn)
+- Integration time: 1-3 ngày
+
+### FastAPI + Next.js
+- Stack phổ biến, nhiều ví dụ RAG chatbot production-ready
+- Reference: github.com/ruizguille/tech-trends-chatbot (FastAPI + Redis + OpenAI)
+- Reference: Medium - "Building Full-Stack AI Chatbot with LangChain, FastAPI & Next.js"
+
+
+## 4. MATCH SCORE — DIFFERENTIATOR CHÍNH
+
+Thuật toán đề xuất:
+```
+match_score = weighted_sum(
+  budget_fit       * 0.30,
+  date_availability * 0.25,
+  group_size_fit   * 0.20,
+  purpose_fit      * 0.15,  # honeymoon, family, business
+  amenity_match    * 0.10
+) * 100
+```
+→ Hiển thị dạng: "92% phù hợp với bạn" — tạo trust và giảm friction quyết định
+
+
+## 5. RỦI RO & GIẢI PHÁP
+
+| Rủi ro | Mức độ | Giải pháp |
+|--------|--------|-----------|
+| API cost vượt $30/tháng | Trung bình | Prompt caching + rate limiting + Haiku model |
+| RAG data không đủ (phòng, gói, chính sách) | Cao | Mock data phong phú cho MVP, dễ thay bằng real data |
+| VietQR integration chậm | Thấp | Có thể dùng mock payment flow cho MVP week 1-2 |
+| Booking API chưa có | Cao | Mock booking engine cho MVP, API-ready design |
+| 3 người × 4 tuần | Trung bình | Phân chia rõ: 1 BE (FastAPI+RAG), 1 FE (Next.js), 1 AI+data |
+
+
+## 6. MVP SCOPE ĐỀ XUẤT (4 tuần)
+
+### Must Have (Week 1-4)
+- [x] Chat UI với streaming response
+- [x] RAG trên mock data (5-10 loại phòng + policies)
+- [x] Thu thập nhu cầu có cấu trúc (dates, guests, budget, purpose)
+- [x] Match Score algorithm
+- [x] So sánh 2-3 phòng side-by-side
+- [x] Trả lời câu hỏi chính sách
+- [x] VietQR payment display (không xử lý thẻ)
+- [x] Booking confirmation flow
+
+### Nice to Have (Post-MVP)
+- [ ] Gợi ý lịch trình nghỉ dưỡng
+- [ ] Upsell / add-on suggestions
+- [ ] Multi-resort (nhiều property)
+- [ ] Admin dashboard
+- [ ] PMS integration thật
+
+
+## 7. KẾT LUẬN
+
+✅ THỊ TRƯỜNG: Rõ ràng, đang tăng trưởng mạnh, chưa có giải pháp tập trung VN B2C
+✅ CÔNG NGHỆ: Khả thi với team 3 người, 4 tuần
+✅ NGÂN SÁCH: $30/tháng đủ cho MVP (~8K conversations/tháng với Claude Haiku + caching)
+✅ DIFFERENTIATOR: Match Score + VietQR + Tiếng Việt tự nhiên = góc độ cạnh tranh rõ
+⚠️ RỦI RO CHÍNH: Data quality (phòng, gói, chính sách) — cần mock data phong phú ngay từ đầu
+
+BƯỚC TIẾP THEO: Chạy /vibe-prd để tạo Product Requirements Document
+
+================================================================
+Sources:
+- https://otelciro.com/en/news/hotel-ai-adoption-82-percent-2026
+- https://www.mylighthouse.com/resources/blog/ai-in-hospitality-the-2025-reality-and-the-2026-horizon
+- https://www.voiceflow.com/blog/hotel-booking-chatbot
+- https://almcorp.com/blog/airbnb-ai-chatbot-traffic-converts-better-than-google-search/
+- https://hoteltechreport.com/compare/asksuite-hotel-chatbot-vs-bookmebob-chatbot
+- https://asksuite.com/
+- https://www.myma.ai/hotel-chatbot
+- https://www.imarcgroup.com/vietnam-online-travel-market
+- https://www.mordorintelligence.com/industry-reports/vietnam-online-travel-market
+- https://medium.com/@mail2ajoyshil/building-a-full-stack-ai-chatbot-rag-with-langchain-fastapi-next-js-de04c5dd04ab
+- https://github.com/ruizguille/tech-trends-chatbot
+- https://www.vietqr.io/en/
+- https://api.vietqr.vn/en
+================================================================

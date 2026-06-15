@@ -1,0 +1,4066 @@
+[
+  {
+    "id": "da-nang-intercontinental-ocean-view",
+    "name": "InterContinental Danang Sun Peninsula — Ocean View Deluxe",
+    "type": "deluxe",
+    "location": {
+      "city": "Đà Nẵng",
+      "lat": 16.1059,
+      "lon": 108.2759
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 4200000,
+    "amenities": [
+      "panoramic ocean view",
+      "king bed",
+      "balcony",
+      "rain shower",
+      "bathtub",
+      "living area",
+      "air conditioning",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "smart TV",
+      "butler on call"
+    ],
+    "included": [
+      "breakfast x2",
+      "welcome cocktail x2",
+      "spa access"
+    ],
+    "description": "Phòng Deluxe 48m² tại InterContinental Sun Peninsula Resort — resort sang trọng bậc nhất bán đảo Sơn Trà, được tạp chí Travel + Leisure vinh danh top resort tốt nhất thế giới. Toạ lạc trên vách đá 70m nhìn xuống vịnh Đà Nẵng xanh ngắt. Mỗi phòng như một biệt thự treo lưng chừng núi với tầm nhìn ngoạn mục.",
+    "tags": [
+      "luxury",
+      "couple",
+      "honeymoon",
+      "ocean-view",
+      "nature"
+    ],
+    "images": [
+      "/banner-khach-san_1673594319.jpg.webp",
+      "/9_1719473878.jpg.webp"
+    ]
+  },
+  {
+    "id": "da-nang-furama-garden-bungalow",
+    "name": "Furama Resort Đà Nẵng — Garden Bungalow",
+    "type": "villa",
+    "location": {
+      "city": "Đà Nẵng",
+      "lat": 16.0338,
+      "lon": 108.2466
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 3100000,
+    "amenities": [
+      "garden view",
+      "king bed",
+      "private terrace",
+      "outdoor shower",
+      "plunge pool",
+      "air conditioning",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "coffee maker",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x2",
+      "welcome fruit basket",
+      "non-motorized watersports"
+    ],
+    "description": "Bungalow vườn 65m² trong khuôn viên Furama Resort — khu nghỉ dưỡng 5 sao đầu tiên tại Đà Nẵng, trực diện bãi biển Mỹ Khê dài 3km. Sân hiên rộng với bàn ghế và plunge pool nhỏ, bao quanh bởi vườn nhiệt đới. Đi bộ 2 phút ra bãi biển xếp hạng top 6 thế giới bởi Forbes.",
+    "tags": [
+      "couple",
+      "romantic",
+      "beach",
+      "nature"
+    ],
+    "images": [
+      "/10_1719473879.jpg.webp",
+      "/banner-khach-san_1673594319.jpg.webp"
+    ]
+  },
+  {
+    "id": "da-nang-pullman-superior-beach",
+    "name": "Pullman Danang Beach Resort — Superior Beach View",
+    "type": "superior",
+    "location": {
+      "city": "Đà Nẵng",
+      "lat": 16.0289,
+      "lon": 108.2468
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 2100000,
+    "amenities": [
+      "beach view",
+      "king bed",
+      "balcony",
+      "rain shower",
+      "air conditioning",
+      "mini fridge",
+      "free wifi",
+      "safe box",
+      "coffee maker",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x2"
+    ],
+    "description": "Phòng Superior 36m² nhìn ra bãi biển Non Nước — một trong những bãi biển đẹp nhất châu Á. Ban công riêng rộng với 2 ghế ngồi uống cà phê sáng nhìn sóng vỗ. Pullman Danang là resort 5 sao nằm sát biển Mỹ Khê, chỉ cách trung tâm Đà Nẵng 10 phút. Thoải mái cho cả cặp đôi lẫn khách công tác.",
+    "tags": [
+      "couple",
+      "business",
+      "beach",
+      "budget-friendly"
+    ],
+    "images": [
+      "/anhbia.jpg.webp",
+      "/9_1719473878.jpg.webp"
+    ]
+  },
+  {
+    "id": "da-nang-premier-village-family-pool",
+    "name": "Premier Village Danang Resort — Family Pool Suite",
+    "type": "suite",
+    "location": {
+      "city": "Đà Nẵng",
+      "lat": 16.0244,
+      "lon": 108.2476
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 2,
+      "max": 4
+    },
+    "price_per_night": 5800000,
+    "amenities": [
+      "ocean view",
+      "private pool",
+      "2 bedrooms",
+      "living room",
+      "full kitchen",
+      "2 bathrooms",
+      "balcony",
+      "air conditioning",
+      "full bar",
+      "free wifi",
+      "butler service",
+      "smart TV",
+      "kids amenities"
+    ],
+    "included": [
+      "breakfast x4",
+      "airport transfer",
+      "kids club access",
+      "sunset cocktail x2",
+      "non-motorized watersports"
+    ],
+    "description": "Suite villa gia đình 120m² với hồ bơi riêng ngoài trời tại Premier Village — khu resort villa xa xỉ trên mũi Bàn Than, bao quanh 3 mặt là biển. 2 phòng ngủ riêng biệt cho bố mẹ và trẻ em. Bếp đầy đủ nếu muốn tự nấu. Tầm nhìn từ bể bơi ra biển Đông và bán đảo Sơn Trà cực đẹp. Lựa chọn tối ưu cho gia đình muốn riêng tư.",
+    "tags": [
+      "family",
+      "luxury",
+      "kids-friendly",
+      "private",
+      "ocean-view"
+    ],
+    "images": [
+      "/Ưu đãi & Khuyến mãi _ Vinpearl official website_files/spa-retreat-package-banner_1685706136.jpg.webp",
+      "/banner-khach-san_1673594319.jpg.webp"
+    ]
+  },
+  {
+    "id": "nha-trang-bay-superior-ocean",
+    "name": "Vinpearl Resort & Spa Nha Trang Bay — Superior Ocean View",
+    "type": "superior",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2388,
+      "lon": 109.1967
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 2200000,
+    "amenities": [
+      "ocean view",
+      "king bed",
+      "balcony",
+      "bathtub",
+      "rain shower",
+      "air conditioning",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "coffee maker",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x2",
+      "welcome drink",
+      "access to private beach"
+    ],
+    "description": "Phòng Superior 38m² nhìn thẳng ra vịnh Nha Trang, toạ lạc ngay trên bãi biển Hòn Tre huyền thoại. Ban công riêng với tầm nhìn biển panorama 180 độ. Bồn tắm bằng đá cẩm thạch, vòi sen nhiệt đới, nội thất gỗ tếch cao cấp. Tiếp cận bãi biển riêng của resort trong 5 phút.",
+    "tags": [
+      "couple",
+      "honeymoon",
+      "ocean-view",
+      "beach"
+    ],
+    "images": [
+      "/Ưu đãi & Khuyến mãi _ Vinpearl official website_files/vinpearl resort nha trang bay_1735037809.jpg.webp",
+      "/Cẩm nang du lịch_files/cac-loai-phong-o-vinpearl-nha-trang-3.jpg.webp"
+    ]
+  },
+  {
+    "id": "nha-trang-luxury-premier-suite",
+    "name": "Vinpearl Luxury Nha Trang — Premier Suite",
+    "type": "suite",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2388,
+      "lon": 109.1967
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 5200000,
+    "amenities": [
+      "panoramic ocean view",
+      "king bed",
+      "private jacuzzi",
+      "rain shower",
+      "separate living room",
+      "balcony",
+      "champagne on arrival",
+      "rose petal turndown",
+      "air conditioning",
+      "mini bar",
+      "free wifi",
+      "bluetooth speaker",
+      "smart TV",
+      "butler service"
+    ],
+    "included": [
+      "breakfast x2",
+      "candlelight dinner x1",
+      "couples spa treatment x1",
+      "airport transfer",
+      "champagne & fruit basket"
+    ],
+    "description": "Suite cao cấp 75m² tại Vinpearl Luxury — dự án 5 sao hàng đầu trên đảo Hòn Tre. Jacuzzi riêng trên ban công với tầm nhìn hoàng hôn xuống vịnh Nha Trang không cần chia sẻ với ai. Nội thất Italian thiết kế riêng, ga trải giường lụa Ai Cập 400TC. Butler phục vụ riêng theo yêu cầu.",
+    "tags": [
+      "honeymoon",
+      "couple",
+      "romantic",
+      "luxury",
+      "anniversary"
+    ],
+    "images": [
+      "/Cẩm nang du lịch_files/Hinh-anh-Vinpearl-Nha-Trang-Banner-16x9.jpg.webp",
+      "/Cẩm nang du lịch_files/gia-phong-vinpearl-nha-trang-08.jpg.webp"
+    ]
+  },
+  {
+    "id": "nha-trang-resort-family-deluxe",
+    "name": "Vinpearl Resort Nha Trang — Family Deluxe",
+    "type": "deluxe",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2388,
+      "lon": 109.1967
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 2,
+      "max": 4
+    },
+    "price_per_night": 3400000,
+    "amenities": [
+      "pool view",
+      "king bed",
+      "2 single beds",
+      "2 bathrooms",
+      "balcony",
+      "kids corner",
+      "air conditioning",
+      "mini fridge",
+      "free wifi",
+      "safe box",
+      "smart TV",
+      "board games"
+    ],
+    "included": [
+      "breakfast x4",
+      "kids welcome kit",
+      "access to VinWonders Nha Trang"
+    ],
+    "description": "Phòng Deluxe gia đình 58m² với khu vực ngủ riêng biệt cho bố mẹ và 2 trẻ em. Tầm nhìn hồ bơi vô cực dài 100m. Đặc biệt bao gồm vé vào VinWonders Nha Trang — công viên giải trí lớn nhất miền Trung — cho cả gia đình. Thiết kế an toàn cho trẻ nhỏ toàn bộ phòng.",
+    "tags": [
+      "family",
+      "kids-friendly",
+      "pool-view",
+      "spacious"
+    ],
+    "images": [
+      "/Cẩm nang du lịch_files/cac-loai-phong-o-vinpearl-nha-trang-3.jpg.webp",
+      "/Cẩm nang du lịch_files/combo-vinpearl-nha-trang-2-ngay-1-dem-thump_1637471124_0.jpg.webp"
+    ]
+  },
+  {
+    "id": "hon-tam-beach-bungalow",
+    "name": "Hòn Tằm Resort — Beachfront Bungalow",
+    "type": "villa",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2001,
+      "lon": 109.2389
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 4100000,
+    "amenities": [
+      "beachfront",
+      "ocean view",
+      "king bed",
+      "private terrace",
+      "outdoor shower",
+      "rain shower",
+      "hammock",
+      "air conditioning",
+      "mini bar",
+      "free wifi",
+      "private beach access",
+      "kayak & snorkel equipment"
+    ],
+    "included": [
+      "breakfast x2",
+      "island boat transfer",
+      "snorkeling equipment x2",
+      "welcome seafood platter"
+    ],
+    "description": "Bungalow biển độc lập ngay trên bãi cát trắng của đảo Hòn Tằm — hòn đảo không có cư dân giữa vịnh Nha Trang. Lối ra trực tiếp từ phòng xuống biển qua bậc thềm gỗ. Võng nằm dưới bóng cây dừa, nghe sóng vỗ. Hoàn toàn riêng tư, xa rời ồn ào đô thị.",
+    "tags": [
+      "romantic",
+      "island",
+      "honeymoon",
+      "luxury",
+      "private",
+      "beach"
+    ],
+    "images": [
+      "/Hội họp & Sự kiện _ Vinpearl_files/hon tam resort_1778297526.jpg.webp"
+    ]
+  },
+  {
+    "id": "phu-quoc-resort-spa-villa",
+    "name": "Vinpearl Resort & Spa Phú Quốc — Beachfront Pool Villa",
+    "type": "villa",
+    "location": {
+      "city": "Phú Quốc",
+      "lat": 10.2899,
+      "lon": 103.984
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 2,
+      "max": 4
+    },
+    "price_per_night": 6800000,
+    "amenities": [
+      "private pool",
+      "beachfront",
+      "king bed",
+      "2 bathrooms",
+      "outdoor shower",
+      "living room",
+      "kitchenette",
+      "private garden",
+      "sun loungers",
+      "butler service",
+      "air conditioning",
+      "full bar",
+      "free wifi",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x2",
+      "airport transfer",
+      "daily fruit basket",
+      "butler service 12h/day",
+      "sunset cocktail x2"
+    ],
+    "description": "Villa biệt lập 110m² trực diện bãi biển Long Beach, Phú Quốc — nơi được CNN bình chọn top 10 bãi biển đẹp nhất châu Á. Hồ bơi riêng hình bầu dục với ghế nằm sunbed ngay cạnh biển. Lối đi tắt ra biển qua cổng gỗ riêng tư. Phòng khách rộng 30m², nhà bếp nhỏ đủ tiện nghi.",
+    "tags": [
+      "luxury",
+      "honeymoon",
+      "couple",
+      "beachfront",
+      "private"
+    ],
+    "images": [
+      "/Cẩm nang du lịch_files/Hinh-anh-gia-phong-vinpearl-phu-quoc.jpg.webp",
+      "/Cẩm nang du lịch_files/Phu-Quoc_1684465617.jpg.webp"
+    ]
+  },
+  {
+    "id": "phu-quoc-fiesta-standard",
+    "name": "VinHolidays Fiesta Phú Quốc — Standard Room",
+    "type": "standard",
+    "location": {
+      "city": "Phú Quốc",
+      "lat": 10.2899,
+      "lon": 103.984
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 1550000,
+    "amenities": [
+      "pool view",
+      "queen bed",
+      "balcony",
+      "air conditioning",
+      "mini fridge",
+      "free wifi",
+      "safe box",
+      "coffee maker"
+    ],
+    "included": [
+      "breakfast x2"
+    ],
+    "description": "Phòng Standard 30m² nhìn ra hồ bơi nhiệt đới của VinHolidays Fiesta — resort nghỉ dưỡng kiểu vui chơi (holidaying) đầu tiên tại Phú Quốc. Ban công nhỏ nhắn với 2 ghế ngồi ngắm hồ bơi. Phù hợp cho cặp đôi muốn trải nghiệm Phú Quốc với ngân sách hợp lý mà vẫn có đủ tiện nghi.",
+    "tags": [
+      "couple",
+      "budget-friendly",
+      "pool-view"
+    ],
+    "images": [
+      "/Cẩm nang du lịch_files/Phu-Quoc_1684465617.jpg.webp"
+    ]
+  },
+  {
+    "id": "phu-quoc-wonderworld-family-suite",
+    "name": "Vinpearl Wonderworld Phú Quốc — Family Suite",
+    "type": "suite",
+    "location": {
+      "city": "Phú Quốc",
+      "lat": 10.3,
+      "lon": 103.89
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 2,
+      "max": 4
+    },
+    "price_per_night": 4500000,
+    "amenities": [
+      "ocean view",
+      "2 bedrooms",
+      "living room",
+      "2 bathrooms",
+      "kids play area",
+      "balcony",
+      "air conditioning",
+      "mini bar",
+      "free wifi",
+      "smart TV",
+      "board games",
+      "kids amenities kit"
+    ],
+    "included": [
+      "breakfast x4",
+      "VinWonders Phú Quốc tickets x4",
+      "Vinpearl Safari access x4",
+      "kids welcome kit"
+    ],
+    "description": "Suite gia đình 70m² trong tổ hợp Vinpearl Wonderworld — quần thể nghỉ dưỡng và vui chơi lớn nhất Phú Quốc. Bao gồm vé vào VinWonders Phú Quốc (công viên chủ đề 5 khu) và Vinpearl Safari trị giá 3 triệu. 2 phòng ngủ riêng biệt. Phòng trẻ em có trang trí chủ đề hoạt hình, giường tầng, khu vui chơi nhỏ.",
+    "tags": [
+      "family",
+      "kids-friendly",
+      "entertainment",
+      "ocean-view"
+    ],
+    "images": [
+      "/Ưu đãi & Khuyến mãi _ Vinpearl official website_files/be-boi-vinpearl-wonderworld-phu-quoc_1729878282_1742371952.jpg.webp"
+    ]
+  },
+  {
+    "id": "hoi-an-golf-garden-villa",
+    "name": "Vinpearl Resort & Golf Nam Hội An — Garden Golf Villa",
+    "type": "villa",
+    "location": {
+      "city": "Hội An",
+      "lat": 15.7669,
+      "lon": 108.3477
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 5500000,
+    "amenities": [
+      "garden view",
+      "golf course view",
+      "king bed",
+      "private pool",
+      "terrace",
+      "outdoor dining area",
+      "2 bathrooms",
+      "air conditioning",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "golf cart access",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x2",
+      "airport/station transfer",
+      "golf cart access on resort",
+      "1 round of golf (18 holes) per stay"
+    ],
+    "description": "Villa vườn 95m² nhìn ra sân golf tiêu chuẩn quốc tế 18 lỗ của Vinpearl Nam Hội An — sân golf được Golf Digest xếp hạng top 10 Đông Nam Á. Hồ bơi riêng trong vườn nhiệt đới. Sân thượng ngoài trời với bộ bàn ăn, phù hợp tận hưởng buổi sáng cà phê nhìn mặt trời mọc trên fairway. Gần Phố Cổ Hội An 20 phút lái xe.",
+    "tags": [
+      "luxury",
+      "golf",
+      "couple",
+      "nature",
+      "sport"
+    ],
+    "images": [
+      "/Ưu đãi & Khuyến mãi _ Vinpearl official website_files/nam hoi an-1775538663.jpeg",
+      "/Cẩm nang du lịch_files/Hinh-anh-Vinpearl-Resort-&-Golf-Nam-Hoi-An-Banner-16x9-so-1_0.png.webp"
+    ]
+  },
+  {
+    "id": "ha-long-bay-view-deluxe",
+    "name": "Vinpearl Resort & Spa Hạ Long — Bay View Deluxe",
+    "type": "deluxe",
+    "location": {
+      "city": "Hạ Long",
+      "lat": 20.9101,
+      "lon": 107.1839
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 2600000,
+    "amenities": [
+      "Ha Long bay view",
+      "king bed",
+      "sofa bed",
+      "balcony",
+      "rain shower",
+      "air conditioning",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "coffee maker",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x2",
+      "welcome drink",
+      "Ha Long bay boat tour (2h)"
+    ],
+    "description": "Phòng Deluxe 45m² với ban công nhìn thẳng ra Vịnh Hạ Long — Di sản Thiên nhiên Thế giới được UNESCO công nhận. Hàng nghìn núi đá vôi soi bóng xuống biển hiện ra ngay trước mắt khi thức dậy. Bao gồm tour thuyền 2 tiếng khám phá vịnh lúc bình minh. Sofa bed thêm cho 1 người.",
+    "tags": [
+      "couple",
+      "scenic",
+      "nature",
+      "world-heritage",
+      "bay-view"
+    ],
+    "images": [
+      "/Cẩm nang du lịch_files/ha-long-bay-in-vietnam-thumb_1648435339.jpg.webp",
+      "/Cẩm nang du lịch_files/ha-long-bay-in-vietnam-thumb_1648435339.jpg.webp"
+    ]
+  },
+  {
+    "id": "ha-long-panoramic-suite",
+    "name": "Vinpearl Resort & Spa Hạ Long — Panoramic Suite",
+    "type": "suite",
+    "location": {
+      "city": "Hạ Long",
+      "lat": 20.9101,
+      "lon": 107.1839
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 2,
+      "max": 4
+    },
+    "price_per_night": 4200000,
+    "amenities": [
+      "360° panoramic bay view",
+      "king bed",
+      "2 single beds",
+      "separate living room",
+      "2 bathrooms",
+      "jacuzzi",
+      "large terrace",
+      "air conditioning",
+      "full bar",
+      "free wifi",
+      "safe box",
+      "smart TV",
+      "butler service"
+    ],
+    "included": [
+      "breakfast x4",
+      "airport transfer",
+      "Ha Long bay cruise (full day)",
+      "kayaking x2",
+      "butler service"
+    ],
+    "description": "Suite tầng cao 80m² với cửa sổ kính từ sàn đến trần, tầm nhìn 360 độ ra Vịnh Hạ Long. Jacuzzi đặt trước cửa sổ panorama để ngâm mình nhìn hoàng hôn trên vịnh. Bao gồm du thuyền nguyên ngày ghé thăm hang động Thiên Cung, Đầu Gỗ và làng chài nổi Cửa Vạn. Trải nghiệm Hạ Long đúng nghĩa.",
+    "tags": [
+      "luxury",
+      "couple",
+      "honeymoon",
+      "scenic",
+      "world-heritage"
+    ],
+    "images": [
+      "/Cẩm nang du lịch_files/ha-long-bay-in-vietnam-thumb_1648435339.jpg.webp",
+      "/Cẩm nang du lịch_files/ha-long-bay-in-vietnam-thumb_1648435339.jpg.webp"
+    ]
+  },
+  {
+    "id": "da-nang-hyatt-ocean-suite",
+    "name": "Hyatt Regency Danang Resort & Spa — Ocean View Suite",
+    "type": "suite",
+    "location": {
+      "city": "Đà Nẵng",
+      "lat": 16.006,
+      "lon": 108.2498
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 2,
+      "max": 4
+    },
+    "price_per_night": 5500000,
+    "amenities": [
+      "panoramic ocean view",
+      "king bed",
+      "living room",
+      "2 bathrooms",
+      "soaking tub",
+      "rain shower",
+      "balcony",
+      "air conditioning",
+      "mini bar",
+      "free wifi",
+      "smart TV",
+      "butler service",
+      "kids club access"
+    ],
+    "included": [
+      "breakfast x4",
+      "welcome cocktail x2",
+      "spa access",
+      "Camp Hyatt kids activities"
+    ],
+    "description": "Suite sang trọng 85m² tầng cao tại Hyatt Regency Danang, nhìn thẳng ra bãi biển Non Nước dài và tuyệt đẹp. Resort 5 sao với 198 phòng và suite, 142 căn hộ 1-3 phòng ngủ, nổi tiếng với bãi tắm riêng 200m trên bờ biển Non Nước. Nhà hàng Vive Oceane phục vụ sát biển, spa VIE với bồn tắm ngoài trời và liệu pháp Việt Nam truyền thống.",
+    "tags": [
+      "luxury",
+      "family",
+      "couple",
+      "ocean-view",
+      "beach"
+    ],
+    "images": [
+      "https://picsum.photos/seed/hyatt-danang-suite/800/600",
+      "https://picsum.photos/seed/hyatt-danang-beach/800/600"
+    ]
+  },
+  {
+    "id": "da-nang-naman-pool-villa",
+    "name": "Naman Retreat Đà Nẵng — Private Pool Villa",
+    "type": "villa",
+    "location": {
+      "city": "Đà Nẵng",
+      "lat": 15.99,
+      "lon": 108.25
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 6500000,
+    "amenities": [
+      "private pool",
+      "garden view",
+      "king bed",
+      "outdoor shower",
+      "rain shower",
+      "private terrace",
+      "outdoor dining area",
+      "air conditioning",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "yoga mat",
+      "bicycle"
+    ],
+    "included": [
+      "breakfast x2",
+      "welcome spa treatment 30 min x2",
+      "daily yoga class",
+      "bicycle rental"
+    ],
+    "description": "Villa riêng biệt 90m² với hồ bơi nhỏ ấm cúng tại Naman Retreat — ốc đảo thiền định nằm giữa rừng dừa ven biển Non Nước. Không gian yên tĩnh tuyệt đối, 113 villa mỗi villa có hồ bơi riêng, spa dùng nguyên liệu thực vật Việt Nam, ẩm thực Trung Bộ theo phong cách fine-dining. Thiết kế bởi KTS Võ Trọng Nghĩa.",
+    "tags": [
+      "luxury",
+      "couple",
+      "honeymoon",
+      "romantic",
+      "private",
+      "wellness"
+    ],
+    "images": [
+      "https://picsum.photos/seed/naman-villa-pool/800/600",
+      "https://picsum.photos/seed/naman-garden/800/600"
+    ]
+  },
+  {
+    "id": "da-lat-ana-mandara-colonial-villa",
+    "name": "Ana Mandara Villas Dalat Resort & Spa — Heritage Colonial Villa",
+    "type": "villa",
+    "location": {
+      "city": "Đà Lạt",
+      "lat": 11.9429,
+      "lon": 108.4355
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 2200000,
+    "amenities": [
+      "garden view",
+      "king bed",
+      "fireplace",
+      "bathtub",
+      "rain shower",
+      "living area",
+      "private garden",
+      "air conditioning",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "coffee maker",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x2",
+      "evening wine & cheese",
+      "spa access",
+      "cooking class"
+    ],
+    "description": "Villa lịch sử phong cách Pháp thập niên 1920–30, là một trong những resort được phục chế đẹp nhất Việt Nam. Ana Mandara Dalat sở hữu 17 villa cổ điển đặt trong khu vườn rộng tĩnh lặng trên đồi thông. Lò sưởi ấm áp cho đêm lạnh Đà Lạt, bồn tắm phong cách vintage. Đoạt giải World Luxury Hotel Awards liên tiếp nhiều năm.",
+    "tags": [
+      "couple",
+      "romantic",
+      "nature",
+      "heritage",
+      "mountain"
+    ],
+    "images": [
+      "https://picsum.photos/seed/ana-mandara-dalat-villa/800/600",
+      "https://picsum.photos/seed/dalat-colonial-garden/800/600"
+    ]
+  },
+  {
+    "id": "da-lat-palace-heritage-deluxe",
+    "name": "Dalat Palace Heritage Hotel — Deluxe Room",
+    "type": "deluxe",
+    "location": {
+      "city": "Đà Lạt",
+      "lat": 11.9414,
+      "lon": 108.4389
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 3500000,
+    "amenities": [
+      "lake view",
+      "king bed",
+      "spa bath",
+      "minibar",
+      "air conditioning",
+      "free wifi",
+      "safe box",
+      "writing desk",
+      "smart TV",
+      "fireplace"
+    ],
+    "included": [
+      "breakfast x2",
+      "afternoon tea",
+      "guided city tour"
+    ],
+    "description": "Phòng Deluxe 42m² trong Dalat Palace Heritage Hotel — khách sạn lịch sử xây năm 1922 nhìn ra hồ Xuân Hương thơ mộng. Kiến trúc Baroque Pháp nguyên bản được bảo tồn hoàn hảo. Bồn tắm kiểu spa, lò sưởi hoạt động, cửa sổ nhìn ra toàn cảnh hồ Xuân Hương và trung tâm Đà Lạt. Hội nghị du lịch quốc tế xếp là khách sạn di sản đẹp nhất Đà Lạt.",
+    "tags": [
+      "couple",
+      "heritage",
+      "mountain",
+      "romantic",
+      "nature"
+    ],
+    "images": [
+      "https://picsum.photos/seed/dalat-palace-heritage/800/600",
+      "https://picsum.photos/seed/dalat-palace-lake-view/800/600"
+    ]
+  },
+  {
+    "id": "da-lat-forest-standard",
+    "name": "Mơ Stay Forest Resort Đà Lạt — Forest Cabin Standard",
+    "type": "standard",
+    "location": {
+      "city": "Đà Lạt",
+      "lat": 11.95,
+      "lon": 108.42
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 1200000,
+    "amenities": [
+      "forest view",
+      "double bed",
+      "electric blanket",
+      "kettle & tea set",
+      "air conditioning",
+      "free wifi",
+      "hammock"
+    ],
+    "included": [
+      "breakfast x2",
+      "welcome tea & local pastries"
+    ],
+    "description": "Cabin gỗ nhỏ xinh ẩn trong rừng thông Đà Lạt tại Mơ Stay Forest Resort. Phòng 28m² ấm cúng với chăn điện cho đêm sương lạnh, ấm trà Atiso sẵn sàng. Khung cửa sổ nhìn thẳng vào rừng thông xanh mướt. Không khí trong lành cao nguyên, tiếng chim hót buổi sáng. Lựa chọn tiết kiệm và lãng mạn giữa thiên nhiên.",
+    "tags": [
+      "couple",
+      "budget-friendly",
+      "nature",
+      "mountain",
+      "romantic"
+    ],
+    "images": [
+      "https://picsum.photos/seed/dalat-forest-cabin/800/600",
+      "https://picsum.photos/seed/dalat-pine-forest/800/600"
+    ]
+  },
+  {
+    "id": "mui-ne-anantara-beachfront-suite",
+    "name": "Anantara Mui Ne Resort — Beachfront Pool Suite",
+    "type": "suite",
+    "location": {
+      "city": "Phan Thiết",
+      "lat": 10.9289,
+      "lon": 108.2899
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 9500000,
+    "amenities": [
+      "beachfront",
+      "private pool",
+      "ocean view",
+      "king bed",
+      "outdoor shower",
+      "separate living room",
+      "butler service",
+      "air conditioning",
+      "mini bar",
+      "free wifi",
+      "smart TV",
+      "sun loungers",
+      "sailing boat access"
+    ],
+    "included": [
+      "breakfast x2",
+      "airport transfer",
+      "sunset sailing",
+      "couples spa 60 min x1",
+      "welcome cocktail"
+    ],
+    "description": "Suite trực diện biển cao cấp tại Anantara Mui Ne — resort 5 sao danh tiếng hàng đầu Mũi Né, được đánh giá 8.6/10 trên các nền tảng đặt phòng quốc tế. Hồ bơi riêng với bể nước trong vắt trước mặt biển Mũi Né. Sailing boat riêng cho tour hoàng hôn. Tiếp cận bãi cát vàng trực tiếp, ngắm cồn cát đỏ và trắng nổi tiếng chỉ 20 phút.",
+    "tags": [
+      "luxury",
+      "honeymoon",
+      "couple",
+      "beachfront",
+      "romantic"
+    ],
+    "images": [
+      "https://picsum.photos/seed/anantara-muine-pool/800/600",
+      "https://picsum.photos/seed/muine-beach-sunset/800/600"
+    ]
+  },
+  {
+    "id": "mui-ne-victoria-ocean-bungalow",
+    "name": "Victoria Phan Thiết Beach Resort & Spa — Ocean Bungalow",
+    "type": "villa",
+    "location": {
+      "city": "Phan Thiết",
+      "lat": 10.9342,
+      "lon": 108.2951
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 3200000,
+    "amenities": [
+      "ocean view",
+      "beachfront",
+      "king bed",
+      "private terrace",
+      "rain shower",
+      "hammock",
+      "air conditioning",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "coffee maker",
+      "surfboard storage"
+    ],
+    "included": [
+      "breakfast x2",
+      "welcome cocktail x2",
+      "kite-surfing lesson 1h x1"
+    ],
+    "description": "Bungalow biển 55m² ngay trên bờ biển Mũi Né tại Victoria Phan Thiết — resort boutique phong cách Pháp thuộc địa giữa vườn nhiệt đới. Sân hiên riêng nhìn ra biển và rặng dừa. Mũi Né là thủ đô kite-surfing châu Á, resort nằm trên bãi gió đẹp nhất. Bao gồm buổi học lướt diều miễn phí.",
+    "tags": [
+      "couple",
+      "beach",
+      "romantic",
+      "sport",
+      "nature"
+    ],
+    "images": [
+      "https://picsum.photos/seed/victoria-phan-thiet-bungalow/800/600",
+      "https://picsum.photos/seed/mui-ne-kite-surfing/800/600"
+    ]
+  },
+  {
+    "id": "hoi-an-four-seasons-pool-villa",
+    "name": "Four Seasons Resort The Nam Hai Hội An — Pool Villa",
+    "type": "villa",
+    "location": {
+      "city": "Hội An",
+      "lat": 15.82,
+      "lon": 108.33
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 15000000,
+    "amenities": [
+      "private infinity pool",
+      "ocean view",
+      "king bed",
+      "2 bathrooms",
+      "outdoor shower",
+      "living room",
+      "terrace",
+      "butler service 24h",
+      "air conditioning",
+      "full bar",
+      "free wifi",
+      "smart TV",
+      "beach buggy"
+    ],
+    "included": [
+      "breakfast x2",
+      "airport transfer",
+      "butler service 24h",
+      "resort buggy access",
+      "beach buggy tour",
+      "cooking class 1h"
+    ],
+    "description": "Villa riêng biệt 300m² với hồ bơi vô cực nhìn ra biển Hà My tại Four Seasons Nam Hai — resort được Forbes Travel Guide trao 5 sao nhiều năm liền, thường xuyên lọt top 10 resort tốt nhất thế giới. Butler phục vụ 24/7, cổng riêng ra bãi biển 700m dài và trắng mịn. Thiết kế kết hợp kiến trúc truyền thống Hội An và hiện đại đương đại.",
+    "tags": [
+      "luxury",
+      "couple",
+      "honeymoon",
+      "private",
+      "ocean-view",
+      "world-class"
+    ],
+    "images": [
+      "https://picsum.photos/seed/four-seasons-nam-hai-villa/800/600",
+      "https://picsum.photos/seed/four-seasons-hoi-an-beach/800/600"
+    ]
+  },
+  {
+    "id": "hoi-an-silk-sense-river-suite",
+    "name": "Silk Sense Hoi An River Resort — Riverview Suite",
+    "type": "suite",
+    "location": {
+      "city": "Hội An",
+      "lat": 15.88,
+      "lon": 108.34
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 3800000,
+    "amenities": [
+      "river view",
+      "king bed",
+      "bathtub",
+      "rain shower",
+      "balcony",
+      "living area",
+      "air conditioning",
+      "mini bar",
+      "free wifi",
+      "bicycle",
+      "garden access"
+    ],
+    "included": [
+      "breakfast x2",
+      "welcome local snacks",
+      "bicycle rental x2",
+      "Ancient Town shuttle"
+    ],
+    "description": "Suite 60m² nhìn ra sông Cổ Cò tại Silk Sense Hoi An River Resort — resort eco-luxury 5 sao chỉ 1.5km từ bãi biển Cửa Đại, 10 phút lái xe đến Phố Cổ Hội An. Vườn nhiệt đới xanh mướt, hồ bơi lớn ngoài trời, kiến trúc hòa hợp thiên nhiên. Bao gồm xe đạp và đưa đón miễn phí đến Phố Cổ để dạo chơi tối.",
+    "tags": [
+      "couple",
+      "romantic",
+      "nature",
+      "heritage",
+      "eco-friendly"
+    ],
+    "images": [
+      "https://picsum.photos/seed/silk-sense-hoi-an-river/800/600",
+      "https://picsum.photos/seed/hoi-an-ancient-town/800/600"
+    ]
+  },
+  {
+    "id": "phu-quoc-jw-marriott-deluxe",
+    "name": "JW Marriott Phú Quốc Emerald Bay — Deluxe Ocean View",
+    "type": "deluxe",
+    "location": {
+      "city": "Phú Quốc",
+      "lat": 10.0499,
+      "lon": 104.0151
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 6500000,
+    "amenities": [
+      "ocean view",
+      "king bed",
+      "bathtub",
+      "rain shower",
+      "balcony",
+      "air conditioning",
+      "full mini bar",
+      "free wifi",
+      "smart TV",
+      "safe box",
+      "espresso machine",
+      "butler on call"
+    ],
+    "included": [
+      "breakfast x2",
+      "welcome cocktail x2",
+      "beach towel & sunscreen",
+      "resort water sports access"
+    ],
+    "description": "Phòng Deluxe 52m² nhìn ra vịnh Khem tại JW Marriott Phú Quốc Emerald Bay — một trong những resort được thiết kế đẹp nhất châu Á, do kiến trúc sư Bill Bensley lấy cảm hứng từ đại học Pháp thế kỷ 19. Bãi biển Khem dài 6km được xếp vào bãi biển đẹp nhất Việt Nam. 5 nhà hàng, 4 hồ bơi, spa đẳng cấp quốc tế.",
+    "tags": [
+      "luxury",
+      "couple",
+      "honeymoon",
+      "ocean-view",
+      "beach"
+    ],
+    "images": [
+      "https://picsum.photos/seed/jw-marriott-phu-quoc-deluxe/800/600",
+      "https://picsum.photos/seed/phu-quoc-khem-beach/800/600"
+    ]
+  },
+  {
+    "id": "phu-quoc-regent-ocean-villa",
+    "name": "Regent Phú Quốc — Ocean Pool Villa",
+    "type": "villa",
+    "location": {
+      "city": "Phú Quốc",
+      "lat": 10.2711,
+      "lon": 103.9688
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 8000000,
+    "amenities": [
+      "private infinity pool",
+      "ocean view",
+      "king bed",
+      "2 bathrooms",
+      "outdoor jacuzzi",
+      "terrace",
+      "butler service 24h",
+      "air conditioning",
+      "full bar",
+      "free wifi",
+      "smart TV",
+      "private beach access"
+    ],
+    "included": [
+      "breakfast x2",
+      "airport transfer",
+      "butler service 24h",
+      "daily evening cocktail",
+      "sunset cruise 1h x1"
+    ],
+    "description": "Villa đại dương 120m² với hồ bơi vô cực riêng tại Regent Phú Quốc — resort trên bãi Long Beach, thiết kế tối giản hiện đại, được Condé Nast Traveller xếp top resort đẹp nhất Phú Quốc. Jacuzzi ngoài trời trên sân thượng ngắm hoàng hôn. Butler 24h phục vụ mọi yêu cầu từ book nhà hàng đến lên kế hoạch chuyến đi đảo.",
+    "tags": [
+      "luxury",
+      "honeymoon",
+      "couple",
+      "private",
+      "beachfront",
+      "world-class"
+    ],
+    "images": [
+      "https://picsum.photos/seed/regent-phu-quoc-villa/800/600",
+      "https://picsum.photos/seed/regent-long-beach-pool/800/600"
+    ]
+  },
+  {
+    "id": "nha-trang-mia-ocean-villa",
+    "name": "Mia Resort Nha Trang — Ocean View Villa",
+    "type": "villa",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.1732,
+      "lon": 109.2178
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 5800000,
+    "amenities": [
+      "ocean view",
+      "king bed",
+      "private pool",
+      "floor-to-ceiling windows",
+      "outdoor shower",
+      "rain shower",
+      "terrace",
+      "air conditioning",
+      "mini bar",
+      "free wifi",
+      "smart TV",
+      "snorkeling equipment",
+      "PADI dive access"
+    ],
+    "included": [
+      "breakfast x2",
+      "welcome fruit basket",
+      "1 boat snorkeling tour",
+      "1 PADI intro dive"
+    ],
+    "description": "Villa 72m² với cửa sổ kính từ sàn đến trần nhìn ra biển tại Mia Resort — resort đoạt giải kiến trúc quốc tế, tọa lạc tại bãi biển Bãi Dài yên tĩnh cách xa ồn ào trung tâm Nha Trang. Hồ bơi riêng nhỏ, lối đi san hô xuống biển, bãi lặn tuyệt đẹp ngay dưới resort. Phong cách thiết kế tối giản nhưng sang trọng.",
+    "tags": [
+      "luxury",
+      "couple",
+      "honeymoon",
+      "ocean-view",
+      "diving",
+      "romantic"
+    ],
+    "images": [
+      "https://picsum.photos/seed/mia-resort-nha-trang-villa/800/600",
+      "https://picsum.photos/seed/nha-trang-coral-reef/800/600"
+    ]
+  },
+  {
+    "id": "nha-trang-amiana-beachfront-suite",
+    "name": "Amiana Resort Nha Trang — Beachfront Garden Suite",
+    "type": "suite",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2145,
+      "lon": 109.1941
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 3500000,
+    "amenities": [
+      "beachfront",
+      "ocean view",
+      "king bed",
+      "bathtub",
+      "outdoor shower",
+      "pitched ceiling",
+      "private garden",
+      "hammock",
+      "air conditioning",
+      "mini bar",
+      "free wifi",
+      "tennis court access",
+      "kayak"
+    ],
+    "included": [
+      "breakfast x2",
+      "welcome cocktail",
+      "kayak rental x2",
+      "snorkeling equipment"
+    ],
+    "description": "Suite 65m² trần cao kiểu villa nhiệt đới với bồn tắm ngoài trời tại Amiana Resort — resort cổ điển ven biển Nha Trang, trực tiếp đến bãi cát dài. Vườn riêng với võng ngủ giữa rừng dừa. Sân tennis, bể bơi vô cực, karaoke, phòng bi-a, đủ hoạt động giải trí. Phòng đặc biệt có trần cao kiểu nhà sàn truyền thống Việt.",
+    "tags": [
+      "couple",
+      "romantic",
+      "beachfront",
+      "nature",
+      "spacious"
+    ],
+    "images": [
+      "https://picsum.photos/seed/amiana-nha-trang-suite/800/600",
+      "https://picsum.photos/seed/amiana-beachfront-garden/800/600"
+    ]
+  },
+  {
+    "id": "phu-quoc-vp-resort-deluxe-garden",
+    "name": "Vinpearl Resort & Spa Phú Quốc — Deluxe Garden View",
+    "type": "deluxe",
+    "location": {
+      "city": "Phú Quốc",
+      "lat": 10.302,
+      "lon": 103.8397
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 2200000,
+    "amenities": [
+      "garden view",
+      "king or twin bed",
+      "46m²",
+      "balcony",
+      "bathtub",
+      "rain shower",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "flat-screen TV"
+    ],
+    "included": [
+      "breakfast x2"
+    ],
+    "description": "Phòng Deluxe 46m² tại Vinpearl Resort & Spa Phú Quốc trên bãi Bãi Dài — bãi biển nguyên sơ dài nhất Phú Quốc. Nhìn ra khuôn viên nhiệt đới xanh mướt, đi bộ 2 phút ra biển. Resort 636 phòng, hồ bơi ngoài trời, spa và nhà hàng fine dining.",
+    "tags": [
+      "couple",
+      "ocean-view",
+      "nature"
+    ],
+    "images": []
+  },
+  {
+    "id": "phu-quoc-vp-resort-deluxe-ocean",
+    "name": "Vinpearl Resort & Spa Phú Quốc — Deluxe Ocean View",
+    "type": "deluxe",
+    "location": {
+      "city": "Phú Quốc",
+      "lat": 10.302,
+      "lon": 103.8397
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 2800000,
+    "amenities": [
+      "ocean view",
+      "king or twin bed",
+      "46m²",
+      "balcony",
+      "bathtub",
+      "rain shower",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "flat-screen TV"
+    ],
+    "included": [
+      "breakfast x2"
+    ],
+    "description": "Phòng Deluxe Ocean View với tầm nhìn thẳng ra Biển Tây Phú Quốc. Ban công riêng nhìn ra cát trắng nước xanh. Nằm trong khuôn viên Vinpearl Resort & Spa 636 phòng trên bãi Bãi Dài.",
+    "tags": [
+      "couple",
+      "ocean-view",
+      "honeymoon"
+    ],
+    "images": []
+  },
+  {
+    "id": "phu-quoc-fiesta-family",
+    "name": "VinHolidays Fiesta Phú Quốc — Family Room Pool View",
+    "type": "family",
+    "location": {
+      "city": "Phú Quốc",
+      "lat": 10.2899,
+      "lon": 103.984
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 2,
+      "max": 4
+    },
+    "price_per_night": 2500000,
+    "amenities": [
+      "pool view",
+      "2 single beds + 1 queen bed",
+      "balcony",
+      "AC",
+      "mini fridge",
+      "free wifi",
+      "safe box",
+      "TV"
+    ],
+    "included": [
+      "breakfast x4"
+    ],
+    "description": "Phòng Family rộng rãi trong khu condotel VinHolidays Fiesta ngay tại Grand World Phú Quốc — phức hợp giải trí sầm uất nhất đảo với 200+ nhà hàng và show diễn đêm. Gần VinWonders và Safari. Phù hợp gia đình có 1-2 trẻ em.",
+    "tags": [
+      "family",
+      "kids-friendly"
+    ],
+    "images": []
+  },
+  {
+    "id": "nha-trang-vp-hon-tre-deluxe",
+    "name": "Vinpearl Resort Nha Trang — Deluxe Twin Bed (Hòn Tre)",
+    "type": "deluxe",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.21,
+      "lon": 109.239
+    },
+    "capacity": {
+      "adults": 2,
+      "max": 2,
+      "children": 0
+    },
+    "price_per_night": 2000000,
+    "amenities": [
+      "garden or beach view",
+      "2 single beds",
+      "32m²",
+      "private balcony",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "flat-screen TV",
+      "private bathroom"
+    ],
+    "included": [
+      "breakfast x2",
+      "cáp treo hoặc cano đón tiễn 2 chiều"
+    ],
+    "description": "Phòng Deluxe 32m² trên đảo Hòn Tre — 'đảo thiên đường' cách bờ Nha Trang 3km. Đi cáp treo Vinpearl dài nhất thế giới (3,320m) hoặc cano khứ hồi. Resort 5 sao với bãi biển riêng, VinWonders, golf, spa và 6 nhà hàng. Phương tiện di chuyển đã bao gồm.",
+    "tags": [
+      "couple",
+      "ocean-view",
+      "nature"
+    ],
+    "images": []
+  },
+  {
+    "id": "nha-trang-vp-hon-tre-grand-ocean",
+    "name": "Vinpearl Resort Nha Trang — Grand Deluxe Ocean View (Hòn Tre)",
+    "type": "grand-deluxe",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.21,
+      "lon": 109.239
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 3500000,
+    "amenities": [
+      "panoramic ocean view",
+      "king bed",
+      "42m²",
+      "bathtub",
+      "rain shower",
+      "private balcony",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "flat-screen TV"
+    ],
+    "included": [
+      "breakfast x2",
+      "cáp treo hoặc cano đón tiễn 2 chiều"
+    ],
+    "description": "Phòng Grand Deluxe 42m² với tầm nhìn panorama ra vịnh Nha Trang xanh biếc. Có bồn tắm đứng riêng, không gian rộng hơn Deluxe tiêu chuẩn. Trải nghiệm cáp treo Vinpearl và VinWonders trên đảo Hòn Tre.",
+    "tags": [
+      "couple",
+      "honeymoon",
+      "ocean-view",
+      "luxury"
+    ],
+    "images": []
+  },
+  {
+    "id": "nha-trang-beachfront-studio-city",
+    "name": "Vinpearl Condotel Beachfront Nha Trang — Studio City View",
+    "type": "studio",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2388,
+      "lon": 109.1967
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 1700000,
+    "amenities": [
+      "city view",
+      "queen or twin bed",
+      "42m²",
+      "private balcony",
+      "floor-to-ceiling windows",
+      "AC",
+      "mini bar",
+      "mini fridge",
+      "free wifi",
+      "flat-screen TV",
+      "shower"
+    ],
+    "included": [],
+    "description": "Studio 42m² trên cao ốc condotel Vinpearl Beachfront — tòa nhà mặt tiền biển Trần Phú ngay trung tâm Nha Trang. 2 bước chân ra bãi biển. Bữa sáng đặt thêm 280,000đ/người. Lý tưởng cho cặp đôi muốn vị trí trung tâm giá hợp lý.",
+    "tags": [
+      "couple",
+      "budget-friendly"
+    ],
+    "images": []
+  },
+  {
+    "id": "nha-trang-beachfront-studio-ocean",
+    "name": "Vinpearl Condotel Beachfront Nha Trang — Studio Ocean View",
+    "type": "studio",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2388,
+      "lon": 109.1967
+    },
+    "capacity": {
+      "adults": 2,
+      "max": 2,
+      "children": 0
+    },
+    "price_per_night": 2100000,
+    "amenities": [
+      "ocean view",
+      "king bed",
+      "42m²",
+      "private balcony",
+      "floor-to-ceiling windows",
+      "AC",
+      "mini bar",
+      "mini fridge",
+      "free wifi",
+      "flat-screen TV",
+      "shower"
+    ],
+    "included": [],
+    "description": "Studio Ocean View nhìn thẳng ra Vịnh Nha Trang xanh ngắt — một trong những vịnh đẹp nhất thế giới. Tòa nhà cao tầng mặt tiền Trần Phú, tầm nhìn từ tầng 7-41 không gì cản trở. Bữa sáng đặt thêm 280,000đ/người.",
+    "tags": [
+      "couple",
+      "ocean-view"
+    ],
+    "images": []
+  },
+  {
+    "id": "nha-trang-beachfront-grand-ocean",
+    "name": "Vinpearl Condotel Beachfront Nha Trang — Grand Studio Ocean View",
+    "type": "grand-studio",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2388,
+      "lon": 109.1967
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 3600000,
+    "amenities": [
+      "ocean view",
+      "king bed",
+      "54m²",
+      "private balcony",
+      "bathtub",
+      "rain shower",
+      "floor-to-ceiling windows",
+      "AC",
+      "mini bar",
+      "mini fridge",
+      "free wifi",
+      "safe box",
+      "flat-screen TV"
+    ],
+    "included": [],
+    "description": "Grand Studio 54m² rộng rãi, có bồn tắm riêng và tầm nhìn biển tuyệt đẹp. Studio lớn nhất trong dòng Condotel Beachfront, phù hợp cặp đôi honeymoon muốn combo trung tâm và view đẹp. Bữa sáng đặt thêm 280,000đ/người.",
+    "tags": [
+      "couple",
+      "honeymoon",
+      "ocean-view"
+    ],
+    "images": []
+  },
+  {
+    "id": "nha-trang-empire-deluxe",
+    "name": "Vinpearl Empire Nha Trang (Meliá) — Deluxe Double Room",
+    "type": "deluxe",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.24,
+      "lon": 109.198
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 1700000,
+    "amenities": [
+      "city or ocean view",
+      "king or twin bed",
+      "32m²",
+      "private balcony",
+      "floor-to-ceiling glass doors",
+      "wooden floor",
+      "bathtub",
+      "bathrobe",
+      "AC",
+      "free wifi",
+      "mini bar",
+      "flat-screen TV"
+    ],
+    "included": [],
+    "description": "Phòng Deluxe 32m² tại Vinpearl Empire — khách sạn tiêu chuẩn Meliá 5 sao với 1,221 phòng ngay mặt tiền Trần Phú. Thiết kế cửa kính không viền hiện đại, sàn gỗ ấm áp, ban công view biển. Bữa sáng đặt thêm 345,000đ/người.",
+    "tags": [
+      "couple",
+      "business"
+    ],
+    "images": []
+  },
+  {
+    "id": "nha-trang-empire-1br-suite",
+    "name": "Vinpearl Empire Nha Trang (Meliá) — 1-Bedroom Suite",
+    "type": "suite",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.24,
+      "lon": 109.198
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 2600000,
+    "amenities": [
+      "ocean or city view",
+      "king bed",
+      "52m²",
+      "separate living area",
+      "large balcony",
+      "wooden floor",
+      "bathtub",
+      "bathrobe",
+      "AC",
+      "free wifi",
+      "mini bar",
+      "kitchenette",
+      "flat-screen TV"
+    ],
+    "included": [],
+    "description": "Suite 1 phòng ngủ 52m² — phòng khách riêng biệt, ban công lớn tầm nhìn Vịnh Nha Trang. Kiến trúc cửa kính frameless đặc trưng Meliá, sàn gỗ xuyên suốt. Phù hợp cặp đôi muốn không gian thoải mái tại trung tâm. Bữa sáng 345,000đ/người.",
+    "tags": [
+      "couple",
+      "honeymoon",
+      "ocean-view",
+      "luxury"
+    ],
+    "images": []
+  },
+  {
+    "id": "ha-tinh-cua-sot-villa-2br",
+    "name": "Vinpearl Cua Sot Resort (Meliá) — Villa 2 Phòng Ngủ Hồ Bơi Riêng",
+    "type": "villa",
+    "location": {
+      "city": "Hà Tĩnh",
+      "lat": 18.32,
+      "lon": 105.885
+    },
+    "capacity": {
+      "adults": 4,
+      "children": 2,
+      "max": 6
+    },
+    "price_per_night": 5500000,
+    "amenities": [
+      "private pool",
+      "ocean or garden view",
+      "2 bedrooms (king + 2 singles)",
+      "2 bathrooms",
+      "bathtub",
+      "living area",
+      "dining area",
+      "outdoor terrace",
+      "AC",
+      "free wifi",
+      "mini bar",
+      "24h room service"
+    ],
+    "included": [
+      "breakfast x4"
+    ],
+    "description": "Villa 2 phòng ngủ với hồ bơi riêng tại Vinpearl Cua Sot — resort all-villa 5 sao trên bãi Xuân Hải, Hà Tĩnh. Khu 350,000m² với công viên nước đầu tiên ở Bắc Trung Bộ. Chỉ 42 villa — được trao TripAdvisor Best of the Best 2025. Phù hợp gia đình hoặc nhóm 4-6 người.",
+    "tags": [
+      "family",
+      "pool",
+      "luxury",
+      "ocean-view"
+    ],
+    "images": []
+  },
+  {
+    "id": "ha-tinh-cua-sot-villa-3br",
+    "name": "Vinpearl Cua Sot Resort (Meliá) — Villa 3 Phòng Ngủ Hồ Bơi Riêng",
+    "type": "villa",
+    "location": {
+      "city": "Hà Tĩnh",
+      "lat": 18.32,
+      "lon": 105.885
+    },
+    "capacity": {
+      "adults": 6,
+      "children": 2,
+      "max": 8
+    },
+    "price_per_night": 8500000,
+    "amenities": [
+      "private pool",
+      "sea view option",
+      "3 bedrooms (2 king + 2 singles)",
+      "3 bathrooms",
+      "bathtub",
+      "2 floors",
+      "living area",
+      "dining area",
+      "outdoor terrace",
+      "AC",
+      "free wifi",
+      "mini bar"
+    ],
+    "included": [
+      "breakfast x6"
+    ],
+    "description": "Villa 3 phòng ngủ 2 tầng sang trọng với hồ bơi riêng trên bãi Xuân Hải. Không gian hoàn toàn riêng tư cho gia đình lớn hoặc nhóm bạn thân. Biển Hà Tĩnh hoang sơ, yên bình, chưa bị khai thác ồn ào.",
+    "tags": [
+      "family",
+      "pool",
+      "luxury",
+      "ocean-view"
+    ],
+    "images": []
+  },
+  {
+    "id": "ha-tinh-vp-hotel-deluxe",
+    "name": "Vinpearl Hà Tĩnh (Meliá) — Deluxe Twin Room",
+    "type": "deluxe",
+    "location": {
+      "city": "Hà Tĩnh",
+      "lat": 18.3417,
+      "lon": 105.8985
+    },
+    "capacity": {
+      "adults": 2,
+      "max": 2,
+      "children": 0
+    },
+    "price_per_night": 1300000,
+    "amenities": [
+      "city view",
+      "2 single beds",
+      "soundproof",
+      "bathtub",
+      "bathrobe",
+      "AC",
+      "free wifi",
+      "mini bar",
+      "flat-screen TV"
+    ],
+    "included": [
+      "breakfast x2"
+    ],
+    "description": "Phòng Deluxe tại Vinpearl Hà Tĩnh — khách sạn 5 sao Meliá trung tâm thành phố Hà Tĩnh, 311 phòng, 4 nhà hàng và bar. Lựa chọn hàng đầu cho khách công tác và đoàn du lịch miền Trung. Giá hợp lý so với chuẩn 5 sao quốc tế.",
+    "tags": [
+      "business",
+      "budget-friendly"
+    ],
+    "images": []
+  },
+  {
+    "id": "ha-tinh-vp-hotel-corner",
+    "name": "Vinpearl Hà Tĩnh (Meliá) — Deluxe Corner Room",
+    "type": "deluxe",
+    "location": {
+      "city": "Hà Tĩnh",
+      "lat": 18.3417,
+      "lon": 105.8985
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 1650000,
+    "amenities": [
+      "panoramic city view",
+      "king bed",
+      "corner layout",
+      "bathtub",
+      "bathrobe",
+      "soundproof",
+      "AC",
+      "free wifi",
+      "mini bar",
+      "flat-screen TV"
+    ],
+    "included": [
+      "breakfast x2"
+    ],
+    "description": "Phòng Deluxe Corner layout góc, tầm nhìn panorama 180° ra thành phố Hà Tĩnh — rộng và thoáng hơn phòng tiêu chuẩn. Hoàn hảo cho khách muốn sự thoải mái tại trung tâm tỉnh lỵ.",
+    "tags": [
+      "business",
+      "couple"
+    ],
+    "images": []
+  },
+  {
+    "id": "nghe-an-cua-hoi-garden",
+    "name": "Vinpearl Cua Hoi Resort (Meliá) — Garden View Room",
+    "type": "deluxe",
+    "location": {
+      "city": "Nghệ An",
+      "lat": 18.8208,
+      "lon": 105.7294
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 1600000,
+    "amenities": [
+      "garden view",
+      "king or twin bed",
+      "private balcony",
+      "bathtub",
+      "bathrobe",
+      "AC",
+      "free wifi",
+      "mini bar",
+      "TV",
+      "safe"
+    ],
+    "included": [
+      "breakfast x2"
+    ],
+    "description": "Phòng tiêu chuẩn view vườn nhiệt đới tại Vinpearl Cua Hoi — resort 5 sao mặt biển Cửa Lò, Nghệ An. TripAdvisor Travelers' Choice 2026. 199 phòng với công viên nước, hồ bơi và bãi biển riêng. Cửa Lò là bãi biển nổi tiếng nhất miền Bắc, cách Vinh 15km.",
+    "tags": [
+      "family",
+      "couple",
+      "budget-friendly"
+    ],
+    "images": []
+  },
+  {
+    "id": "nghe-an-cua-hoi-ocean-suite",
+    "name": "Vinpearl Cua Hoi Resort (Meliá) — Ocean View Suite",
+    "type": "suite",
+    "location": {
+      "city": "Nghệ An",
+      "lat": 18.8208,
+      "lon": 105.7294
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 3700000,
+    "amenities": [
+      "ocean view",
+      "king bed",
+      "separate living area",
+      "private balcony",
+      "bathtub",
+      "bathrobe",
+      "AC",
+      "free wifi",
+      "mini bar",
+      "flat-screen TV",
+      "premium bedding"
+    ],
+    "included": [
+      "breakfast x2"
+    ],
+    "description": "Suite view biển với phòng khách riêng và ban công nhìn thẳng ra Biển Đông. Vinpearl Cua Hoi là resort 5 sao duy nhất tại Cửa Lò — thiên đường biển của người dân Hà Nội và miền Bắc. Phù hợp cả công tác lẫn gia đình nghỉ dưỡng.",
+    "tags": [
+      "couple",
+      "honeymoon",
+      "ocean-view"
+    ],
+    "images": []
+  },
+  {
+    "id": "nghe-an-cua-hoi-pool-villa",
+    "name": "Vinpearl Cua Hoi Resort (Meliá) — Villa 2 Phòng Ngủ Hồ Bơi Riêng",
+    "type": "villa",
+    "location": {
+      "city": "Nghệ An",
+      "lat": 18.8208,
+      "lon": 105.7294
+    },
+    "capacity": {
+      "adults": 4,
+      "children": 2,
+      "max": 6
+    },
+    "price_per_night": 6000000,
+    "amenities": [
+      "private pool",
+      "tropical garden",
+      "2 bedrooms",
+      "living area",
+      "outdoor deck",
+      "bathrobe",
+      "AC",
+      "free wifi",
+      "mini bar",
+      "24h room service"
+    ],
+    "included": [
+      "breakfast x4"
+    ],
+    "description": "Villa 2 phòng ngủ hồ bơi riêng trong vườn nhiệt đới. Kết hợp nghỉ dưỡng cao cấp và khám phá vùng biển Nghệ An hoang sơ — gần làng chài truyền thống, tour thuyền thúng và hải sản tươi sống ngay bãi.",
+    "tags": [
+      "family",
+      "pool",
+      "luxury",
+      "ocean-view"
+    ],
+    "images": []
+  },
+  {
+    "id": "bac-ninh-vp-hotel-king",
+    "name": "Vinpearl Hotel Bắc Ninh — King Room",
+    "type": "standard",
+    "location": {
+      "city": "Bắc Ninh",
+      "lat": 21.1862,
+      "lon": 106.0763
+    },
+    "capacity": {
+      "adults": 2,
+      "max": 2,
+      "children": 0
+    },
+    "price_per_night": 2800000,
+    "amenities": [
+      "city view",
+      "king bed",
+      "37m²",
+      "floor-to-ceiling windows",
+      "bathtub",
+      "shower",
+      "AC",
+      "free wifi",
+      "mini bar",
+      "mini fridge",
+      "flat-screen TV",
+      "in-room safe"
+    ],
+    "included": [
+      "breakfast buffet x2"
+    ],
+    "description": "Phòng King tại Vinpearl Hotel Bắc Ninh — tòa tháp 32 tầng thiết kế lấy cảm hứng từ nghệ thuật tre rứa Quan Họ. Khách sạn 5 sao đầu tiên của Bắc Ninh, trung tâm tỉnh lỵ, cách làng Kinh Bắc 10 phút. Lý tưởng cho đoàn công tác tại VSIP hoặc Samsung Electronics.",
+    "tags": [
+      "business",
+      "couple"
+    ],
+    "images": []
+  },
+  {
+    "id": "bac-ninh-vp-hotel-suite",
+    "name": "Vinpearl Hotel Bắc Ninh — Suite",
+    "type": "suite",
+    "location": {
+      "city": "Bắc Ninh",
+      "lat": 21.1862,
+      "lon": 106.0763
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 4400000,
+    "amenities": [
+      "panoramic city view",
+      "king bed",
+      "90m²",
+      "separate living area",
+      "marble bathroom",
+      "deep soaking tub",
+      "rain shower",
+      "AC",
+      "free wifi",
+      "mini bar",
+      "mini fridge",
+      "flat-screen TV"
+    ],
+    "included": [
+      "breakfast buffet x2"
+    ],
+    "description": "Suite 90m² tầm nhìn toàn cảnh Bắc Ninh từ tầng cao. Phòng khách riêng biệt, phòng tắm cẩm thạch với bồn ngâm. Phù hợp giám đốc điều hành và doanh nhân quốc tế làm việc tại tổ hợp Samsung — khu công nghiệp lớn nhất Đông Nam Á.",
+    "tags": [
+      "business",
+      "luxury"
+    ],
+    "images": []
+  },
+  {
+    "id": "phu-quoc-fiesta-studio-suite",
+    "name": "VinHolidays Fiesta Phú Quốc — Studio Suite",
+    "type": "suite",
+    "location": {
+      "city": "Phú Quốc",
+      "lat": 10.2899,
+      "lon": 103.984
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 1950000,
+    "amenities": [
+      "Grand World view",
+      "king bed",
+      "40–43m²",
+      "modern interior",
+      "balcony",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "TV",
+      "safe box"
+    ],
+    "included": [
+      "breakfast x2"
+    ],
+    "description": "Studio Suite 40–42.7m² rộng rãi nhìn ra khu giải trí Grand World Phú Quốc — phức hợp 85ha sầm uất nhất đảo với 200+ nhà hàng và show đêm. Kiến trúc hiện đại, nội thất tinh tế hơn phòng tiêu chuẩn. Lý tưởng cho cặp đôi muốn trải nghiệm không gian rộng hơn.",
+    "tags": [
+      "couple",
+      "entertainment"
+    ]
+  },
+  {
+    "id": "phu-quoc-resort-spa-junior-suite",
+    "name": "Vinpearl Resort & Spa Phú Quốc — Junior Suite Garden View",
+    "type": "suite",
+    "location": {
+      "city": "Phú Quốc",
+      "lat": 10.302,
+      "lon": 103.8397
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 4800000,
+    "amenities": [
+      "garden view",
+      "king bed",
+      "86m²",
+      "separate living room",
+      "wide balcony",
+      "bathtub",
+      "rain shower",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "flat-screen TV"
+    ],
+    "included": [
+      "breakfast x2"
+    ],
+    "description": "Junior Suite 86m² với phòng khách riêng biệt và ban công rộng nhìn ra vườn nhiệt đới xanh mát. Không gian gấp đôi phòng Deluxe, hoàn hảo cho cặp đôi honeymoon hoặc gia đình nhỏ muốn thoải mái tại Vinpearl Resort & Spa trên bãi Bãi Dài.",
+    "tags": [
+      "couple",
+      "honeymoon",
+      "nature",
+      "spacious"
+    ]
+  },
+  {
+    "id": "phu-quoc-resort-spa-villa-3br",
+    "name": "Vinpearl Resort & Spa Phú Quốc — Villa 3 Phòng Ngủ Hướng Biển",
+    "type": "villa",
+    "location": {
+      "city": "Phú Quốc",
+      "lat": 10.302,
+      "lon": 103.8397
+    },
+    "capacity": {
+      "adults": 6,
+      "children": 2,
+      "max": 8
+    },
+    "price_per_night": 15000000,
+    "amenities": [
+      "private pool",
+      "ocean view",
+      "3 bedrooms",
+      "340m²",
+      "2 floors",
+      "living room",
+      "kitchen",
+      "3 bathrooms",
+      "bathtub",
+      "outdoor garden",
+      "sun loungers",
+      "butler service",
+      "AC",
+      "free wifi",
+      "mini bar",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x6",
+      "airport transfer",
+      "butler service",
+      "daily fruit basket"
+    ],
+    "description": "Biệt thự 3 phòng ngủ 340m² hướng biển với hồ bơi riêng nằm trực diện bãi Bãi Dài — bãi biển nguyên sơ dài nhất Phú Quốc. Thiết kế 2 tầng sang trọng, phòng khách và bếp riêng biệt, 3 phòng ngủ rộng rãi. Hoàn hảo cho gia đình nhiều thế hệ hoặc nhóm bạn thân đi cùng nhau.",
+    "tags": [
+      "family",
+      "luxury",
+      "private",
+      "beachfront",
+      "group"
+    ]
+  },
+  {
+    "id": "hon-tam-family-bungalow",
+    "name": "Hòn Tằm Resort — Deluxe Family Bungalow (2 Phòng Ngủ)",
+    "type": "villa",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2001,
+      "lon": 109.2389
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 2,
+      "max": 4
+    },
+    "price_per_night": 4800000,
+    "amenities": [
+      "garden view",
+      "65m²",
+      "2 bedrooms (1 queen + 1 single)",
+      "2 bathrooms",
+      "private garden",
+      "outdoor terrace",
+      "hammock",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "kayak & snorkel access"
+    ],
+    "included": [
+      "breakfast x2",
+      "island boat transfer x4",
+      "snorkeling equipment x2"
+    ],
+    "description": "Bungalow gia đình 65m² với 2 phòng ngủ riêng biệt (1 giường đôi + 1 giường đơn) và 2 phòng tắm trên đảo Hòn Tằm — hòn đảo không cư dân giữa vịnh Nha Trang. Sân vườn thoáng đãng với võng nghỉ. Thiết kế gần gũi thiên nhiên, ấm cúng như ở nhà, hoàn hảo cho gia đình có 1–2 trẻ em.",
+    "tags": [
+      "family",
+      "kids-friendly",
+      "island",
+      "nature",
+      "beach"
+    ]
+  },
+  {
+    "id": "hon-tam-villa-3br",
+    "name": "Hòn Tằm Resort — Villa 3 Phòng Ngủ Hồ Bơi Riêng",
+    "type": "villa",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2001,
+      "lon": 109.2389
+    },
+    "capacity": {
+      "adults": 6,
+      "children": 2,
+      "max": 8
+    },
+    "price_per_night": 17000000,
+    "amenities": [
+      "private pool",
+      "ocean view",
+      "3 bedrooms",
+      "291m²",
+      "landscape area 454–715m²",
+      "modern luxury design",
+      "3 bathrooms",
+      "living room",
+      "dining room",
+      "outdoor terrace",
+      "butler access",
+      "AC",
+      "free wifi",
+      "mini bar",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x6",
+      "island boat transfer x8",
+      "welcome seafood platter"
+    ],
+    "description": "Biệt thự 3 phòng ngủ 291m² nằm trên đồi với tầm nhìn hướng thẳng ra đại dương mênh mông. Hồ bơi riêng trong sân vườn cảnh quan từ 454–715m². Thiết kế hiện đại sang trọng. Trải nghiệm đảo Hòn Tằm hoàn toàn riêng tư — hoàn hảo cho đại gia đình hoặc nhóm bạn thân.",
+    "tags": [
+      "family",
+      "luxury",
+      "private",
+      "island",
+      "group",
+      "ocean-view"
+    ]
+  },
+  {
+    "id": "nha-trang-bay-family-coastal",
+    "name": "Vinpearl Resort & Spa Nha Trang Bay — Coastal Retreat Family Room",
+    "type": "family",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2388,
+      "lon": 109.1967
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 2,
+      "max": 4
+    },
+    "price_per_night": 3200000,
+    "amenities": [
+      "ocean-themed decor",
+      "king bed (parents)",
+      "bunk beds (kids)",
+      "45m²",
+      "balcony",
+      "rain shower",
+      "kids amenities",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x4",
+      "kids welcome kit",
+      "pool access"
+    ],
+    "description": "Phòng gia đình 45m² thiết kế chủ đề đại dương cho 'các nhà thám hiểm đại dương nhí'. Giường đôi lớn cho bố mẹ và giường tầng độc đáo cho trẻ nhỏ. Đặt trong tổ hợp Vinpearl Resort & Spa Nha Trang Bay trên đảo Hòn Tre — trẻ em có thể đi bộ sang VinWonders ngay bên cạnh.",
+    "tags": [
+      "family",
+      "kids-friendly",
+      "ocean-view",
+      "entertainment"
+    ]
+  },
+  {
+    "id": "nha-trang-bay-executive-suite",
+    "name": "Vinpearl Resort & Spa Nha Trang Bay — Executive Suite Ocean View",
+    "type": "suite",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2388,
+      "lon": 109.1967
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 6000000,
+    "amenities": [
+      "ocean view",
+      "king bed",
+      "90m²",
+      "separate living room",
+      "large balcony",
+      "bathtub",
+      "rain shower",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "smart TV",
+      "butler on call"
+    ],
+    "included": [
+      "breakfast x2",
+      "welcome champagne",
+      "sunset cocktail x2"
+    ],
+    "description": "Suite 90m² cao cấp với phòng khách riêng và ban công lớn nhìn ra vịnh Nha Trang xanh ngắt. Tọa lạc trong tổ hợp Vinpearl Resort & Spa Nha Trang Bay trên đảo Hòn Tre — trải nghiệm đảo kết hợp với sự sang trọng của suite. Lý tưởng cho cặp đôi honeymoon hoặc khách VIP.",
+    "tags": [
+      "honeymoon",
+      "couple",
+      "luxury",
+      "ocean-view"
+    ]
+  },
+  {
+    "id": "nha-trang-bay-villa-2br",
+    "name": "Vinpearl Resort & Spa Nha Trang Bay — Villa 2 Phòng Ngủ",
+    "type": "villa",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2388,
+      "lon": 109.1967
+    },
+    "capacity": {
+      "adults": 4,
+      "children": 2,
+      "max": 6
+    },
+    "price_per_night": 12000000,
+    "amenities": [
+      "private pool",
+      "ocean view",
+      "2 bedrooms",
+      "240–330m²",
+      "living room",
+      "2 bathrooms",
+      "dining area",
+      "outdoor terrace",
+      "AC",
+      "free wifi",
+      "mini bar",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x4",
+      "island boat transfer x6",
+      "butler service"
+    ],
+    "description": "Villa 2 phòng ngủ 240–330m² với hồ bơi riêng tọa lạc trên đảo Hòn Tre. Không gian sang trọng hiện đại với thiết kế mở ra biển. Phù hợp gia đình 4–6 người muốn riêng tư hoàn toàn tại resort 5 sao Nha Trang. Tiếp cận VinWonders và cáp treo từ trong khuôn viên.",
+    "tags": [
+      "family",
+      "luxury",
+      "private",
+      "island",
+      "ocean-view"
+    ]
+  },
+  {
+    "id": "nha-trang-bay-villa-3br-tropicana",
+    "name": "Vinpearl Resort & Spa Nha Trang Bay — Tropicana Villa 3 Phòng Ngủ",
+    "type": "villa",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2388,
+      "lon": 109.1967
+    },
+    "capacity": {
+      "adults": 6,
+      "children": 2,
+      "max": 8
+    },
+    "price_per_night": 18000000,
+    "amenities": [
+      "private pool",
+      "ocean view",
+      "3 bedrooms",
+      "290–330m²",
+      "orange-themed tropical decor",
+      "contemporary art",
+      "3 bathrooms",
+      "living room",
+      "large terrace",
+      "sun loungers",
+      "AC",
+      "free wifi",
+      "full bar",
+      "smart TV",
+      "butler service"
+    ],
+    "included": [
+      "breakfast x6",
+      "island boat transfer x8",
+      "welcome cocktail x6"
+    ],
+    "description": "Biệt thự Tropicana 3 phòng ngủ 290–330m² trên đảo Hòn Tre với tông màu cam tươi tắn và tranh đương đại nổi bật. Hồ bơi riêng tầm nhìn biển tuyệt đẹp. Cảm giác sảng khoái tràn ngập ánh nắng — lựa chọn năng động cho gia đình hoặc nhóm bạn muốn sự khác biệt.",
+    "tags": [
+      "family",
+      "luxury",
+      "private",
+      "island",
+      "ocean-view",
+      "group"
+    ]
+  },
+  {
+    "id": "nha-trang-luxury-villa-garden-pool",
+    "name": "Vinpearl Luxury Nha Trang — Villa Hướng Vườn Hồ Bơi Riêng",
+    "type": "villa",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2388,
+      "lon": 109.1967
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 5800000,
+    "amenities": [
+      "private pool",
+      "garden view",
+      "king bed",
+      "60m²",
+      "outdoor shower",
+      "bathtub",
+      "terrace",
+      "sun loungers",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "smart TV",
+      "butler on call"
+    ],
+    "included": [
+      "breakfast x2",
+      "welcome champagne",
+      "daily flower turndown"
+    ],
+    "description": "Biệt thự 1 phòng ngủ 60m² hướng vườn nhiệt đới với hồ bơi riêng tại Vinpearl Luxury — thương hiệu villa cao cấp nhất của Vinpearl trên đảo Hòn Tre. Butler phục vụ riêng. Đây là trải nghiệm villa island đích thực dành cho cặp đôi muốn sự riêng tư tuyệt đối.",
+    "tags": [
+      "couple",
+      "honeymoon",
+      "romantic",
+      "private",
+      "luxury"
+    ]
+  },
+  {
+    "id": "nha-trang-luxury-villa-ocean-pool",
+    "name": "Vinpearl Luxury Nha Trang — Villa Hướng Biển Hồ Bơi Riêng",
+    "type": "villa",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2388,
+      "lon": 109.1967
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 8500000,
+    "amenities": [
+      "private pool",
+      "ocean view",
+      "king bed",
+      "75m²",
+      "outdoor shower",
+      "bathtub",
+      "terrace",
+      "sun loungers",
+      "rose petal setup",
+      "AC",
+      "full bar",
+      "free wifi",
+      "smart TV",
+      "butler 24h"
+    ],
+    "included": [
+      "breakfast x2",
+      "candlelight dinner x1",
+      "airport transfer",
+      "champagne & roses"
+    ],
+    "description": "Biệt thự 75m² hướng biển với hồ bơi riêng và tầm nhìn lãng mạn ra vịnh Nha Trang. Tắm hồ bơi riêng trong khi ngắm biển, bồn tắm ngoài trời — trải nghiệm honeymoon đỉnh cao trên đảo Hòn Tre. Butler phục vụ 24h theo yêu cầu.",
+    "tags": [
+      "honeymoon",
+      "couple",
+      "romantic",
+      "luxury",
+      "private",
+      "ocean-view"
+    ]
+  },
+  {
+    "id": "nha-trang-luxury-villa-duplex-pool",
+    "name": "Vinpearl Luxury Nha Trang — Villa 2 Tầng Hồ Bơi Riêng",
+    "type": "villa",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2388,
+      "lon": 109.1967
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 11000000,
+    "amenities": [
+      "private pool",
+      "ocean or garden view",
+      "king bed",
+      "110m²",
+      "2 floors",
+      "living room",
+      "2 bathrooms",
+      "outdoor shower",
+      "rooftop terrace",
+      "sun loungers",
+      "AC",
+      "full bar",
+      "free wifi",
+      "smart TV",
+      "butler 24h"
+    ],
+    "included": [
+      "breakfast x2",
+      "airport transfer",
+      "butler service 24h",
+      "daily cocktail"
+    ],
+    "description": "Villa 2 tầng 110m² sang trọng rộng rãi nhất trong dòng Vinpearl Luxury. Hồ bơi riêng, phòng khách tầng trệt và phòng ngủ tầng trên với sân thượng ngắm biển. Không gian hoàn toàn biệt lập, phù hợp cho cặp đôi muốn trải nghiệm villa island xa hoa nhất tại Nha Trang.",
+    "tags": [
+      "honeymoon",
+      "luxury",
+      "private",
+      "couple",
+      "romantic"
+    ]
+  },
+  {
+    "id": "hoi-an-resort-golf-deluxe-ocean",
+    "name": "Vinpearl Resort & Golf Nam Hội An — Deluxe Hướng Biển",
+    "type": "deluxe",
+    "location": {
+      "city": "Hội An",
+      "lat": 15.7669,
+      "lon": 108.3477
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 2200000,
+    "amenities": [
+      "ocean view",
+      "king or twin bed",
+      "48m²",
+      "balcony",
+      "bathtub",
+      "rain shower",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x2"
+    ],
+    "description": "Phòng Deluxe 48m² tầm nhìn biển Bình Minh lãng mạn tại Vinpearl Resort & Golf Nam Hội An. Thiết kế hiện đại, ban công riêng. Vị trí đắc địa gần sân golf 18 hố chuẩn quốc tế và bãi biển dài. Cách phố cổ Hội An 30 phút lái xe.",
+    "tags": [
+      "couple",
+      "ocean-view",
+      "golf",
+      "beach"
+    ]
+  },
+  {
+    "id": "hoi-an-resort-golf-villa-3br",
+    "name": "Vinpearl Resort & Golf Nam Hội An — Villa 3 Phòng Ngủ Hướng Biển",
+    "type": "villa",
+    "location": {
+      "city": "Hội An",
+      "lat": 15.7669,
+      "lon": 108.3477
+    },
+    "capacity": {
+      "adults": 6,
+      "children": 2,
+      "max": 8
+    },
+    "price_per_night": 16000000,
+    "amenities": [
+      "private pool",
+      "ocean view",
+      "3 bedrooms",
+      "349m²",
+      "living room",
+      "full kitchen",
+      "3 bathrooms",
+      "bathtub",
+      "outdoor terrace",
+      "garden",
+      "sun loungers",
+      "AC",
+      "free wifi",
+      "mini bar",
+      "smart TV",
+      "butler service"
+    ],
+    "included": [
+      "breakfast x6",
+      "airport transfer",
+      "golf cart access",
+      "butler service"
+    ],
+    "description": "Biệt thự 3 phòng ngủ 349m² hướng biển Bình Minh với hồ bơi riêng trong sân vườn. Phòng khách và bếp sang trọng. Tầm nhìn ôm trọn biển xanh và sân golf 18 hố. Lý tưởng cho gia đình lớn hoặc nhóm golf muốn kết hợp nghỉ dưỡng cao cấp và chơi golf.",
+    "tags": [
+      "family",
+      "luxury",
+      "golf",
+      "private",
+      "ocean-view",
+      "group"
+    ]
+  },
+  {
+    "id": "ha-long-family-suite",
+    "name": "Vinpearl Resort & Spa Hạ Long — Family Suite (2 Phòng Thông Nhau)",
+    "type": "suite",
+    "location": {
+      "city": "Hạ Long",
+      "lat": 20.9101,
+      "lon": 107.1839
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 2,
+      "max": 4
+    },
+    "price_per_night": 5800000,
+    "amenities": [
+      "Ha Long bay view",
+      "2 connecting rooms",
+      "king bed + twin beds",
+      "2 bathrooms",
+      "living area",
+      "balcony",
+      "AC",
+      "free wifi",
+      "mini bar",
+      "safe box",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x4",
+      "Ha Long bay cruise (2h)",
+      "kids welcome kit"
+    ],
+    "description": "Hai phòng thông nhau tiện lợi cho gia đình, tầm nhìn trực diện ra vịnh Hạ Long — Di sản Thiên nhiên Thế giới UNESCO. Bố mẹ có phòng ngủ riêng, trẻ em có phòng riêng. Dễ dàng di chuyển sang các bãi biển và khu bể bơi ngoài trời. Bao gồm tour thuyền 2 tiếng khám phá vịnh.",
+    "tags": [
+      "family",
+      "kids-friendly",
+      "scenic",
+      "world-heritage",
+      "bay-view"
+    ]
+  },
+  {
+    "id": "ha-long-executive-suite",
+    "name": "Vinpearl Resort & Spa Hạ Long — Executive Suite",
+    "type": "suite",
+    "location": {
+      "city": "Hạ Long",
+      "lat": 20.9101,
+      "lon": 107.1839
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 6200000,
+    "amenities": [
+      "bay/nature view",
+      "king bed",
+      "76m²",
+      "separate living room",
+      "sofa set",
+      "bathtub",
+      "rain shower",
+      "balcony",
+      "AC",
+      "free wifi",
+      "mini bar",
+      "safe box",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x2",
+      "Ha Long bay cruise (half day)",
+      "welcome champagne"
+    ],
+    "description": "Executive Suite 76m² với phòng khách riêng biệt và tầm nhìn thoáng đãng ra thiên nhiên xanh mát. Tọa lạc tại Vinpearl Resort & Spa Hạ Long ngay tại Bãi Cháy — vị trí trung tâm nhất để khám phá vịnh Hạ Long. Bao gồm tour thuyền nửa ngày.",
+    "tags": [
+      "couple",
+      "luxury",
+      "scenic",
+      "world-heritage",
+      "business"
+    ]
+  },
+  {
+    "id": "ha-tinh-cua-sot-villa-4br",
+    "name": "Vinpearl Cua Sot Resort (Meliá) — Villa 4 Phòng Ngủ Hồ Bơi Riêng",
+    "type": "villa",
+    "location": {
+      "city": "Hà Tĩnh",
+      "lat": 18.32,
+      "lon": 105.885
+    },
+    "capacity": {
+      "adults": 8,
+      "children": 4,
+      "max": 12
+    },
+    "price_per_night": 16000000,
+    "amenities": [
+      "private pool",
+      "sea view option",
+      "4 bedrooms",
+      "large living area",
+      "dining area",
+      "outdoor terrace",
+      "sun loungers",
+      "AC",
+      "free wifi",
+      "mini bar",
+      "24h room service",
+      "butler service"
+    ],
+    "included": [
+      "breakfast x8"
+    ],
+    "description": "Biệt thự 4 phòng ngủ cao cấp với hồ bơi riêng và không gian sinh hoạt chung rộng rãi tại Vinpearl Cua Sot — resort all-villa 5 sao trên bãi Xuân Hải, Hà Tĩnh. Lý tưởng cho tiệc riêng tư, kỳ nghỉ đại gia đình nhiều thế hệ hoặc nhóm đông người. TripAdvisor Best of the Best 2025.",
+    "tags": [
+      "family",
+      "luxury",
+      "pool",
+      "group",
+      "private",
+      "ocean-view"
+    ]
+  },
+  {
+    "id": "phu-quoc-fiesta-standard-twin",
+    "name": "VinHolidays Fiesta Phú Quốc — Phòng Tiêu Chuẩn 2 Giường Đơn",
+    "type": "standard",
+    "location": {
+      "city": "Phú Quốc",
+      "lat": 10.2899,
+      "lon": 103.984
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 1400000,
+    "amenities": [
+      "2 single beds",
+      "25–28m²",
+      "AC",
+      "mini fridge",
+      "free wifi",
+      "TV",
+      "safe box"
+    ],
+    "included": [
+      "breakfast x2"
+    ],
+    "description": "Phòng Tiêu Chuẩn 2 giường đơn 25–28m² tại VinHolidays Fiesta — condotel nghỉ dưỡng kiểu Smart Stay ngay tại Grand World Phú Quốc. Thiết kế hiện đại, phù hợp nhóm bạn hoặc khách đi công tác.",
+    "tags": [
+      "couple",
+      "budget-friendly",
+      "business"
+    ]
+  },
+  {
+    "id": "phu-quoc-fiesta-standard-pool-double",
+    "name": "VinHolidays Fiesta Phú Quốc — Tiêu Chuẩn Hướng Bể Bơi Giường Đôi",
+    "type": "standard",
+    "location": {
+      "city": "Phú Quốc",
+      "lat": 10.2899,
+      "lon": 103.984
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 1650000,
+    "amenities": [
+      "pool view",
+      "queen bed",
+      "25–28m²",
+      "balcony",
+      "AC",
+      "mini fridge",
+      "free wifi",
+      "TV"
+    ],
+    "included": [
+      "breakfast x2"
+    ],
+    "description": "Phòng Tiêu Chuẩn hướng bể bơi giường đôi 25–28m². Tầm nhìn ra hồ bơi nhiệt đới ngay tại VinHolidays Fiesta — phức hợp nghỉ dưỡng cạnh Grand World và VinWonders Phú Quốc.",
+    "tags": [
+      "couple",
+      "pool-view",
+      "budget-friendly"
+    ]
+  },
+  {
+    "id": "phu-quoc-fiesta-standard-pool-twin",
+    "name": "VinHolidays Fiesta Phú Quốc — Tiêu Chuẩn Hướng Bể Bơi 2 Giường Đơn",
+    "type": "standard",
+    "location": {
+      "city": "Phú Quốc",
+      "lat": 10.2899,
+      "lon": 103.984
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 1650000,
+    "amenities": [
+      "pool view",
+      "2 single beds",
+      "25–28m²",
+      "balcony",
+      "AC",
+      "mini fridge",
+      "free wifi",
+      "TV"
+    ],
+    "included": [
+      "breakfast x2"
+    ],
+    "description": "Phòng Tiêu Chuẩn hướng bể bơi 2 giường đơn 25–28m². Lý tưởng cho nhóm bạn hoặc gia đình nhỏ muốn tầm nhìn hồ bơi và vị trí trung tâm tại Grand World Phú Quốc.",
+    "tags": [
+      "couple",
+      "pool-view",
+      "budget-friendly"
+    ]
+  },
+  {
+    "id": "phu-quoc-fiesta-family-pool",
+    "name": "VinHolidays Fiesta Phú Quốc — Family Room Hướng Bể Bơi",
+    "type": "family",
+    "location": {
+      "city": "Phú Quốc",
+      "lat": 10.2899,
+      "lon": 103.984
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 2,
+      "max": 4
+    },
+    "price_per_night": 2700000,
+    "amenities": [
+      "pool view",
+      "2 connecting rooms",
+      "4 single beds (2+2)",
+      "balcony",
+      "AC",
+      "mini fridge",
+      "free wifi",
+      "TV",
+      "safe box"
+    ],
+    "included": [
+      "breakfast x4"
+    ],
+    "description": "Family Room hướng bể bơi — 2 phòng đơn có cửa giữa nối nhau, tầm nhìn ra hồ bơi nhiệt đới. Mô hình Smart Stay tiết kiệm: vừa riêng tư vừa gắn kết, hoàn hảo cho gia đình 4 người tại Grand World Phú Quốc.",
+    "tags": [
+      "family",
+      "kids-friendly",
+      "pool-view"
+    ]
+  },
+  {
+    "id": "phu-quoc-vp-resort-deluxe-ocean-twin",
+    "name": "Vinpearl Resort & Spa Phú Quốc — Deluxe Hướng Biển 2 Giường Đơn",
+    "type": "deluxe",
+    "location": {
+      "city": "Phú Quốc",
+      "lat": 10.302,
+      "lon": 103.8397
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 2800000,
+    "amenities": [
+      "ocean view",
+      "2 single beds",
+      "46m²",
+      "balcony",
+      "bathtub",
+      "rain shower",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "TV"
+    ],
+    "included": [
+      "breakfast x2"
+    ],
+    "description": "Phòng Deluxe 46m² hướng biển với 2 giường đơn tại Vinpearl Resort & Spa Phú Quốc, ngay trên bãi Bãi Dài. Phù hợp nhóm bạn hoặc gia đình có trẻ em muốn tầm nhìn biển Tây tuyệt đẹp.",
+    "tags": [
+      "couple",
+      "ocean-view",
+      "nature"
+    ]
+  },
+  {
+    "id": "phu-quoc-vp-resort-deluxe-garden-twin",
+    "name": "Vinpearl Resort & Spa Phú Quốc — Deluxe Hướng Vườn 2 Giường Đơn",
+    "type": "deluxe",
+    "location": {
+      "city": "Phú Quốc",
+      "lat": 10.302,
+      "lon": 103.8397
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 2200000,
+    "amenities": [
+      "garden view",
+      "2 single beds",
+      "46m²",
+      "balcony",
+      "bathtub",
+      "rain shower",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "TV"
+    ],
+    "included": [
+      "breakfast x2"
+    ],
+    "description": "Phòng Deluxe 46m² hướng vườn với 2 giường đơn. Tầm nhìn ra khuôn viên nhiệt đới xanh mướt tại Vinpearl Resort & Spa Phú Quốc. Đi bộ 2 phút ra bãi Bãi Dài. Lý tưởng cho nhóm bạn.",
+    "tags": [
+      "couple",
+      "nature",
+      "budget-friendly"
+    ]
+  },
+  {
+    "id": "phu-quoc-vp-resort-villa-3br-lake",
+    "name": "Vinpearl Resort & Spa Phú Quốc — Villa 3 Phòng Ngủ Hướng Hồ",
+    "type": "villa",
+    "location": {
+      "city": "Phú Quốc",
+      "lat": 10.302,
+      "lon": 103.8397
+    },
+    "capacity": {
+      "adults": 6,
+      "children": 2,
+      "max": 8
+    },
+    "price_per_night": 14000000,
+    "amenities": [
+      "private pool",
+      "lake view",
+      "3 bedrooms",
+      "340m²",
+      "living room",
+      "kitchen",
+      "3 bathrooms",
+      "bathtub",
+      "outdoor garden",
+      "sun loungers",
+      "AC",
+      "free wifi",
+      "mini bar",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x6",
+      "airport transfer",
+      "daily fruit basket"
+    ],
+    "description": "Biệt thự 3 phòng ngủ 340m² với hồ bơi riêng cạnh sân vườn, tầm nhìn ra hồ nước yên bình tại Vinpearl Resort & Spa Phú Quốc. Vị trí đắc địa ngay cạnh bãi Dài. Phù hợp gia đình hoặc nhóm đi nghỉ dưỡng.",
+    "tags": [
+      "family",
+      "luxury",
+      "private",
+      "group"
+    ]
+  },
+  {
+    "id": "hon-tam-bungalow-family-simple",
+    "name": "Hòn Tằm Resort — Bungalow Gia Đình (1 Phòng Ngủ)",
+    "type": "family",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2001,
+      "lon": 109.2389
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 2,
+      "max": 4
+    },
+    "price_per_night": 3500000,
+    "amenities": [
+      "garden/nature view",
+      "1 bedroom (2 queen beds)",
+      "40m²",
+      "private bathroom",
+      "hammock",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "island boat transfer"
+    ],
+    "included": [
+      "breakfast x2",
+      "island boat transfer x4"
+    ],
+    "description": "Bungalow gia đình 40m² ấm cúng với 2 giường đôi trên đảo Hòn Tằm. Thiết kế gần gũi thiên nhiên, cha mẹ và con cái tận hưởng khoảnh khắc sum vầy trọn vẹn giữa đảo hoang sơ Nha Trang. Phương án tiết kiệm hơn Deluxe Family Bungalow.",
+    "tags": [
+      "family",
+      "kids-friendly",
+      "island",
+      "nature",
+      "budget-friendly"
+    ]
+  },
+  {
+    "id": "hon-tam-bungalow-ocean-twin",
+    "name": "Hòn Tằm Resort — Deluxe Bungalow Hướng Biển 2 Giường Đơn",
+    "type": "villa",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2001,
+      "lon": 109.2389
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 3800000,
+    "amenities": [
+      "ocean view",
+      "2 single beds",
+      "56m²",
+      "garden 74m²",
+      "outdoor shower",
+      "rain shower",
+      "hammock",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "kayak access"
+    ],
+    "included": [
+      "breakfast x2",
+      "island boat transfer x3",
+      "snorkeling equipment x2"
+    ],
+    "description": "Bungalow 56m² hướng biển với 2 giường đơn và sân vườn 74m² tại đảo Hòn Tằm. Không gian mộc với tông màu trầm ấm cúng. Tầm nhìn ra mặt biển bao la từ sân vườn riêng. Hoàn hảo cho bạn bè hoặc anh chị em đi cùng nhau.",
+    "tags": [
+      "couple",
+      "island",
+      "nature",
+      "beach",
+      "ocean-view"
+    ]
+  },
+  {
+    "id": "hon-tam-bungalow-garden-double",
+    "name": "Hòn Tằm Resort — Deluxe Bungalow Hướng Vườn Giường Đôi",
+    "type": "villa",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2001,
+      "lon": 109.2389
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 3200000,
+    "amenities": [
+      "garden view",
+      "king bed",
+      "56m²",
+      "garden 74m²",
+      "outdoor shower",
+      "rain shower",
+      "hammock",
+      "AC",
+      "mini bar",
+      "free wifi"
+    ],
+    "included": [
+      "breakfast x2",
+      "island boat transfer x2",
+      "snorkeling equipment x2"
+    ],
+    "description": "Bungalow 56m² hướng vườn xanh mát với giường đôi tại đảo Hòn Tằm. Sân vườn 74m² và thiết kế mở cho cảm giác thanh bình, an yên giữa thiên nhiên. Lựa chọn giá tốt cho cặp đôi muốn trải nghiệm đảo riêng tư.",
+    "tags": [
+      "couple",
+      "romantic",
+      "island",
+      "nature"
+    ]
+  },
+  {
+    "id": "hon-tam-bungalow-garden-twin",
+    "name": "Hòn Tằm Resort — Deluxe Bungalow Hướng Vườn 2 Giường Đơn",
+    "type": "villa",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2001,
+      "lon": 109.2389
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 3200000,
+    "amenities": [
+      "garden view",
+      "2 single beds",
+      "56m²",
+      "garden 74m²",
+      "outdoor shower",
+      "hammock",
+      "AC",
+      "mini bar",
+      "free wifi"
+    ],
+    "included": [
+      "breakfast x2",
+      "island boat transfer x3"
+    ],
+    "description": "Bungalow 56m² hướng vườn với 2 giường đơn tại đảo Hòn Tằm. Sân vườn 74m² tươi xanh, cảm giác hòa mình thiên nhiên. Phù hợp nhóm bạn hoặc bố/mẹ đưa 1 trẻ em đi nghỉ dưỡng trên đảo.",
+    "tags": [
+      "couple",
+      "island",
+      "nature",
+      "budget-friendly"
+    ]
+  },
+  {
+    "id": "hon-tam-forestal-deluxe",
+    "name": "Hòn Tằm Resort — Phòng Forestal Deluxe",
+    "type": "deluxe",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2001,
+      "lon": 109.2389
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 3000000,
+    "amenities": [
+      "forest/garden view",
+      "2 single beds",
+      "shared villa amenities (pool, living area)",
+      "balcony",
+      "AC",
+      "free wifi",
+      "mini bar"
+    ],
+    "included": [
+      "breakfast x2",
+      "island boat transfer x3",
+      "shared pool access"
+    ],
+    "description": "Phòng Forestal Deluxe với 2 giường riêng biệt, tầm nhìn ra khoảng sân vườn xanh mát trên đảo Hòn Tằm. Dùng chung tiện ích hồ bơi và khu sinh hoạt của biệt thự 3–4 phòng. Thoải mái cho nhóm bạn muốn không gian riêng tại đảo.",
+    "tags": [
+      "couple",
+      "island",
+      "nature",
+      "budget-friendly"
+    ]
+  },
+  {
+    "id": "hon-tam-executive-suite",
+    "name": "Hòn Tằm Resort — Executive Suite",
+    "type": "suite",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2001,
+      "lon": 109.2389
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 5500000,
+    "amenities": [
+      "ocean/garden view",
+      "king bed",
+      "large suite in 3–4BR villa",
+      "shared private pool",
+      "living room access",
+      "dining area",
+      "AC",
+      "free wifi",
+      "mini bar",
+      "premium amenities"
+    ],
+    "included": [
+      "breakfast x2",
+      "island boat transfer x3"
+    ],
+    "description": "Executive Suite sang trọng nằm trong biệt thự 3 hoặc 4 phòng ngủ tại đảo Hòn Tằm. Không gian rộng rãi với phòng khách biệt lập, dùng chung hồ bơi riêng của biệt thự. Phù hợp cặp đôi hoặc doanh nhân kết hợp nghỉ dưỡng và sự kiện.",
+    "tags": [
+      "couple",
+      "luxury",
+      "island",
+      "romantic"
+    ]
+  },
+  {
+    "id": "nha-trang-bay-deluxe-double",
+    "name": "Vinpearl Resort & Spa Nha Trang Bay — Deluxe Giường Đôi",
+    "type": "deluxe",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2388,
+      "lon": 109.1967
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 2200000,
+    "amenities": [
+      "garden/pool view",
+      "king bed",
+      "45m²",
+      "balcony",
+      "bathtub",
+      "rain shower",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x2",
+      "welcome drink"
+    ],
+    "description": "Phòng Deluxe 45m² tiêu chuẩn với giường đôi tại Vinpearl Resort & Spa Nha Trang Bay trên đảo Hòn Tre. Thiết kế hiện đại, bồn tắm riêng, ban công thoáng đãng. Tiếp cận bãi biển riêng và VinWonders trong khuôn viên.",
+    "tags": [
+      "couple",
+      "beach",
+      "nature"
+    ]
+  },
+  {
+    "id": "nha-trang-bay-deluxe-twin",
+    "name": "Vinpearl Resort & Spa Nha Trang Bay — Deluxe 2 Giường Đơn",
+    "type": "deluxe",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2388,
+      "lon": 109.1967
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 2200000,
+    "amenities": [
+      "bay/garden view",
+      "2 single beds",
+      "45m²",
+      "balcony",
+      "bathtub",
+      "rain shower",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x2",
+      "welcome drink"
+    ],
+    "description": "Phòng Deluxe 45m² với 2 giường đơn sang trọng tại Vinpearl Resort & Spa Nha Trang Bay. Tầm nhìn thoáng đãng, bồn tắm riêng. Phù hợp nhóm bạn hoặc gia đình có 1 trẻ nhỏ trên đảo Hòn Tre.",
+    "tags": [
+      "couple",
+      "beach",
+      "nature"
+    ]
+  },
+  {
+    "id": "nha-trang-bay-deluxe-ocean-double",
+    "name": "Vinpearl Resort & Spa Nha Trang Bay — Deluxe Hướng Biển Giường Đôi",
+    "type": "deluxe",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2388,
+      "lon": 109.1967
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 2800000,
+    "amenities": [
+      "ocean view",
+      "king bed",
+      "45m²",
+      "balcony",
+      "bathtub",
+      "rain shower",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x2",
+      "welcome drink",
+      "private beach access"
+    ],
+    "description": "Phòng Deluxe 45m² hướng biển với tầm nhìn trực diện vịnh Nha Trang từ ban công riêng. Bồn tắm cẩm thạch. Tọa lạc trong Vinpearl Resort & Spa Nha Trang Bay — resort 5 sao trên đảo Hòn Tre.",
+    "tags": [
+      "couple",
+      "honeymoon",
+      "ocean-view",
+      "beach"
+    ]
+  },
+  {
+    "id": "nha-trang-bay-deluxe-ocean-twin",
+    "name": "Vinpearl Resort & Spa Nha Trang Bay — Deluxe Hướng Biển 2 Giường Đơn",
+    "type": "deluxe",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2388,
+      "lon": 109.1967
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 2800000,
+    "amenities": [
+      "ocean view",
+      "2 single beds",
+      "45m²",
+      "balcony",
+      "bathtub",
+      "rain shower",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x2",
+      "welcome drink",
+      "private beach access"
+    ],
+    "description": "Phòng Deluxe 45m² hướng biển với 2 giường đơn sang trọng. Ban công riêng nhìn ra vịnh Nha Trang. Phù hợp bạn bè hoặc gia đình nhỏ muốn tầm nhìn biển tại resort đảo Hòn Tre.",
+    "tags": [
+      "couple",
+      "ocean-view",
+      "beach"
+    ]
+  },
+  {
+    "id": "nha-trang-bay-villa-3br",
+    "name": "Vinpearl Resort & Spa Nha Trang Bay — Villa 3 Phòng Ngủ Hồ Bơi Riêng",
+    "type": "villa",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2388,
+      "lon": 109.1967
+    },
+    "capacity": {
+      "adults": 6,
+      "children": 2,
+      "max": 8
+    },
+    "price_per_night": 16000000,
+    "amenities": [
+      "private pool",
+      "3 bedrooms",
+      "290–330m²",
+      "living room",
+      "3 bathrooms",
+      "outdoor terrace",
+      "sun loungers",
+      "AC",
+      "free wifi",
+      "full bar",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x6",
+      "island boat transfer x8"
+    ],
+    "description": "Biệt thự 3 phòng ngủ 290–330m² với hồ bơi riêng trên đảo Hòn Tre. Thiết kế sang trọng hiện đại. Lựa chọn đẳng cấp cho gia đình lớn hoặc nhóm bạn muốn riêng tư hoàn toàn trong khuôn viên Vinpearl Bay.",
+    "tags": [
+      "family",
+      "luxury",
+      "private",
+      "island",
+      "group"
+    ]
+  },
+  {
+    "id": "nha-trang-bay-villa-4br",
+    "name": "Vinpearl Resort & Spa Nha Trang Bay — Villa 4 Phòng Ngủ Hồ Bơi Riêng",
+    "type": "villa",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2388,
+      "lon": 109.1967
+    },
+    "capacity": {
+      "adults": 8,
+      "children": 4,
+      "max": 12
+    },
+    "price_per_night": 22000000,
+    "amenities": [
+      "private pool",
+      "4 bedrooms",
+      "430m²",
+      "living room",
+      "4 bathrooms",
+      "dining area",
+      "outdoor terrace",
+      "sun loungers",
+      "butler service",
+      "AC",
+      "free wifi",
+      "full bar",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x8",
+      "island boat transfer x12",
+      "butler service"
+    ],
+    "description": "Biệt thự 4 phòng ngủ 430m² hoành tráng với hồ bơi riêng tại resort Vinpearl Bay trên đảo Hòn Tre. Không gian rộng rãi cùng tiện nghi hiện đại bậc nhất — lý tưởng cho đại gia đình, nhóm đông hoặc sự kiện riêng tư.",
+    "tags": [
+      "family",
+      "luxury",
+      "private",
+      "island",
+      "group"
+    ]
+  },
+  {
+    "id": "nha-trang-resort-villa-3br-ocean",
+    "name": "Vinpearl Resort Nha Trang — Villa 3 Phòng Ngủ Hướng Biển",
+    "type": "villa",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.21,
+      "lon": 109.239
+    },
+    "capacity": {
+      "adults": 6,
+      "children": 2,
+      "max": 8
+    },
+    "price_per_night": 16000000,
+    "amenities": [
+      "ocean view",
+      "private pool",
+      "3 bedrooms",
+      "370m²",
+      "2 floors",
+      "living room",
+      "3 bathrooms",
+      "outdoor terrace",
+      "sun loungers",
+      "AC",
+      "free wifi",
+      "mini bar",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x6",
+      "cáp treo hoặc cano đón tiễn x8"
+    ],
+    "description": "Biệt thự 2 tầng 3 phòng ngủ 370m² hướng biển với hồ bơi riêng và cửa sổ view biển trên đảo Hòn Tre tại Vinpearl Resort Nha Trang. Khác với Vinpearl Bay — resort riêng biệt với bãi biển riêng và đặc điểm thiết kế Vietnam Traditional.",
+    "tags": [
+      "family",
+      "luxury",
+      "private",
+      "ocean-view",
+      "island",
+      "group"
+    ]
+  },
+  {
+    "id": "nha-trang-luxury-villa-pool-view",
+    "name": "Vinpearl Luxury Nha Trang — Villa Hướng Bể Bơi Hồ Bơi Riêng",
+    "type": "villa",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2388,
+      "lon": 109.1967
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 5800000,
+    "amenities": [
+      "pool view",
+      "king bed",
+      "60m²",
+      "private pool",
+      "outdoor shower",
+      "bathtub",
+      "terrace",
+      "sun loungers",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "smart TV",
+      "butler"
+    ],
+    "included": [
+      "breakfast x2",
+      "welcome champagne"
+    ],
+    "description": "Biệt thự 1 phòng ngủ 60m² hướng bể bơi với hồ bơi riêng tại Vinpearl Luxury — thương hiệu villa cao cấp nhất Vinpearl trên đảo Hòn Tre. Tầm nhìn ra hồ bơi resort và cây xanh. Lựa chọn lý tưởng cho cặp đôi muốn riêng tư nhưng giá tốt hơn villa hướng biển.",
+    "tags": [
+      "couple",
+      "honeymoon",
+      "romantic",
+      "private",
+      "luxury"
+    ]
+  },
+  {
+    "id": "nha-trang-luxury-villa-duplex-large",
+    "name": "Vinpearl Luxury Nha Trang — Villa 2 Tầng Lớn Hồ Bơi Riêng",
+    "type": "villa",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.2388,
+      "lon": 109.1967
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 13000000,
+    "amenities": [
+      "private pool",
+      "ocean/garden view",
+      "king bed",
+      "134m²",
+      "2 floors",
+      "large living room",
+      "2 bathrooms",
+      "rooftop terrace",
+      "sun loungers",
+      "AC",
+      "full bar",
+      "free wifi",
+      "smart TV",
+      "butler 24h"
+    ],
+    "included": [
+      "breakfast x2",
+      "airport transfer",
+      "butler service 24h",
+      "daily cocktail"
+    ],
+    "description": "Villa 2 tầng 134m² — lớn nhất trong dòng Vinpearl Luxury, rộng hơn 20% so với Villa 2 tầng tiêu chuẩn. Hồ bơi riêng, sân thượng panorama, phòng khách rộng rãi. Trải nghiệm villa island đỉnh cao cho cặp đôi muốn không gian tối thượng tại Nha Trang.",
+    "tags": [
+      "honeymoon",
+      "luxury",
+      "private",
+      "couple",
+      "romantic"
+    ]
+  },
+  {
+    "id": "nha-trang-empire-twin-deluxe",
+    "name": "Vinpearl Empire Nha Trang (Meliá) — Deluxe 2 Giường Đơn",
+    "type": "deluxe",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.24,
+      "lon": 109.198
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 1700000,
+    "amenities": [
+      "city or ocean view",
+      "2 single beds",
+      "32m²",
+      "private balcony",
+      "floor-to-ceiling glass",
+      "wooden floor",
+      "bathtub",
+      "bathrobe",
+      "AC",
+      "free wifi",
+      "mini bar",
+      "LCD TV"
+    ],
+    "included": [],
+    "description": "Phòng Deluxe 32m² hai giường đơn tại Vinpearl Empire Meliá — khách sạn 5 sao 1,221 phòng mặt tiền Trần Phú Nha Trang. Thiết kế cửa kính không viền, sàn gỗ. Phù hợp bạn bè hoặc công tác 2 người. Bữa sáng đặt thêm 345,000đ/người.",
+    "tags": [
+      "couple",
+      "business",
+      "budget-friendly"
+    ]
+  },
+  {
+    "id": "nha-trang-empire-2br-suite",
+    "name": "Vinpearl Empire Nha Trang (Meliá) — Suite 2 Phòng Ngủ",
+    "type": "suite",
+    "location": {
+      "city": "Nha Trang",
+      "lat": 12.24,
+      "lon": 109.198
+    },
+    "capacity": {
+      "adults": 4,
+      "children": 2,
+      "max": 6
+    },
+    "price_per_night": 4500000,
+    "amenities": [
+      "ocean or city view",
+      "2 bedrooms",
+      "wooden floor",
+      "large balcony",
+      "living room",
+      "2 bathrooms",
+      "bathtub",
+      "bathrobe",
+      "AC",
+      "free wifi",
+      "mini bar",
+      "kitchenette",
+      "smart TV"
+    ],
+    "included": [],
+    "description": "Suite 2 phòng ngủ sang trọng tại Vinpearl Empire Meliá — lý tưởng cho gia đình hoặc nhóm 4 người. Sàn gỗ, ban công rộng, phòng khách biệt lập. Tinh tế và độc đáo theo phong cách Meliá. Bữa sáng đặt thêm 345,000đ/người.",
+    "tags": [
+      "family",
+      "luxury",
+      "ocean-view",
+      "business"
+    ]
+  },
+  {
+    "id": "hoi-an-resort-golf-deluxe-standard",
+    "name": "Vinpearl Resort & Golf Nam Hội An — Deluxe Giường Đôi",
+    "type": "deluxe",
+    "location": {
+      "city": "Hội An",
+      "lat": 15.7669,
+      "lon": 108.3477
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 1900000,
+    "amenities": [
+      "king bed",
+      "48m²",
+      "balcony",
+      "bathtub",
+      "rain shower",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x2"
+    ],
+    "description": "Phòng Deluxe 48m² tiêu chuẩn tại Vinpearl Resort & Golf Nam Hội An — resort 5 sao bên bờ biển Bình Minh Quảng Nam. Gần sân golf 18 hố và VinWonders Nam Hội An. Phương án giá tốt nhất tại khu resort đẳng cấp này.",
+    "tags": [
+      "couple",
+      "golf",
+      "beach",
+      "budget-friendly"
+    ]
+  },
+  {
+    "id": "hoi-an-resort-golf-executive-suite",
+    "name": "Vinpearl Resort & Golf Nam Hội An — Executive Suite",
+    "type": "suite",
+    "location": {
+      "city": "Hội An",
+      "lat": 15.7669,
+      "lon": 108.3477
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 4000000,
+    "amenities": [
+      "panoramic view",
+      "king bed",
+      "83m²",
+      "large balcony",
+      "separate living area",
+      "bathtub",
+      "rain shower",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x2"
+    ],
+    "description": "Executive Suite 83m² với ban công rộng tầm nhìn thoáng đãng tại Vinpearl Resort & Golf Nam Hội An. Phòng khách biệt lập, nội thất sang trọng. Tọa lạc bên bờ biển Bình Minh, gần các điểm tham quan nổi tiếng.",
+    "tags": [
+      "couple",
+      "honeymoon",
+      "luxury",
+      "golf"
+    ]
+  },
+  {
+    "id": "hoi-an-resort-golf-villa-2br-garden",
+    "name": "Vinpearl Resort & Golf Nam Hội An — Villa 2 Phòng Ngủ Hướng Vườn",
+    "type": "villa",
+    "location": {
+      "city": "Hội An",
+      "lat": 15.7669,
+      "lon": 108.3477
+    },
+    "capacity": {
+      "adults": 4,
+      "children": 2,
+      "max": 6
+    },
+    "price_per_night": 10000000,
+    "amenities": [
+      "private pool",
+      "garden view",
+      "2 bedrooms",
+      "288m²",
+      "living room",
+      "kitchen",
+      "2 bathrooms",
+      "bathtub",
+      "outdoor terrace",
+      "AC",
+      "free wifi",
+      "mini bar",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x4",
+      "golf cart access"
+    ],
+    "description": "Biệt thự 2 phòng ngủ 288m² hướng vườn với hồ bơi riêng tại Vinpearl Resort & Golf Nam Hội An. Thiết kế hiện đại, phòng bếp và phòng khách sang trọng. Phù hợp gia đình hoặc cặp đôi muốn không gian rộng rãi bên bờ biển Quảng Nam.",
+    "tags": [
+      "family",
+      "luxury",
+      "private",
+      "golf"
+    ]
+  },
+  {
+    "id": "hoi-an-resort-golf-villa-3br-garden",
+    "name": "Vinpearl Resort & Golf Nam Hội An — Villa 3 Phòng Ngủ Hướng Vườn",
+    "type": "villa",
+    "location": {
+      "city": "Hội An",
+      "lat": 15.7669,
+      "lon": 108.3477
+    },
+    "capacity": {
+      "adults": 6,
+      "children": 2,
+      "max": 8
+    },
+    "price_per_night": 14000000,
+    "amenities": [
+      "private pool",
+      "tropical garden view",
+      "3 bedrooms",
+      "349–393m²",
+      "living room",
+      "kitchen",
+      "3 bathrooms",
+      "bathtub",
+      "outdoor terrace",
+      "AC",
+      "free wifi",
+      "mini bar",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x6",
+      "golf cart access",
+      "airport transfer"
+    ],
+    "description": "Biệt thự 3 phòng ngủ 349–393m² hướng vườn nhiệt đới với hồ bơi riêng. Diện tích linh hoạt, thiết kế hiện đại đẳng cấp tại Vinpearl Nam Hội An. Cho nhóm bạn hoặc gia đình muốn không gian riêng tư giữa rừng dừa ven biển Quảng Nam.",
+    "tags": [
+      "family",
+      "luxury",
+      "private",
+      "group",
+      "golf"
+    ]
+  },
+  {
+    "id": "ha-long-deluxe-garden-double",
+    "name": "Vinpearl Resort & Spa Hạ Long — Deluxe Sân Vườn Giường Đôi",
+    "type": "deluxe",
+    "location": {
+      "city": "Hạ Long",
+      "lat": 20.9101,
+      "lon": 107.1839
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 2100000,
+    "amenities": [
+      "garden/terrace view",
+      "king bed",
+      "38m²",
+      "balcony",
+      "rain shower",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x2"
+    ],
+    "description": "Phòng Deluxe 38m² hướng sân vườn xanh mát tại Vinpearl Resort & Spa Hạ Long, Bãi Cháy. Thiết kế hiện đại với giường đôi sang trọng. Lựa chọn giá tốt cho cặp đôi muốn khởi điểm khám phá vịnh Hạ Long.",
+    "tags": [
+      "couple",
+      "budget-friendly",
+      "nature"
+    ]
+  },
+  {
+    "id": "ha-long-deluxe-garden-twin",
+    "name": "Vinpearl Resort & Spa Hạ Long — Deluxe Sân Vườn 2 Giường Đơn",
+    "type": "deluxe",
+    "location": {
+      "city": "Hạ Long",
+      "lat": 20.9101,
+      "lon": 107.1839
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 2100000,
+    "amenities": [
+      "garden/terrace view",
+      "2 single beds",
+      "38m²",
+      "balcony",
+      "rain shower",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x2"
+    ],
+    "description": "Phòng Deluxe 38m² sân vườn 2 giường đơn tại Vinpearl Hạ Long, Bãi Cháy. Phù hợp nhóm bạn hoặc gia đình nhỏ muốn khám phá vịnh Hạ Long với chi phí tối ưu.",
+    "tags": [
+      "couple",
+      "budget-friendly",
+      "nature"
+    ]
+  },
+  {
+    "id": "ha-long-deluxe-ocean-double",
+    "name": "Vinpearl Resort & Spa Hạ Long — Deluxe Hướng Biển Giường Đôi",
+    "type": "deluxe",
+    "location": {
+      "city": "Hạ Long",
+      "lat": 20.9101,
+      "lon": 107.1839
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 0,
+      "max": 2
+    },
+    "price_per_night": 2800000,
+    "amenities": [
+      "Ha Long bay view",
+      "king bed",
+      "38m²",
+      "balcony",
+      "rain shower",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x2",
+      "Ha Long bay boat tour (2h)"
+    ],
+    "description": "Phòng Deluxe 38m² hướng biển với tầm nhìn đẹp và thoáng ra Vịnh Hạ Long — Di sản Thiên nhiên Thế giới UNESCO. Thức dậy nhìn núi đá vôi soi bóng biển từ ban công riêng. Bao gồm tour thuyền 2 tiếng.",
+    "tags": [
+      "couple",
+      "scenic",
+      "world-heritage",
+      "bay-view"
+    ]
+  },
+  {
+    "id": "ha-long-deluxe-ocean-twin",
+    "name": "Vinpearl Resort & Spa Hạ Long — Deluxe Hướng Biển 2 Giường Đơn",
+    "type": "deluxe",
+    "location": {
+      "city": "Hạ Long",
+      "lat": 20.9101,
+      "lon": 107.1839
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 1,
+      "max": 3
+    },
+    "price_per_night": 2800000,
+    "amenities": [
+      "Ha Long bay view",
+      "2 single beds",
+      "38m²",
+      "balcony",
+      "rain shower",
+      "AC",
+      "mini bar",
+      "free wifi",
+      "safe box",
+      "smart TV"
+    ],
+    "included": [
+      "breakfast x2",
+      "Ha Long bay boat tour (2h)"
+    ],
+    "description": "Phòng Deluxe 38m² hướng biển 2 giường đơn tại Vinpearl Hạ Long. Tầm nhìn ra Vịnh Hạ Long — cảnh đảo đá vôi hùng vĩ ngay trước mắt. Phù hợp nhóm bạn hoặc gia đình nhỏ muốn view vịnh và tour thuyền khám phá.",
+    "tags": [
+      "couple",
+      "scenic",
+      "world-heritage",
+      "bay-view"
+    ]
+  },
+  {
+    "id": "ha-long-presidential-suite",
+    "name": "Vinpearl Resort & Spa Hạ Long — Presidential Suite",
+    "type": "suite",
+    "location": {
+      "city": "Hạ Long",
+      "lat": 20.9101,
+      "lon": 107.1839
+    },
+    "capacity": {
+      "adults": 2,
+      "children": 2,
+      "max": 4
+    },
+    "price_per_night": 20000000,
+    "amenities": [
+      "panoramic Ha Long bay view",
+      "king bed",
+      "separate living room",
+      "dining room",
+      "study room",
+      "library",
+      "steam room",
+      "outdoor soaking tub",
+      "multiple TVs",
+      "butler 24h",
+      "AC",
+      "full bar",
+      "free wifi"
+    ],
+    "included": [
+      "breakfast x4",
+      "airport transfer",
+      "Ha Long bay private cruise (full day)",
+      "butler service 24h",
+      "welcome champagne"
+    ],
+    "description": "Phòng Tổng thống — biệt thự đỉnh cao nhìn toàn cảnh vịnh Hạ Long từ trên cao trong khu hoàn toàn biệt lập. Đủ tiện nghi như một căn villa: phòng nghỉ, phòng ăn, phòng làm việc, phòng khách, thư viện, phòng xông hơi, bồn tắm thiên nhiên ngoài trời. Trải nghiệm đế vương tại Di sản UNESCO.",
+    "tags": [
+      "luxury",
+      "couple",
+      "honeymoon",
+      "scenic",
+      "world-heritage",
+      "vip"
+    ]
+  }
+]
